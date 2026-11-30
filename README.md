@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-11-29]**
+### **[2026-11-30]**
 
-[**LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?**](https://huggingface.co/papers/2611.34821) （**New**）
+[**Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals**](https://huggingface.co/papers/2611.31094) （**New**）
 
-*Published: 2026-11-25*
+*Published: 2026-11-23*
 
-<font color="gray">Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun - [arXiv]</font>
+<font color="gray">Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-105-blue)](https://github.com/datamllab/LoopTitan)
-
----
-
-
-[**Non-penetrating World Models**](https://huggingface.co/papers/2611.27963) （**New**）
-
-*Published: 2026-11-20*
-
-<font color="gray">Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/yuhangdai427/NoPeWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
 
 ---
 
 
-[**MMFlash: Faster Speculative Decoding for Vision-Language Models**](https://huggingface.co/papers/2611.18482) （**New**）
+[**WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce**](https://huggingface.co/papers/2611.30662) （**New**）
+
+*Published: 2026-11-23*
+
+<font color="gray">Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-81-blue)](https://github.com/Tencent/WeMM-Ecom)
+
+---
+
+
+[**AURA: AUdio-dRiven streaming Avatar**](https://huggingface.co/papers/2611.26540) （**New**）
+
+*Published: 2026-11-19*
+
+<font color="gray">Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/kyutai-labs/aura)
+
+---
+
+
+[**Coda-DaVinci: Reimagining Video Generation with Code2Video**](https://huggingface.co/papers/2611.26595) （**New**）
+
+*Published: 2026-11-19*
+
+<font color="gray">Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang, Xianghua Ying, Shixuan Li - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/FrankYang-17/Coda)
+
+---
+
+
+[**JVT: Just Video Transformer makes pixel-space video diffusion simple**](https://huggingface.co/papers/2611.18549) （**New**）
 
 *Published: 2026-11-13*
 
-<font color="gray">Sicheng Feng, Zigeng Chen, Song Wang, Gongfan Fang, Xinchao Wang - [arXiv]</font>
+<font color="gray">Jianjun Zhou, Hua Geng, Haoyu Guo - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/fscdc/MMFlash)
-
----
-
-
-[**BrickWright: Agentic Creation of Physically Feasible Brick Builds**](https://huggingface.co/papers/2610.31651) （**New**）
-
-*Published: 2026-10-22*
-
-<font color="gray">Ava Pun, Kevin Dai, Sally Chen, Maxwell Jones, Ruixuan Liu, Kangle Deng, Changliu Liu, Maneesh Agrawala, Deva Ramanan, Jun-Yan Zhu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/AvaLovelace1/brickwright)
-
----
-
-
-[**Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion**](https://huggingface.co/papers/2610.25276) （**New**）
-
-*Published: 2026-10-18*
-
-<font color="gray">Yushi Lan, Zeren Jiang, Koichi Namekata, Xingang Pan, Chuanxia Zheng, Andrea Vedaldi - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/NIRVANALAN/Holo4D)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/ZhouTimeMachine/JVT)
 
 ---
 
