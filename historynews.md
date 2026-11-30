@@ -11,37 +11,74 @@ Complete history news
 
 
 
-### 2026-11-29
+### 2026-11-30
 
-**[LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** NEW
+**[Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://huggingface.co/papers/2611.31094)** NEW
 
-*Published: 2026-11-25*
+*Published: 2026-11-23*
 
-*Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun*
+*Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-105-blue)](https://github.com/datamllab/LoopTitan)
-
----
-
-
-**[Non-penetrating World Models](https://huggingface.co/papers/2611.27963)** NEW
-
-*Published: 2026-11-20*
-
-*Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/yuhangdai427/NoPeWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
 
 ---
 
 
-**[MMFlash: Faster Speculative Decoding for Vision-Language Models](https://huggingface.co/papers/2611.18482)** NEW
+**[WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://huggingface.co/papers/2611.30662)** NEW
+
+*Published: 2026-11-23*
+
+*Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-81-blue)](https://github.com/Tencent/WeMM-Ecom)
+
+---
+
+
+**[AURA: AUdio-dRiven streaming Avatar](https://huggingface.co/papers/2611.26540)** NEW
+
+*Published: 2026-11-19*
+
+*Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/kyutai-labs/aura)
+
+---
+
+
+**[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://huggingface.co/papers/2611.26595)** NEW
+
+*Published: 2026-11-19*
+
+*Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang, Xianghua Ying, Shixuan Liu, Haotian Wang, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang, Pengfei Wan, Jiaheng Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/FrankYang-17/Coda)
+
+---
+
+
+**[JVT: Just Video Transformer makes pixel-space video diffusion simple](https://huggingface.co/papers/2611.18549)** NEW
 
 *Published: 2026-11-13*
 
-*Sicheng Feng, Zigeng Chen, Song Wang, Gongfan Fang, Xinchao Wang*
+*Jianjun Zhou, Hua Geng, Haoyu Guo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/fscdc/MMFlash)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/ZhouTimeMachine/JVT)
+
+---
+
+
+
+
+### 2026-11-29
+
+**[Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion](https://huggingface.co/papers/2610.25276)** NEW
+
+*Published: 2026-10-18*
+
+*Yushi Lan, Zeren Jiang, Koichi Namekata, Xingang Pan, Chuanxia Zheng, Andrea Vedaldi*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/NIRVANALAN/Holo4D)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion](https://huggingface.co/papers/2610.25276)** NEW
+**[MMFlash: Faster Speculative Decoding for Vision-Language Models](https://huggingface.co/papers/2611.18482)** NEW
 
-*Published: 2026-10-18*
+*Published: 2026-11-13*
 
-*Yushi Lan, Zeren Jiang, Koichi Namekata, Xingang Pan, Chuanxia Zheng, Andrea Vedaldi*
+*Sicheng Feng, Zigeng Chen, Song Wang, Gongfan Fang, Xinchao Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/NIRVANALAN/Holo4D)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/fscdc/MMFlash)
+
+---
+
+
+**[Non-penetrating World Models](https://huggingface.co/papers/2611.27963)** NEW
+
+*Published: 2026-11-20*
+
+*Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/yuhangdai427/NoPeWorld)
+
+---
+
+
+**[LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** NEW
+
+*Published: 2026-11-25*
+
+*Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-108-blue)](https://github.com/datamllab/LoopTitan)
 
 ---
 
@@ -100,7 +159,7 @@ Complete history news
 
 *Guoxin Chen, Shuang Sun, Fanzhe Meng, Xinyu Tang, Ruihua Song, Wayne Xin Zhao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/RUCAIBox/AutoMaster)
+[![](https://img.shields.io/badge/GitHub%20Stars-139-blue)](https://github.com/RUCAIBox/AutoMaster)
 
 ---
 
@@ -111,7 +170,7 @@ Complete history news
 
 *Furkan Horoz, Ozgur Kara, Kaan Oktay, Adil Kaan Akan, Atakan Kara, Anand Bhattad, James Matthew Rehg*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/H-furkan/rediverse)
+[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/H-furkan/rediverse)
 
 ---
 
@@ -137,7 +196,7 @@ Complete history news
 
 *Haochen Liu, Qianhao Zhu, Zixuan Wang, Dingming Li, Tongbo Chen, Peng Qiu, Yingqi Qu, Weiming Lu, Jun Xiao, Yongliang Shen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/ZJU-REAL/decision-agents)
+[![](https://img.shields.io/badge/GitHub%20Stars-52-blue)](https://github.com/ZJU-REAL/decision-agents)
 
 ---
 
@@ -196,7 +255,7 @@ Complete history news
 
 *Yuzhi Huang, Jie Wu, Fanding Huang, Junchao Lin, Weichen Zhang, Ziyi Xiong, Yang Li, Zhengwei Xie, Zhimin Wang, Zhen Liu, Jiazhen Huang, Yuzheng Zhang, Yuche Liu, Hongyi Yang, Chen Tang, Shixiang Tang, Hakan Aktas, Adam Wu, Duo Wu, Kangye Ji, Shuzhao Xie, Huanan Liu, Weijue Bu, Chenxin Li, Xinyuan Wang, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/Mind2Act/Mind2Act_World)
+[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/Mind2Act/Mind2Act_World)
 
 ---
 
@@ -229,7 +288,7 @@ Complete history news
 
 *Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang, Mingqian Zhou, Nuo Chen, Ziming Li, Yihang Luo, Rui Li, Zhonghua Wu, Tianyu Xie, Xiawu Zheng, Zhongang Cai, Zhi Hou, Chen Change Loy*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/DravenALG/Embo-Harness)
+[![](https://img.shields.io/badge/GitHub%20Stars-77-blue)](https://github.com/DravenALG/Embo-Harness)
 
 ---
 
@@ -240,7 +299,7 @@ Complete history news
 
 *Zixuan Huang, Yang Zhou, Guli Zhang, Sunzhu Li, Hongyan Xie, Zehao Chen, Fuzhen Zhuang, Kaixuan Wang, Xiaozhi Chen, Yikun Ban, Deqing Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/hzx122/ZeroVLN)
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/hzx122/ZeroVLN)
 
 ---
 
@@ -255,7 +314,7 @@ Complete history news
 
 *Yipeng Du, Yuxi Li, Ying Zhang, Chong Sun, Chen Li, Jing Lyu, Ying Tai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/Tencent/WeVisForensics)
+[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/Tencent/WeVisForensics)
 
 ---
 
@@ -266,7 +325,7 @@ Complete history news
 
 *Jaafar Mahmoud, Arthur Movsesyan, Cuong Huynh, Mikhail Iumanov, Sergey Zagoruyko, Sergey Kolyubin*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-79-blue)](https://github.com/be2rlab/ACCORD)
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/be2rlab/ACCORD)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Shuang Wu, Jiachen Qian, Youtian Lin, Feihu Zhang, Philip Torr, Yao Yao, Xun Cao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-91-blue)](https://github.com/DreamTechAI/Direct3D-V3)
+[![](https://img.shields.io/badge/GitHub%20Stars-107-blue)](https://github.com/DreamTechAI/Direct3D-V3)
 
 ---
 
@@ -288,7 +347,7 @@ Complete history news
 
 *Rui Sun, Junhua Huang, Luca Zancato, Md Mofijul Islam, Kai-Wei Chang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-606-blue)](https://github.com/uclanlp/OpenVLHarness)
+[![](https://img.shields.io/badge/GitHub%20Stars-725-blue)](https://github.com/uclanlp/OpenVLHarness)
 
 ---
 
@@ -299,66 +358,7 @@ Complete history news
 
 *Bohan Zeng, Kaixin Zhu, Yifan Yang, Dongge Yu, Zihao Wu, Yifan Dai, Zhou Liu, Junbo Niu, Xiaochen Ma, Shiran Ge, Zimo Meng, Junzhu Liang, Huanyao Zhang, Jinhang Liu, Tianqi Xiao, Jinhao Zhang, Tianyi Bai, Zhixiong Zeng, Penghao Zhao, Yuanbo Peng, Key Zhang, Wentao Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,389-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-
-
-### 2026-11-24
-
-**[Supervising the Visible State: Separating Representation from View Selection in Streaming Video](https://huggingface.co/papers/2610.34926)** NEW
-
-*Published: 2026-10-26*
-
-*Yihao Hu, Pan Wang, Yitong Lin, Zhihao Wen, Deyuan Liu, Hang Wang, Mingda Wan, Yiwen Zhao, Yutong Li, Yuchen Mao, Tao Lin*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-54-blue)](https://github.com/yihaohu0118/ViSS)
-
----
-
-
-**[Is Complex Agentic Memory Always Needed? Naive RAG Is Stronger Than We Thought](https://huggingface.co/papers/2610.30755)** NEW
-
-*Published: 2026-10-22*
-
-*Zhengye Bao, Shengtao Zhang, Haokai Zhang, Shiqi Lou, Muning Wen, Minnan Luo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/Litmeb/RAW-RAG)
-
----
-
-
-**[AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark](https://huggingface.co/papers/2610.31466)** NEW
-
-*Published: 2026-10-22*
-
-*Ruicong Liu, Liangyang Ouyang, Fengbo Lan, Zhixiang Wang, Kaipeng Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/AlayaLab/AnyGameRenderer)
-
----
-
-
-**[ALIVE: Making Streaming Video Models Interactive](https://huggingface.co/papers/2611.21366)** NEW
-
-*Published: 2026-11-16*
-
-*Jinzhao Li, Yuan Xu, Jinxuan Wu, Yukun Wang, Yijia Lei, Hanyu Ji, Yinuo Chen, Zining Huang, Chi Zhang, Hang Ye, Yiwu Zhong, Honglei Yan, Panwang Pan, Yizhou Wang, Yin Li, Miao Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-98-blue)](https://github.com/lijinzhao30/ALIVE)
-
----
-
-
-**[Clover-35B-A3B-Preview Technical Report](https://huggingface.co/papers/2611.24636)** NEW
-
-*Published: 2026-11-18*
-
-*DiffuSpace Technical Team*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-170-blue)](https://github.com/DiffuSpace/Clover-35B-A3B-Preview)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,438-blue)](https://github.com/OpenDCAI/GameFactory-3A)
 
 ---
 
