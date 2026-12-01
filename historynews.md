@@ -11,37 +11,63 @@ Complete history news
 
 
 
+### 2026-12-01
+
+**[Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)** NEW
+
+*Published: 2026-11-26*
+
+*Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-560-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+**[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912)** NEW
+
+*Published: 2026-11-24*
+
+*Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-263-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
+
+---
+
+
+**[RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation](https://huggingface.co/papers/2611.03850)** NEW
+
+*Published: 2026-11-21*
+
+*Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
+
+---
+
+
+**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** NEW
+
+*Published: 2026-11-26*
+
+*Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
+
+---
+
+
+
+
 ### 2026-11-30
 
-**[Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://huggingface.co/papers/2611.31094)** NEW
+**[JVT: Just Video Transformer makes pixel-space video diffusion simple](https://huggingface.co/papers/2611.18549)** NEW
 
-*Published: 2026-11-23*
+*Published: 2026-11-13*
 
-*Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You*
+*Jianjun Zhou, Hua Geng, Haoyu Guo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
-
----
-
-
-**[WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://huggingface.co/papers/2611.30662)** NEW
-
-*Published: 2026-11-23*
-
-*Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-81-blue)](https://github.com/Tencent/WeMM-Ecom)
-
----
-
-
-**[AURA: AUdio-dRiven streaming Avatar](https://huggingface.co/papers/2611.26540)** NEW
-
-*Published: 2026-11-19*
-
-*Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/kyutai-labs/aura)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/ZhouTimeMachine/JVT)
 
 ---
 
@@ -57,13 +83,35 @@ Complete history news
 ---
 
 
-**[JVT: Just Video Transformer makes pixel-space video diffusion simple](https://huggingface.co/papers/2611.18549)** NEW
+**[AURA: AUdio-dRiven streaming Avatar](https://huggingface.co/papers/2611.26540)** NEW
 
-*Published: 2026-11-13*
+*Published: 2026-11-19*
 
-*Jianjun Zhou, Hua Geng, Haoyu Guo*
+*Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/ZhouTimeMachine/JVT)
+[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/kyutai-labs/aura)
+
+---
+
+
+**[WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://huggingface.co/papers/2611.30662)** NEW
+
+*Published: 2026-11-23*
+
+*Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-81-blue)](https://github.com/Tencent/WeMM-Ecom)
+
+---
+
+
+**[Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://huggingface.co/papers/2611.31094)** NEW
+
+*Published: 2026-11-23*
+
+*Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
 
 ---
 
@@ -78,7 +126,7 @@ Complete history news
 
 *Yushi Lan, Zeren Jiang, Koichi Namekata, Xingang Pan, Chuanxia Zheng, Andrea Vedaldi*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/NIRVANALAN/Holo4D)
+[![](https://img.shields.io/badge/GitHub%20Stars-53-blue)](https://github.com/NIRVANALAN/Holo4D)
 
 ---
 
@@ -137,7 +185,7 @@ Complete history news
 
 *Yuda Song, Alvin Zhang, Fahim Tajwar, Daman Arora, Jeff Schneider, Daniel Khashabi, Ruslan Salakhutdinov, J. Andrew Bagnell, Aarti Singh, Andrea Zanette*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/yudasong/unified-training)
+[![](https://img.shields.io/badge/GitHub%20Stars-53-blue)](https://github.com/yudasong/unified-training)
 
 ---
 
@@ -300,65 +348,6 @@ Complete history news
 *Zixuan Huang, Yang Zhou, Guli Zhang, Sunzhu Li, Hongyan Xie, Zehao Chen, Fuzhen Zhuang, Kaixuan Wang, Xiaozhi Chen, Yikun Ban, Deqing Wang*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/hzx122/ZeroVLN)
-
----
-
-
-
-
-### 2026-11-25
-
-**[WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection](https://huggingface.co/papers/2611.21373)** NEW
-
-*Published: 2026-11-16*
-
-*Yipeng Du, Yuxi Li, Ying Zhang, Chong Sun, Chen Li, Jing Lyu, Ying Tai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/Tencent/WeVisForensics)
-
----
-
-
-**[Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU](https://huggingface.co/papers/2611.25279)** NEW
-
-*Published: 2026-11-18*
-
-*Jaafar Mahmoud, Arthur Movsesyan, Cuong Huynh, Mikhail Iumanov, Sergey Zagoruyko, Sergey Kolyubin*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/be2rlab/ACCORD)
-
----
-
-
-**[Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain](https://huggingface.co/papers/2611.26511)** NEW
-
-*Published: 2026-11-19*
-
-*Shuang Wu, Jiachen Qian, Youtian Lin, Feihu Zhang, Philip Torr, Yao Yao, Xun Cao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-107-blue)](https://github.com/DreamTechAI/Direct3D-V3)
-
----
-
-
-**[ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents](https://huggingface.co/papers/2611.31198)** NEW
-
-*Published: 2026-11-23*
-
-*Rui Sun, Junhua Huang, Luca Zancato, Md Mofijul Islam, Kai-Wei Chang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-725-blue)](https://github.com/uclanlp/OpenVLHarness)
-
----
-
-
-**[3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets](https://huggingface.co/papers/2611.30013)** NEW
-
-*Published: 2026-11-23*
-
-*Bohan Zeng, Kaixin Zhu, Yifan Yang, Dongge Yu, Zihao Wu, Yifan Dai, Zhou Liu, Junbo Niu, Xiaochen Ma, Shiran Ge, Zimo Meng, Junzhu Liang, Huanyao Zhang, Jinhang Liu, Tianqi Xiao, Jinhao Zhang, Tianyi Bai, Zhixiong Zeng, Penghao Zhao, Yuanbo Peng, Key Zhang, Wentao Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,438-blue)](https://github.com/OpenDCAI/GameFactory-3A)
 
 ---
 
