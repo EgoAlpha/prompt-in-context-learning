@@ -101,59 +101,48 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-11-30]**
+### **[2026-12-01]**
 
-[**Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals**](https://huggingface.co/papers/2611.31094) （**New**）
+[**Reconsolidatable Streaming 3D Reconstruction**](https://huggingface.co/papers/2611.36099) （**New**）
 
-*Published: 2026-11-23*
+*Published: 2026-11-26*
 
-<font color="gray">Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You - [arXiv]</font>
+<font color="gray">Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
-
----
-
-
-[**WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce**](https://huggingface.co/papers/2611.30662) （**New**）
-
-*Published: 2026-11-23*
-
-<font color="gray">Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-81-blue)](https://github.com/Tencent/WeMM-Ecom)
+[![](https://img.shields.io/badge/GitHub%20Stars-560-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
 
-[**AURA: AUdio-dRiven streaming Avatar**](https://huggingface.co/papers/2611.26540) （**New**）
+[**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**](https://huggingface.co/papers/2611.29912) （**New**）
 
-*Published: 2026-11-19*
+*Published: 2026-11-24*
 
-<font color="gray">Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez - [arXiv]</font>
+<font color="gray">Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/kyutai-labs/aura)
-
----
-
-
-[**Coda-DaVinci: Reimagining Video Generation with Code2Video**](https://huggingface.co/papers/2611.26595) （**New**）
-
-*Published: 2026-11-19*
-
-<font color="gray">Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang, Xianghua Ying, Shixuan Li - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/FrankYang-17/Coda)
+[![](https://img.shields.io/badge/GitHub%20Stars-263-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
 
 ---
 
 
-[**JVT: Just Video Transformer makes pixel-space video diffusion simple**](https://huggingface.co/papers/2611.18549) （**New**）
+[**RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation**](https://huggingface.co/papers/2611.03850) （**New**）
 
-*Published: 2026-11-13*
+*Published: 2026-11-21*
 
-<font color="gray">Jianjun Zhou, Hua Geng, Haoyu Guo - [arXiv]</font>
+<font color="gray">Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/ZhouTimeMachine/JVT)
+[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
+
+---
+
+
+[**MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?**](https://huggingface.co/papers/2611.32172) （**New**）
+
+*Published: 2026-11-26*
+
+<font color="gray">Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
 
 ---
 
