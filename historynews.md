@@ -11,26 +11,74 @@ Complete history news
 
 
 
-### 2026-12-01
+### 2026-12-02
 
-**[Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)** NEW
+**[Mundo: Towards Customizable World Models](https://huggingface.co/papers/2611.37932)** NEW
 
-*Published: 2026-11-26*
+*Published: 2026-11-27*
 
-*Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu*
+*Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-560-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-370-blue)](https://github.com/Luo-Yihang/Mundo)
 
 ---
 
 
-**[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912)** NEW
+**[FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** NEW
 
-*Published: 2026-11-24*
+*Published: 2026-11-29*
 
-*Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou*
+*FrontierVideo Bench Team*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-263-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
+[![](https://img.shields.io/badge/GitHub%20Stars-264-blue)](https://github.com/FrontierVideo/FrontierVideo)
+
+---
+
+
+**[Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://huggingface.co/papers/2611.41771)** NEW
+
+*Published: 2026-11-30*
+
+*Matthias Heyrman, Marco Hutter*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-261-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
+
+---
+
+
+**[Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://huggingface.co/papers/2611.31098)** NEW
+
+*Published: 2026-11-26*
+
+*Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, Wei Zhan, Masayoshi Tomizuka, Ruihai Wu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-170-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+**[High-Fidelity Image Matting with Pixel-Space Diffusion Transformers](https://huggingface.co/papers/2611.34929)** NEW
+
+*Published: 2026-11-25*
+
+*Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
+
+---
+
+
+
+
+### 2026-12-01
+
+**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** NEW
+
+*Published: 2026-11-26*
+
+*Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
 
 ---
 
@@ -41,18 +89,29 @@ Complete history news
 
 *Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
+[![](https://img.shields.io/badge/GitHub%20Stars-97-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
 
 ---
 
 
-**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** NEW
+**[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912)** NEW
+
+*Published: 2026-11-24*
+
+*Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-267-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
+
+---
+
+
+**[Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)** NEW
 
 *Published: 2026-11-26*
 
-*Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong*
+*Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
+[![](https://img.shields.io/badge/GitHub%20Stars-576-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
@@ -255,7 +314,7 @@ Complete history news
 
 *Lianghui Zhu, Shijie Wang, Xinggang Wang, Jinze Bai, Bo Wang, Xiang Bai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/hustvl/MoLT)
+[![](https://img.shields.io/badge/GitHub%20Stars-158-blue)](https://github.com/hustvl/MoLT)
 
 ---
 
@@ -266,7 +325,7 @@ Complete history news
 
 *Feixiang Ruan, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Qiang Wang, Ruiyang Si, Shunyu Yang, Shulong Jiang, Weicheng Duan, Rui Ni, Jianxin Bi, Lekai Wang, Yuze Fan, Haobo Li, Zeliang Fu, Jiankun Zhang, Duomin Wang, Enze Xie, Daquan Zhou*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex)
+[![](https://img.shields.io/badge/GitHub%20Stars-316-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Alessio Devoto, Avinash Vem, Tara Safavi, Sanjay Kariyappa, Yu-Hsuan Tseng, Paul Furgale, Ricardo Silveira Cabral*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-2,335-blue)](https://github.com/nvidia-nemo/labs-OO-Agents)
+[![](https://img.shields.io/badge/GitHub%20Stars-2,367-blue)](https://github.com/nvidia-nemo/labs-OO-Agents)
 
 ---
 
@@ -288,66 +347,7 @@ Complete history news
 
 *Shaoteng Liu, Shuai Yang, Wei Huang, Luozhou Wang, Song Han, Yukang Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-2,919-blue)](https://github.com/NVlabs/LongLive)
-
----
-
-
-
-
-### 2026-11-26
-
-**[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://huggingface.co/papers/2611.26444)** NEW
-
-*Published: 2026-11-19*
-
-*Yuzhi Huang, Jie Wu, Fanding Huang, Junchao Lin, Weichen Zhang, Ziyi Xiong, Yang Li, Zhengwei Xie, Zhimin Wang, Zhen Liu, Jiazhen Huang, Yuzheng Zhang, Yuche Liu, Hongyi Yang, Chen Tang, Shixiang Tang, Hakan Aktas, Adam Wu, Duo Wu, Kangye Ji, Shuzhao Xie, Huanan Liu, Weijue Bu, Chenxin Li, Xinyuan Wang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/Mind2Act/Mind2Act_World)
-
----
-
-
-**[Duopra: From Full-Duplex Conversation to Full-Duplex Agency](https://huggingface.co/papers/2611.25773)** NEW
-
-*Published: 2026-11-19*
-
-*Chiyu Chen, Pengzhou Cheng, Yuezhao Ma, Xiaocheng Li, Can Liu, Haonan Hu, Yao Yao, Yifei Yang, Yijie Lu, Taolei Wang, Yansi Li, Muhuan Wu, Chenglu Sun, Gongshen Liu, Zhuosheng Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/cyChen2003/duopra)
-
----
-
-
-**[Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding](https://huggingface.co/papers/2611.12901)** NEW
-
-*Published: 2026-10-14*
-
-*Zhongxing Xu, Zhonghua Wang, Zhe Qian, Shiyan Su, Ming Hu, Xiaocheng Zou, Wei Feng, Mingquan Lin, Yuyin Zhou, Yifan Peng, Hamid Rezatofighi, Zongyuan Ge*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/mdlm-steprefine/mdlm-steprefine)
-
----
-
-
-**[Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://huggingface.co/papers/2611.31201)** NEW
-
-*Published: 2026-11-23*
-
-*Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang, Mingqian Zhou, Nuo Chen, Ziming Li, Yihang Luo, Rui Li, Zhonghua Wu, Tianyu Xie, Xiawu Zheng, Zhongang Cai, Zhi Hou, Chen Change Loy*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-77-blue)](https://github.com/DravenALG/Embo-Harness)
-
----
-
-
-**[ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain](https://huggingface.co/papers/2611.26414)** NEW
-
-*Published: 2026-11-19*
-
-*Zixuan Huang, Yang Zhou, Guli Zhang, Sunzhu Li, Hongyan Xie, Zehao Chen, Fuzhen Zhuang, Kaixuan Wang, Xiaozhi Chen, Yikun Ban, Deqing Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/hzx122/ZeroVLN)
+[![](https://img.shields.io/badge/GitHub%20Stars-2,952-blue)](https://github.com/NVlabs/LongLive)
 
 ---
 
