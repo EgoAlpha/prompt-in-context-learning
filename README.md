@@ -101,48 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-01]**
+### **[2026-12-02]**
 
-[**Reconsolidatable Streaming 3D Reconstruction**](https://huggingface.co/papers/2611.36099) （**New**）
+[**Mundo: Towards Customizable World Models**](https://huggingface.co/papers/2611.37932) （**New**）
+
+*Published: 2026-11-27*
+
+<font color="gray">Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-370-blue)](https://github.com/Luo-Yihang/Mundo)
+
+---
+
+
+[**FrontierVideo: Benchmarking Coding Agents for Professional Video Production**](https://huggingface.co/papers/2611.39988) （**New**）
+
+*Published: 2026-11-29*
+
+<font color="gray">FrontierVideo Bench Team - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-264-blue)](https://github.com/FrontierVideo/FrontierVideo)
+
+---
+
+
+[**Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model**](https://huggingface.co/papers/2611.41771) （**New**）
+
+*Published: 2026-11-30*
+
+<font color="gray">Matthias Heyrman, Marco Hutter - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-261-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
+
+---
+
+
+[**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**](https://huggingface.co/papers/2611.31098) （**New**）
 
 *Published: 2026-11-26*
 
-<font color="gray">Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu - [arXiv]</font>
+<font color="gray">Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, Wei Zhan, Masayoshi Tomizuka, Ruihai Wu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-560-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-[**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**](https://huggingface.co/papers/2611.29912) （**New**）
-
-*Published: 2026-11-24*
-
-<font color="gray">Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-263-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
+[![](https://img.shields.io/badge/GitHub%20Stars-170-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
 
-[**RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation**](https://huggingface.co/papers/2611.03850) （**New**）
+[**High-Fidelity Image Matting with Pixel-Space Diffusion Transformers**](https://huggingface.co/papers/2611.34929) （**New**）
 
-*Published: 2026-11-21*
+*Published: 2026-11-25*
 
-<font color="gray">Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao - [arXiv]</font>
+<font color="gray">Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
-
----
-
-
-[**MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?**](https://huggingface.co/papers/2611.32172) （**New**）
-
-*Published: 2026-11-26*
-
-<font color="gray">Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
+[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
 
 ---
 
