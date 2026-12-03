@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-02]**
+### **[2026-12-03]**
 
-[**Mundo: Towards Customizable World Models**](https://huggingface.co/papers/2611.37932) （**New**）
+[**Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget**](https://huggingface.co/papers/2612.00985) （**New**）
 
-*Published: 2026-11-27*
+*Published: 2026-12-01*
 
-<font color="gray">Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy - [arXiv]</font>
+<font color="gray">Henry Yuan - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-370-blue)](https://github.com/Luo-Yihang/Mundo)
-
----
-
-
-[**FrontierVideo: Benchmarking Coding Agents for Professional Video Production**](https://huggingface.co/papers/2611.39988) （**New**）
-
-*Published: 2026-11-29*
-
-<font color="gray">FrontierVideo Bench Team - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-264-blue)](https://github.com/FrontierVideo/FrontierVideo)
+[![](https://img.shields.io/badge/GitHub%20Stars-5,816-blue)](https://github.com/onehumanbeing/esp32-iphone-agent)
 
 ---
 
 
-[**Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model**](https://huggingface.co/papers/2611.41771) （**New**）
+[**Freehand: The Bitter Lesson Comes to Agent Harnesses**](https://huggingface.co/papers/2612.02442) （**New**）
 
-*Published: 2026-11-30*
+*Published: 2026-12-01*
 
-<font color="gray">Matthias Heyrman, Marco Hutter - [arXiv]</font>
+<font color="gray">Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-261-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
+[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/microsoft/FreeHand)
 
 ---
 
 
-[**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**](https://huggingface.co/papers/2611.31098) （**New**）
+[**Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation**](https://huggingface.co/papers/2612.02084) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang, Yingpeng Ma, Yun Luo, Yansong Shi, Haodi Lei, Changlian Ma, Yuhan Zhu, Xuyang Hu, Yang Yang, Qi Zhang, Yafu Li, Tong Zhu, Limin Wang, Yu Cheng - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-100-blue)](https://github.com/InternLM/Sage-Interaction)
+
+---
+
+
+[**Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond**](https://huggingface.co/papers/2612.02428) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng, Yue Su, Enjun Du, Shihong Huang, Yuzhe Chen, Jiarui  - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/GenRender-Hub/Awesome-Generative-Renderers)
+
+---
+
+
+[**Diff4Diff: Differential Activation Quantization for Diffusion Transformers**](https://huggingface.co/papers/2611.36272) （**New**）
 
 *Published: 2026-11-26*
 
-<font color="gray">Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, Wei Zhan, Masayoshi Tomizuka, Ruihai Wu - [arXiv]</font>
+<font color="gray">Philippe Bich, Chiara Boretti, Hyun-Min Chang, Lukas Cavigelli, Lorenz K Muller - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-170-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-[**High-Fidelity Image Matting with Pixel-Space Diffusion Transformers**](https://huggingface.co/papers/2611.34929) （**New**）
-
-*Published: 2026-11-25*
-
-<font color="gray">Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
+[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/huawei-csl/MACaQ)
 
 ---
 
