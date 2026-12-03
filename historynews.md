@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-03
+
+**[Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://huggingface.co/papers/2612.00985)** NEW
+
+*Published: 2026-12-01*
+
+*Henry Yuan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-5,816-blue)](https://github.com/onehumanbeing/esp32-iphone-agent)
+
+---
+
+
+**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)** NEW
+
+*Published: 2026-12-01*
+
+*Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/microsoft/FreeHand)
+
+---
+
+
+**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://huggingface.co/papers/2612.02084)** NEW
+
+*Published: 2026-12-01*
+
+*Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang, Yingpeng Ma, Yun Luo, Yansong Shi, Haodi Lei, Changlian Ma, Yuhan Zhu, Xuyang Hu, Yang Yang, Qi Zhang, Yafu Li, Tong Zhu, Limin Wang, Yu Cheng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-100-blue)](https://github.com/InternLM/Sage-Interaction)
+
+---
+
+
+**[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428)** NEW
+
+*Published: 2026-12-01*
+
+*Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng, Yue Su, Enjun Du, Shihong Huang, Yuzhe Chen, Jiarui Chen, Jiaxin Fang, Kexu Cheng, Hanqing Wang, Xiangnan Wu, Jingwen Wu, Haojing Chen, Ye Huang, Zhenhao Zhang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/GenRender-Hub/Awesome-Generative-Renderers)
+
+---
+
+
+**[Diff4Diff: Differential Activation Quantization for Diffusion Transformers](https://huggingface.co/papers/2611.36272)** NEW
+
+*Published: 2026-11-26*
+
+*Philippe Bich, Chiara Boretti, Hyun-Min Chang, Lukas Cavigelli, Lorenz K Muller*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/huawei-csl/MACaQ)
+
+---
+
+
+
+
 ### 2026-12-02
 
-**[Mundo: Towards Customizable World Models](https://huggingface.co/papers/2611.37932)** NEW
+**[High-Fidelity Image Matting with Pixel-Space Diffusion Transformers](https://huggingface.co/papers/2611.34929)** NEW
 
-*Published: 2026-11-27*
+*Published: 2026-11-25*
 
-*Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy*
+*Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-370-blue)](https://github.com/Luo-Yihang/Mundo)
-
----
-
-
-**[FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** NEW
-
-*Published: 2026-11-29*
-
-*FrontierVideo Bench Team*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-264-blue)](https://github.com/FrontierVideo/FrontierVideo)
-
----
-
-
-**[Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://huggingface.co/papers/2611.41771)** NEW
-
-*Published: 2026-11-30*
-
-*Matthias Heyrman, Marco Hutter*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-261-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
+[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
 
 ---
 
@@ -52,18 +89,40 @@ Complete history news
 
 *Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, Wei Zhan, Masayoshi Tomizuka, Ruihai Wu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-170-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
 
-**[High-Fidelity Image Matting with Pixel-Space Diffusion Transformers](https://huggingface.co/papers/2611.34929)** NEW
+**[Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://huggingface.co/papers/2611.41771)** NEW
 
-*Published: 2026-11-25*
+*Published: 2026-11-30*
 
-*Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen*
+*Matthias Heyrman, Marco Hutter*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
+[![](https://img.shields.io/badge/GitHub%20Stars-269-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
+
+---
+
+
+**[FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** NEW
+
+*Published: 2026-11-29*
+
+*FrontierVideo Bench Team*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-243-blue)](https://github.com/FrontierVideo/FrontierVideo)
+
+---
+
+
+**[Mundo: Towards Customizable World Models](https://huggingface.co/papers/2611.37932)** NEW
+
+*Published: 2026-11-27*
+
+*Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-377-blue)](https://github.com/Luo-Yihang/Mundo)
 
 ---
 
@@ -288,66 +347,7 @@ Complete history news
 
 *Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/OS-Copilot/OS-Omni)
-
----
-
-
-
-
-### 2026-11-27
-
-**[Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://huggingface.co/papers/2611.17167)** NEW
-
-*Published: 2026-11-12*
-
-*Haochen Liu, Qianhao Zhu, Zixuan Wang, Dingming Li, Tongbo Chen, Peng Qiu, Yingqi Qu, Weiming Lu, Jun Xiao, Yongliang Shen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-52-blue)](https://github.com/ZJU-REAL/decision-agents)
-
----
-
-
-**[Mixture-of-Loops Transformer](https://huggingface.co/papers/2611.34923)** NEW
-
-*Published: 2026-11-25*
-
-*Lianghui Zhu, Shijie Wang, Xinggang Wang, Jinze Bai, Bo Wang, Xiang Bai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-158-blue)](https://github.com/hustvl/MoLT)
-
----
-
-
-**[PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](https://huggingface.co/papers/2611.33144)** NEW
-
-*Published: 2026-11-24*
-
-*Feixiang Ruan, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Qiang Wang, Ruiyang Si, Shunyu Yang, Shulong Jiang, Weicheng Duan, Rui Ni, Jianxin Bi, Lekai Wang, Yuze Fan, Haobo Li, Zeliang Fu, Jiankun Zhang, Duomin Wang, Enze Xie, Daquan Zhou*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-316-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex)
-
----
-
-
-**[Letting Models Manage Their Own Context: Where We Stand](https://huggingface.co/papers/2611.34147)** NEW
-
-*Published: 2026-11-25*
-
-*Alessio Devoto, Avinash Vem, Tara Safavi, Sanjay Kariyappa, Yu-Hsuan Tseng, Paul Furgale, Ricardo Silveira Cabral*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,367-blue)](https://github.com/nvidia-nemo/labs-OO-Agents)
-
----
-
-
-**[Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation](https://huggingface.co/papers/2611.34907)** NEW
-
-*Published: 2026-11-25*
-
-*Shaoteng Liu, Shuai Yang, Wei Huang, Luozhou Wang, Song Han, Yukang Chen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,952-blue)](https://github.com/NVlabs/LongLive)
+[![](https://img.shields.io/badge/GitHub%20Stars-126-blue)](https://github.com/OS-Copilot/OS-Omni)
 
 ---
 
