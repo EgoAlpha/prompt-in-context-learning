@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-04
+
+**[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)** NEW
+
+*Published: 2026-12-02*
+
+*Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-93,713-blue)](https://github.com/PaddlePaddle/PaddleOCR)
+
+---
+
+
+**[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://huggingface.co/papers/2612.01413)** NEW
+
+*Published: 2026-12-02*
+
+*Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua, Zihao Wu, Yifan Dai, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Ruichuan An, Zhen Hao Wong, Mingrui Chen, Yang Shi, Hongcheng Gao, Heng Chang, jinhaozhang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,575-blue)](https://github.com/OpenDCAI/GameFactory-3A)
+
+---
+
+
+**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)** NEW
+
+*Published: 2026-12-01*
+
+*Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/molinx-ai/Neso)
+
+---
+
+
+**[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362)** NEW
+
+*Published: 2026-12-02*
+
+*Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz, Zhiyang Dou, Zhen Wu, Zihan Wang, Shuangyu Xie, Kaiyuan Chen, Yuxin Chen, Thomas Tian, Boris Ivanovic, Yi Ru Wang, Kolento Hou, Yuxuan Kuang, Xiangtong Yao, Yi Xie, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/MirroS-Lab/EmbodiVerse)
+
+---
+
+
+**[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)** NEW
+
+*Published: 2026-12-01*
+
+*Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, Bang Zhang, Yawen Zeng, Shaofeng Zhang, Dayiheng Liu, Fei Huang, Yu Cheng, Bo Zheng, Xiaoyong Zhu, Houwen Peng, Zhibo Yang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/PrevisWorld/PrevisWorld)
+
+---
+
+
+
+
 ### 2026-12-03
 
-**[Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://huggingface.co/papers/2612.00985)** NEW
+**[Diff4Diff: Differential Activation Quantization for Diffusion Transformers](https://huggingface.co/papers/2611.36272)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-11-26*
 
-*Henry Yuan*
+*Philippe Bich, Chiara Boretti, Hyun-Min Chang, Lukas Cavigelli, Lorenz K Muller*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-5,816-blue)](https://github.com/onehumanbeing/esp32-iphone-agent)
-
----
-
-
-**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)** NEW
-
-*Published: 2026-12-01*
-
-*Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/microsoft/FreeHand)
-
----
-
-
-**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://huggingface.co/papers/2612.02084)** NEW
-
-*Published: 2026-12-01*
-
-*Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang, Yingpeng Ma, Yun Luo, Yansong Shi, Haodi Lei, Changlian Ma, Yuhan Zhu, Xuyang Hu, Yang Yang, Qi Zhang, Yafu Li, Tong Zhu, Limin Wang, Yu Cheng*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-100-blue)](https://github.com/InternLM/Sage-Interaction)
+[![](https://img.shields.io/badge/GitHub%20Stars-410-blue)](https://github.com/huawei-csl/MACaQ)
 
 ---
 
@@ -52,18 +89,40 @@ Complete history news
 
 *Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng, Yue Su, Enjun Du, Shihong Huang, Yuzhe Chen, Jiarui Chen, Jiaxin Fang, Kexu Cheng, Hanqing Wang, Xiangnan Wu, Jingwen Wu, Haojing Chen, Ye Huang, Zhenhao Zhang, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/GenRender-Hub/Awesome-Generative-Renderers)
+[![](https://img.shields.io/badge/GitHub%20Stars-94-blue)](https://github.com/GenRender-Hub/Awesome-Generative-Renderers)
 
 ---
 
 
-**[Diff4Diff: Differential Activation Quantization for Diffusion Transformers](https://huggingface.co/papers/2611.36272)** NEW
+**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://huggingface.co/papers/2612.02084)** NEW
 
-*Published: 2026-11-26*
+*Published: 2026-12-01*
 
-*Philippe Bich, Chiara Boretti, Hyun-Min Chang, Lukas Cavigelli, Lorenz K Muller*
+*Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang, Yingpeng Ma, Yun Luo, Yansong Shi, Haodi Lei, Changlian Ma, Yuhan Zhu, Xuyang Hu, Yang Yang, Qi Zhang, Yafu Li, Tong Zhu, Limin Wang, Yu Cheng*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/huawei-csl/MACaQ)
+[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/InternLM/Sage-Interaction)
+
+---
+
+
+**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)** NEW
+
+*Published: 2026-12-01*
+
+*Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-283-blue)](https://github.com/microsoft/FreeHand)
+
+---
+
+
+**[Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://huggingface.co/papers/2612.00985)** NEW
+
+*Published: 2026-12-01*
+
+*Henry Yuan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-5,834-blue)](https://github.com/onehumanbeing/esp32-iphone-agent)
 
 ---
 
@@ -255,7 +314,7 @@ Complete history news
 
 *Ava Pun, Kevin Dai, Sally Chen, Maxwell Jones, Ruixuan Liu, Kangle Deng, Changliu Liu, Maneesh Agrawala, Deva Ramanan, Jun-Yan Zhu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/AvaLovelace1/brickwright)
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/AvaLovelace1/brickwright)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/yuhangdai427/NoPeWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-122-blue)](https://github.com/yuhangdai427/NoPeWorld)
 
 ---
 
@@ -289,65 +348,6 @@ Complete history news
 *Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-108-blue)](https://github.com/datamllab/LoopTitan)
-
----
-
-
-
-
-### 2026-11-28
-
-**[Training Foundation Models with a Single Algorithm](https://huggingface.co/papers/2610.40564)** NEW
-
-*Published: 2026-10-29*
-
-*Yuda Song, Alvin Zhang, Fahim Tajwar, Daman Arora, Jeff Schneider, Daniel Khashabi, Ruslan Salakhutdinov, J. Andrew Bagnell, Aarti Singh, Andrea Zanette*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-53-blue)](https://github.com/yudasong/unified-training)
-
----
-
-
-**[R$^2$Orch: Recursive Self-Improvement for Agent Orchestration via Self-Play within a Skill-Internalization Loop](https://huggingface.co/papers/2610.22740)** NEW
-
-*Published: 2026-10-22*
-
-*Mingda Zhang, Yun Huang, Qiang Huang, Yanjin Li, Rui Qian, Qichao Zhao, Tiesunlong Shen, Na Zhao, Jian Wang, Xiaoying Tang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-52-blue)](https://github.com/beita6969/R2Orch)
-
----
-
-
-**[AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher](https://huggingface.co/papers/2611.26510)** NEW
-
-*Published: 2026-11-19*
-
-*Guoxin Chen, Shuang Sun, Fanzhe Meng, Xinyu Tang, Ruihua Song, Wayne Xin Zhao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-139-blue)](https://github.com/RUCAIBox/AutoMaster)
-
----
-
-
-**[Restoring Diversity in Distilled Image and Video Generators by Probing Activations](https://huggingface.co/papers/2611.18550)** NEW
-
-*Published: 2026-11-13*
-
-*Furkan Horoz, Ozgur Kara, Kaan Oktay, Adil Kaan Akan, Atakan Kara, Anand Bhattad, James Matthew Rehg*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/H-furkan/rediverse)
-
----
-
-
-**[OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232)** NEW
-
-*Published: 2026-11-25*
-
-*Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-126-blue)](https://github.com/OS-Copilot/OS-Omni)
 
 ---
 
