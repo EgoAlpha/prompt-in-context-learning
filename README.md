@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-04]**
+### **[2026-12-05]**
 
-[**PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing**](https://huggingface.co/papers/2612.04209) （**New**）
-
-*Published: 2026-12-02*
-
-<font color="gray">Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-93,713-blue)](https://github.com/PaddlePaddle/PaddleOCR)
-
----
-
-
-[**3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities**](https://huggingface.co/papers/2612.01413) （**New**）
-
-*Published: 2026-12-02*
-
-<font color="gray">Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua, Zihao Wu, Yifan Dai, Yuran Wang, Chengzhuo Tong, Hao Lia - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,575-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-[**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**](https://huggingface.co/papers/2612.02557) （**New**）
+[**Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games**](https://huggingface.co/papers/2612.02332) （**New**）
 
 *Published: 2026-12-01*
 
-<font color="gray">Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen - [arXiv]</font>
+<font color="gray">Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/molinx-ai/Neso)
-
----
-
-
-[**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**](https://huggingface.co/papers/2612.04362) （**New**）
-
-*Published: 2026-12-02*
-
-<font color="gray">Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz, Zhiyang Dou, Zhen Wu, Zihan Wang, Shuangyu Xie, Kaiyuan Chen,  - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/MirroS-Lab/EmbodiVerse)
+[![](https://img.shields.io/badge/GitHub%20Stars-605-blue)](https://github.com/LumineResearch/Lumine2)
 
 ---
 
 
-[**PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization**](https://huggingface.co/papers/2612.02018) （**New**）
+[**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**](https://huggingface.co/papers/2612.06090) （**New**）
 
-*Published: 2026-12-01*
+*Published: 2026-12-03*
 
-<font color="gray">Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, Bang Zhang, Yawen Zeng, Shaofeng Zhang, Dayih - [arXiv]</font>
+<font color="gray">Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yan - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/PrevisWorld/PrevisWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-581-blue)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
+
+---
+
+
+[**ABot-World-0.5: Reliable Physical Intelligence via Scaling**](https://huggingface.co/papers/2612.05986) （**New**）
+
+*Published: 2026-12-03*
+
+<font color="gray">Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Xue Zheng, Wenlin Liu, Yun Wang, Junfeng Ni, Mingju Gao, Hongyu Pan, Yilun Chen, Zhongxu Sun, Yandan Yang, Fei Yu, Zengye Ge, - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-2,636-blue)](https://github.com/amap-cvlab/ABot-World)
+
+---
+
+
+[**AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression**](https://huggingface.co/papers/2612.05524) （**New**）
+
+*Published: 2026-12-03*
+
+<font color="gray">Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-474-blue)](https://github.com/NVlabs/AnyFlow)
+
+---
+
+
+[**TensorLean: Formal Verification of Production GPU Kernels**](https://huggingface.co/papers/2612.05654) （**New**）
+
+*Published: 2026-12-03*
+
+<font color="gray">Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/TensorLean/TensorLean)
 
 ---
 
