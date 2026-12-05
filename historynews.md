@@ -11,37 +11,74 @@ Complete history news
 
 
 
-### 2026-12-04
+### 2026-12-05
 
-**[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)** NEW
-
-*Published: 2026-12-02*
-
-*Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-93,713-blue)](https://github.com/PaddlePaddle/PaddleOCR)
-
----
-
-
-**[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://huggingface.co/papers/2612.01413)** NEW
-
-*Published: 2026-12-02*
-
-*Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua, Zihao Wu, Yifan Dai, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Ruichuan An, Zhen Hao Wong, Mingrui Chen, Yang Shi, Hongcheng Gao, Heng Chang, jinhaozhang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,575-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)** NEW
+**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)** NEW
 
 *Published: 2026-12-01*
 
-*Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen*
+*Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/molinx-ai/Neso)
+[![](https://img.shields.io/badge/GitHub%20Stars-605-blue)](https://github.com/LumineResearch/Lumine2)
+
+---
+
+
+**[SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://huggingface.co/papers/2612.06090)** NEW
+
+*Published: 2026-12-03*
+
+*Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-581-blue)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
+
+---
+
+
+**[ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://huggingface.co/papers/2612.05986)** NEW
+
+*Published: 2026-12-03*
+
+*Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Xue Zheng, Wenlin Liu, Yun Wang, Junfeng Ni, Mingju Gao, Hongyu Pan, Yilun Chen, Zhongxu Sun, Yandan Yang, Fei Yu, Zengye Ge, Mingchao Sun, Yu Liu, Yongchang Zhang, Zhicheng Liu, Zhe Gao, Tingbing Xu, Jiacheng Sui, Junnan Lai, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-2,636-blue)](https://github.com/amap-cvlab/ABot-World)
+
+---
+
+
+**[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** NEW
+
+*Published: 2026-12-03*
+
+*Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, Han Cai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-474-blue)](https://github.com/NVlabs/AnyFlow)
+
+---
+
+
+**[TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654)** NEW
+
+*Published: 2026-12-03*
+
+*Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/TensorLean/TensorLean)
+
+---
+
+
+
+
+### 2026-12-04
+
+**[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)** NEW
+
+*Published: 2026-12-01*
+
+*Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, Bang Zhang, Yawen Zeng, Shaofeng Zhang, Dayiheng Liu, Fei Huang, Yu Cheng, Bo Zheng, Xiaoyong Zhu, Houwen Peng, Zhibo Yang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-69-blue)](https://github.com/PrevisWorld/PrevisWorld)
 
 ---
 
@@ -52,18 +89,40 @@ Complete history news
 
 *Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz, Zhiyang Dou, Zhen Wu, Zihan Wang, Shuangyu Xie, Kaiyuan Chen, Yuxin Chen, Thomas Tian, Boris Ivanovic, Yi Ru Wang, Kolento Hou, Yuxuan Kuang, Xiangtong Yao, Yi Xie, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/MirroS-Lab/EmbodiVerse)
+[![](https://img.shields.io/badge/GitHub%20Stars-71-blue)](https://github.com/MirroS-Lab/EmbodiVerse)
 
 ---
 
 
-**[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)** NEW
+**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)** NEW
 
 *Published: 2026-12-01*
 
-*Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, Bang Zhang, Yawen Zeng, Shaofeng Zhang, Dayiheng Liu, Fei Huang, Yu Cheng, Bo Zheng, Xiaoyong Zhu, Houwen Peng, Zhibo Yang*
+*Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/PrevisWorld/PrevisWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/molinx-ai/Neso)
+
+---
+
+
+**[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://huggingface.co/papers/2612.01413)** NEW
+
+*Published: 2026-12-02*
+
+*Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua, Zihao Wu, Yifan Dai, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Ruichuan An, Zhen Hao Wong, Mingrui Chen, Yang Shi, Hongcheng Gao, Heng Chang, jinhaozhang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,580-blue)](https://github.com/OpenDCAI/GameFactory-3A)
+
+---
+
+
+**[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)** NEW
+
+*Published: 2026-12-02*
+
+*Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-93,722-blue)](https://github.com/PaddlePaddle/PaddleOCR)
 
 ---
 
@@ -244,7 +303,7 @@ Complete history news
 
 *Jianjun Zhou, Hua Geng, Haoyu Guo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/ZhouTimeMachine/JVT)
+[![](https://img.shields.io/badge/GitHub%20Stars-53-blue)](https://github.com/ZhouTimeMachine/JVT)
 
 ---
 
@@ -255,7 +314,7 @@ Complete history news
 
 *Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang, Xianghua Ying, Shixuan Liu, Haotian Wang, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang, Pengfei Wan, Jiaheng Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/FrankYang-17/Coda)
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/FrankYang-17/Coda)
 
 ---
 
@@ -266,7 +325,7 @@ Complete history news
 
 *Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/kyutai-labs/aura)
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/kyutai-labs/aura)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-81-blue)](https://github.com/Tencent/WeMM-Ecom)
+[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/Tencent/WeMM-Ecom)
 
 ---
 
@@ -288,66 +347,7 @@ Complete history news
 
 *Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
-
----
-
-
-
-
-### 2026-11-29
-
-**[Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion](https://huggingface.co/papers/2610.25276)** NEW
-
-*Published: 2026-10-18*
-
-*Yushi Lan, Zeren Jiang, Koichi Namekata, Xingang Pan, Chuanxia Zheng, Andrea Vedaldi*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-53-blue)](https://github.com/NIRVANALAN/Holo4D)
-
----
-
-
-**[BrickWright: Agentic Creation of Physically Feasible Brick Builds](https://huggingface.co/papers/2610.31651)** NEW
-
-*Published: 2026-10-22*
-
-*Ava Pun, Kevin Dai, Sally Chen, Maxwell Jones, Ruixuan Liu, Kangle Deng, Changliu Liu, Maneesh Agrawala, Deva Ramanan, Jun-Yan Zhu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/AvaLovelace1/brickwright)
-
----
-
-
-**[MMFlash: Faster Speculative Decoding for Vision-Language Models](https://huggingface.co/papers/2611.18482)** NEW
-
-*Published: 2026-11-13*
-
-*Sicheng Feng, Zigeng Chen, Song Wang, Gongfan Fang, Xinchao Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/fscdc/MMFlash)
-
----
-
-
-**[Non-penetrating World Models](https://huggingface.co/papers/2611.27963)** NEW
-
-*Published: 2026-11-20*
-
-*Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-122-blue)](https://github.com/yuhangdai427/NoPeWorld)
-
----
-
-
-**[LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** NEW
-
-*Published: 2026-11-25*
-
-*Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-108-blue)](https://github.com/datamllab/LoopTitan)
+[![](https://img.shields.io/badge/GitHub%20Stars-107-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
 
 ---
 
