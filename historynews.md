@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-05
+### 2026-12-06
 
-**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)** NEW
+**[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-12-02*
 
-*Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou*
+*Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-605-blue)](https://github.com/LumineResearch/Lumine2)
+[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/NVlabs/USDCraft)
 
 ---
 
 
-**[SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://huggingface.co/papers/2612.06090)** NEW
+**[DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://huggingface.co/papers/2612.02821)** NEW
+
+*Published: 2026-12-01*
+
+*Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/allenai/dr-tulu2)
+
+---
+
+
+**[Diffusion-Based View Synthesis Revisited](https://huggingface.co/papers/2612.06207)** NEW
 
 *Published: 2026-12-03*
 
-*Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang*
+*Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-581-blue)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/phai-lab/ViewNext)
+
+---
+
+
+**[Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907)** NEW
+
+*Published: 2026-12-02*
+
+*Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/zgcagi/Recurloop)
+
+---
+
+
+**[VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://huggingface.co/papers/2611.38151)** NEW
+
+*Published: 2026-11-27*
+
+*Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-181-blue)](https://github.com/Steller-Chen/VideoRSI-code)
+
+---
+
+
+
+
+### 2026-12-05
+
+**[TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654)** NEW
+
+*Published: 2026-12-03*
+
+*Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-227-blue)](https://github.com/TensorLean/TensorLean)
+
+---
+
+
+**[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** NEW
+
+*Published: 2026-12-03*
+
+*Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, Han Cai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-476-blue)](https://github.com/NVlabs/AnyFlow)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** NEW
+**[SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://huggingface.co/papers/2612.06090)** NEW
 
 *Published: 2026-12-03*
 
-*Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, Han Cai*
+*Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-474-blue)](https://github.com/NVlabs/AnyFlow)
+[![](https://img.shields.io/badge/GitHub%20Stars-582-blue)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
 
 ---
 
 
-**[TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654)** NEW
+**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-12-01*
 
-*Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu*
+*Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/TensorLean/TensorLean)
+[![](https://img.shields.io/badge/GitHub%20Stars-617-blue)](https://github.com/LumineResearch/Lumine2)
 
 ---
 
@@ -289,65 +348,6 @@ Complete history news
 *Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-576-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-
-
-### 2026-11-30
-
-**[JVT: Just Video Transformer makes pixel-space video diffusion simple](https://huggingface.co/papers/2611.18549)** NEW
-
-*Published: 2026-11-13*
-
-*Jianjun Zhou, Hua Geng, Haoyu Guo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-53-blue)](https://github.com/ZhouTimeMachine/JVT)
-
----
-
-
-**[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://huggingface.co/papers/2611.26595)** NEW
-
-*Published: 2026-11-19*
-
-*Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang, Xianghua Ying, Shixuan Liu, Haotian Wang, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang, Pengfei Wan, Jiaheng Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/FrankYang-17/Coda)
-
----
-
-
-**[AURA: AUdio-dRiven streaming Avatar](https://huggingface.co/papers/2611.26540)** NEW
-
-*Published: 2026-11-19*
-
-*Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/kyutai-labs/aura)
-
----
-
-
-**[WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://huggingface.co/papers/2611.30662)** NEW
-
-*Published: 2026-11-23*
-
-*Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/Tencent/WeMM-Ecom)
-
----
-
-
-**[Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://huggingface.co/papers/2611.31094)** NEW
-
-*Published: 2026-11-23*
-
-*Xuanlei Zhao, Hailun Xu, Kai Wang, Yang Luo, Yingxuan Ren, Zirui Zhu, Yuxuan Lou, Kun Xu, Yan Wang, Kanchan Sarkar, Yang You*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-107-blue)](https://github.com/NUS-HPC-AI-Lab/LoopRes)
 
 ---
 
