@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-07
+
+**[DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](https://huggingface.co/papers/2611.30844)** NEW
+
+*Published: 2026-11-23*
+
+*Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
+
+---
+
+
+**[StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://huggingface.co/papers/2611.34290)** NEW
+
+*Published: 2026-11-25*
+
+*Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-137-blue)](https://github.com/ghost233lism/StateWeaver)
+
+---
+
+
+**[PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://huggingface.co/papers/2611.37942)** NEW
+
+*Published: 2026-11-27*
+
+*Stephen Chung, Wenyu Du*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-129-blue)](https://github.com/dualverse-ai/pocketrl)
+
+---
+
+
+**[PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning](https://huggingface.co/papers/2611.38268)** NEW
+
+*Published: 2026-11-27*
+
+*PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu, Matt Gwilliam, Guangyi Liu, Hongyi Xu, Zhiyang Xu, Ben Caffee, Xin Gao, Yingqing Guo, Ligong Han, Guowei He, Yiyan Hu, Mingjia Huo, Jeff Lai, Xuezhi Liang, Tingting Liao, William Lin, Zihan Liu, Kartik Patwari, Phu Pham, Mohammad Areeb Qazi, Junda Su, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/ifm-ai/PAN2)
+
+---
+
+
+**[GameAnything: From Any Inspirations to Playable Game Worlds](https://huggingface.co/papers/2611.29238)** NEW
+
+*Published: 2026-11-22*
+
+*Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-116-blue)](https://github.com/AetherLabsAI/GameAnything)
+
+---
+
+
+
+
 ### 2026-12-06
 
-**[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** NEW
+**[VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://huggingface.co/papers/2611.38151)** NEW
 
-*Published: 2026-12-02*
+*Published: 2026-11-27*
 
-*Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang*
+*Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/NVlabs/USDCraft)
-
----
-
-
-**[DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://huggingface.co/papers/2612.02821)** NEW
-
-*Published: 2026-12-01*
-
-*Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/allenai/dr-tulu2)
-
----
-
-
-**[Diffusion-Based View Synthesis Revisited](https://huggingface.co/papers/2612.06207)** NEW
-
-*Published: 2026-12-03*
-
-*Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/phai-lab/ViewNext)
+[![](https://img.shields.io/badge/GitHub%20Stars-181-blue)](https://github.com/Steller-Chen/VideoRSI-code)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://huggingface.co/papers/2611.38151)** NEW
+**[Diffusion-Based View Synthesis Revisited](https://huggingface.co/papers/2612.06207)** NEW
 
-*Published: 2026-11-27*
+*Published: 2026-12-03*
 
-*Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu*
+*Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-181-blue)](https://github.com/Steller-Chen/VideoRSI-code)
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/phai-lab/ViewNext)
+
+---
+
+
+**[DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://huggingface.co/papers/2612.02821)** NEW
+
+*Published: 2026-12-01*
+
+*Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/allenai/dr-tulu2)
+
+---
+
+
+**[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** NEW
+
+*Published: 2026-12-02*
+
+*Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/NVlabs/USDCraft)
 
 ---
 
@@ -255,7 +314,7 @@ Complete history news
 
 *Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
+[![](https://img.shields.io/badge/GitHub%20Stars-168-blue)](https://github.com/White-YC/pixelmatte)
 
 ---
 
@@ -300,54 +359,6 @@ Complete history news
 *Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-377-blue)](https://github.com/Luo-Yihang/Mundo)
-
----
-
-
-
-
-### 2026-12-01
-
-**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** NEW
-
-*Published: 2026-11-26*
-
-*Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
-
----
-
-
-**[RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation](https://huggingface.co/papers/2611.03850)** NEW
-
-*Published: 2026-11-21*
-
-*Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-97-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
-
----
-
-
-**[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912)** NEW
-
-*Published: 2026-11-24*
-
-*Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-267-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
-
----
-
-
-**[Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)** NEW
-
-*Published: 2026-11-26*
-
-*Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-576-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
