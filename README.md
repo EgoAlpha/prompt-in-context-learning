@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-06]**
+### **[2026-12-07]**
 
-[**USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation**](https://huggingface.co/papers/2612.03411) （**New**）
+[**DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers**](https://huggingface.co/papers/2611.30844) （**New**）
 
-*Published: 2026-12-02*
+*Published: 2026-11-23*
 
-<font color="gray">Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang - [arXiv]</font>
+<font color="gray">Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/NVlabs/USDCraft)
-
----
-
-
-[**DR Tulu 2: Scaling Simulated Environments for Deep Research Agents**](https://huggingface.co/papers/2612.02821) （**New**）
-
-*Published: 2026-12-01*
-
-<font color="gray">Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/allenai/dr-tulu2)
+[![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
 
 ---
 
 
-[**Diffusion-Based View Synthesis Revisited**](https://huggingface.co/papers/2612.06207) （**New**）
+[**StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation**](https://huggingface.co/papers/2611.34290) （**New**）
 
-*Published: 2026-12-03*
+*Published: 2026-11-25*
 
-<font color="gray">Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan - [arXiv]</font>
+<font color="gray">Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/phai-lab/ViewNext)
-
----
-
-
-[**Recurloop Transformer: Superposition Across Depth and Tokens**](https://huggingface.co/papers/2612.03907) （**New**）
-
-*Published: 2026-12-02*
-
-<font color="gray">Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/zgcagi/Recurloop)
+[![](https://img.shields.io/badge/GitHub%20Stars-137-blue)](https://github.com/ghost233lism/StateWeaver)
 
 ---
 
 
-[**VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation**](https://huggingface.co/papers/2611.38151) （**New**）
+[**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**](https://huggingface.co/papers/2611.37942) （**New**）
 
 *Published: 2026-11-27*
 
-<font color="gray">Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu - [arXiv]</font>
+<font color="gray">Stephen Chung, Wenyu Du - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-181-blue)](https://github.com/Steller-Chen/VideoRSI-code)
+[![](https://img.shields.io/badge/GitHub%20Stars-129-blue)](https://github.com/dualverse-ai/pocketrl)
+
+---
+
+
+[**PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning**](https://huggingface.co/papers/2611.38268) （**New**）
+
+*Published: 2026-11-27*
+
+<font color="gray">PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu, Matt Gwilliam, Guangyi Liu, Hongyi Xu, Zhiyang Xu, Ben Caffee, Xin Gao, Yingqing Guo, Ligong Han, Guowei He, Yiyan Hu, Mingjia Huo, Jeff Lai, Xue - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/ifm-ai/PAN2)
+
+---
+
+
+[**GameAnything: From Any Inspirations to Playable Game Worlds**](https://huggingface.co/papers/2611.29238) （**New**）
+
+*Published: 2026-11-22*
+
+<font color="gray">Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-116-blue)](https://github.com/AetherLabsAI/GameAnything)
 
 ---
 
