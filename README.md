@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-07]**
+### **[2026-12-08]**
 
-[**DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers**](https://huggingface.co/papers/2611.30844) （**New**）
+[**3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video**](https://huggingface.co/papers/2612.03822) （**New**）
 
-*Published: 2026-11-23*
+*Published: 2026-12-03*
 
-<font color="gray">Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang - [arXiv]</font>
+<font color="gray">Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yi - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
-
----
-
-
-[**StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation**](https://huggingface.co/papers/2611.34290) （**New**）
-
-*Published: 2026-11-25*
-
-<font color="gray">Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-137-blue)](https://github.com/ghost233lism/StateWeaver)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,658-blue)](https://github.com/OpenDCAI/GameFactory-3A)
 
 ---
 
 
-[**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**](https://huggingface.co/papers/2611.37942) （**New**）
+[**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**](https://huggingface.co/papers/2612.07985) （**New**）
+
+*Published: 2026-12-04*
+
+<font color="gray">Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/cvg/stereovit)
+
+---
+
+
+[**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**](https://huggingface.co/papers/2611.40739) （**New**）
+
+*Published: 2026-11-30*
+
+<font color="gray">Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, So - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,420-blue)](https://github.com/open-gigaai/giga-world-policy)
+
+---
+
+
+[**Native Scalable Memory Models with Transformers**](https://huggingface.co/papers/2611.37432) （**New**）
 
 *Published: 2026-11-27*
 
-<font color="gray">Stephen Chung, Wenyu Du - [arXiv]</font>
+<font color="gray">Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-129-blue)](https://github.com/dualverse-ai/pocketrl)
-
----
-
-
-[**PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning**](https://huggingface.co/papers/2611.38268) （**New**）
-
-*Published: 2026-11-27*
-
-<font color="gray">PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu, Matt Gwilliam, Guangyi Liu, Hongyi Xu, Zhiyang Xu, Ben Caffee, Xin Gao, Yingqing Guo, Ligong Han, Guowei He, Yiyan Hu, Mingjia Huo, Jeff Lai, Xue - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/ifm-ai/PAN2)
+[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/hustvl/MeT)
 
 ---
 
 
-[**GameAnything: From Any Inspirations to Playable Game Worlds**](https://huggingface.co/papers/2611.29238) （**New**）
+[**AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?**](https://huggingface.co/papers/2611.38800) （**New**）
 
-*Published: 2026-11-22*
+*Published: 2026-11-28*
 
-<font color="gray">Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang - [arXiv]</font>
+<font color="gray">Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-116-blue)](https://github.com/AetherLabsAI/GameAnything)
+[![](https://img.shields.io/badge/GitHub%20Stars-140-blue)](https://github.com/InfRec-Cardinal/AAAWorld)
 
 ---
 
