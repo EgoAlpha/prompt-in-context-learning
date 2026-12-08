@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-07
+### 2026-12-08
 
-**[DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](https://huggingface.co/papers/2611.30844)** NEW
+**[3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822)** NEW
 
-*Published: 2026-11-23*
+*Published: 2026-12-03*
 
-*Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang*
+*Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yiyan Ji, Heng Chang, Yuanxing Zhang, Wentao Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,658-blue)](https://github.com/OpenDCAI/GameFactory-3A)
 
 ---
 
 
-**[StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://huggingface.co/papers/2611.34290)** NEW
+**[StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://huggingface.co/papers/2612.07985)** NEW
 
-*Published: 2026-11-25*
+*Published: 2026-12-04*
 
-*Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang*
+*Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-137-blue)](https://github.com/ghost233lism/StateWeaver)
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/cvg/stereovit)
+
+---
+
+
+**[GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](https://huggingface.co/papers/2611.40739)** NEW
+
+*Published: 2026-11-30*
+
+*Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, Songling Liu, Wentao Tan, Xinze Chen, Xiaojie Jin, Xiaoyu Tian, Xiaofeng Wang, Xinyu Zhou, Yifan Chang, Yanping Fu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,420-blue)](https://github.com/open-gigaai/giga-world-policy)
+
+---
+
+
+**[Native Scalable Memory Models with Transformers](https://huggingface.co/papers/2611.37432)** NEW
+
+*Published: 2026-11-27*
+
+*Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/hustvl/MeT)
+
+---
+
+
+**[AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800)** NEW
+
+*Published: 2026-11-28*
+
+*Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-140-blue)](https://github.com/InfRec-Cardinal/AAAWorld)
+
+---
+
+
+
+
+### 2026-12-07
+
+**[GameAnything: From Any Inspirations to Playable Game Worlds](https://huggingface.co/papers/2611.29238)** NEW
+
+*Published: 2026-11-22*
+
+*Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-116-blue)](https://github.com/AetherLabsAI/GameAnything)
+
+---
+
+
+**[PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning](https://huggingface.co/papers/2611.38268)** NEW
+
+*Published: 2026-11-27*
+
+*PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu, Matt Gwilliam, Guangyi Liu, Hongyi Xu, Zhiyang Xu, Ben Caffee, Xin Gao, Yingqing Guo, Ligong Han, Guowei He, Yiyan Hu, Mingjia Huo, Jeff Lai, Xuezhi Liang, Tingting Liao, William Lin, Zihan Liu, Kartik Patwari, Phu Pham, Mohammad Areeb Qazi, Junda Su, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-133-blue)](https://github.com/ifm-ai/PAN2)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning](https://huggingface.co/papers/2611.38268)** NEW
+**[StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://huggingface.co/papers/2611.34290)** NEW
 
-*Published: 2026-11-27*
+*Published: 2026-11-25*
 
-*PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu, Matt Gwilliam, Guangyi Liu, Hongyi Xu, Zhiyang Xu, Ben Caffee, Xin Gao, Yingqing Guo, Ligong Han, Guowei He, Yiyan Hu, Mingjia Huo, Jeff Lai, Xuezhi Liang, Tingting Liao, William Lin, Zihan Liu, Kartik Patwari, Phu Pham, Mohammad Areeb Qazi, Junda Su, etc.*
+*Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/ifm-ai/PAN2)
+[![](https://img.shields.io/badge/GitHub%20Stars-137-blue)](https://github.com/ghost233lism/StateWeaver)
 
 ---
 
 
-**[GameAnything: From Any Inspirations to Playable Game Worlds](https://huggingface.co/papers/2611.29238)** NEW
+**[DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](https://huggingface.co/papers/2611.30844)** NEW
 
-*Published: 2026-11-22*
+*Published: 2026-11-23*
 
-*Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang*
+*Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-116-blue)](https://github.com/AetherLabsAI/GameAnything)
+[![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Henry Yuan*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-5,834-blue)](https://github.com/onehumanbeing/esp32-iphone-agent)
-
----
-
-
-
-
-### 2026-12-02
-
-**[High-Fidelity Image Matting with Pixel-Space Diffusion Transformers](https://huggingface.co/papers/2611.34929)** NEW
-
-*Published: 2026-11-25*
-
-*Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-168-blue)](https://github.com/White-YC/pixelmatte)
-
----
-
-
-**[Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://huggingface.co/papers/2611.31098)** NEW
-
-*Published: 2026-11-26*
-
-*Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, Wei Zhan, Masayoshi Tomizuka, Ruihai Wu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-**[Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://huggingface.co/papers/2611.41771)** NEW
-
-*Published: 2026-11-30*
-
-*Matthias Heyrman, Marco Hutter*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-269-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
-
----
-
-
-**[FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** NEW
-
-*Published: 2026-11-29*
-
-*FrontierVideo Bench Team*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-243-blue)](https://github.com/FrontierVideo/FrontierVideo)
-
----
-
-
-**[Mundo: Towards Customizable World Models](https://huggingface.co/papers/2611.37932)** NEW
-
-*Published: 2026-11-27*
-
-*Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-377-blue)](https://github.com/Luo-Yihang/Mundo)
 
 ---
 
