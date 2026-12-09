@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-09
+
+**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)** NEW
+
+*Published: 2026-12-07*
+
+*Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-849-blue)](https://github.com/shengshu-ai/Vidu-S3)
+
+---
+
+
+**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)** NEW
+
+*Published: 2026-12-07*
+
+*Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-471-blue)](https://github.com/NVlabs/nanolize)
+
+---
+
+
+**[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://huggingface.co/papers/2612.11071)** NEW
+
+*Published: 2026-12-07*
+
+*Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-290-blue)](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni)
+
+---
+
+
+**[Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem](https://huggingface.co/papers/2612.02356)** NEW
+
+*Published: 2026-12-01*
+
+*Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang, Yiling Zhou, Junzhi Ning, Lu Lu, Mouxiao Bian, Yun Zhong, Shaocong Wei, Min Cen, Jiawei Chen, Ye Du, Sida Song, Huihui Xu, Tianbin Li, Diping Song, Jin Ye, Weiqian Zhao, Wei Li, Cheng Tang, Qiujuan Yan, Jinru Ding, Kangkun Mao, Zheng Yuan, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/uni-medical/Sage-Med-Harness)
+
+---
+
+
+**[OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://huggingface.co/papers/2612.02432)** NEW
+
+*Published: 2026-12-01*
+
+*Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/UCSC-VLAA/OpenEmbed)
+
+---
+
+
+
+
 ### 2026-12-08
 
-**[3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822)** NEW
+**[AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-11-28*
 
-*Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yiyan Ji, Heng Chang, Yuanxing Zhang, Wentao Zhang*
+*Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,658-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-**[StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://huggingface.co/papers/2612.07985)** NEW
-
-*Published: 2026-12-04*
-
-*Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/cvg/stereovit)
-
----
-
-
-**[GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](https://huggingface.co/papers/2611.40739)** NEW
-
-*Published: 2026-11-30*
-
-*Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, Songling Liu, Wentao Tan, Xinze Chen, Xiaojie Jin, Xiaoyu Tian, Xiaofeng Wang, Xinyu Zhou, Yifan Chang, Yanping Fu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,420-blue)](https://github.com/open-gigaai/giga-world-policy)
+[![](https://img.shields.io/badge/GitHub%20Stars-140-blue)](https://github.com/InfRec-Cardinal/AAAWorld)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800)** NEW
+**[GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](https://huggingface.co/papers/2611.40739)** NEW
 
-*Published: 2026-11-28*
+*Published: 2026-11-30*
 
-*Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, etc.*
+*Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, Songling Liu, Wentao Tan, Xinze Chen, Xiaojie Jin, Xiaoyu Tian, Xiaofeng Wang, Xinyu Zhou, Yifan Chang, Yanping Fu, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-140-blue)](https://github.com/InfRec-Cardinal/AAAWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,421-blue)](https://github.com/open-gigaai/giga-world-policy)
+
+---
+
+
+**[StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://huggingface.co/papers/2612.07985)** NEW
+
+*Published: 2026-12-04*
+
+*Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-71-blue)](https://github.com/cvg/stereovit)
+
+---
+
+
+**[3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822)** NEW
+
+*Published: 2026-12-03*
+
+*Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yiyan Ji, Heng Chang, Yuanxing Zhang, Wentao Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,662-blue)](https://github.com/OpenDCAI/GameFactory-3A)
 
 ---
 
@@ -111,7 +170,7 @@ Complete history news
 
 *Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-137-blue)](https://github.com/ghost233lism/StateWeaver)
+[![](https://img.shields.io/badge/GitHub%20Stars-161-blue)](https://github.com/ghost233lism/StateWeaver)
 
 ---
 
@@ -137,7 +196,7 @@ Complete history news
 
 *Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-181-blue)](https://github.com/Steller-Chen/VideoRSI-code)
+[![](https://img.shields.io/badge/GitHub%20Stars-334-blue)](https://github.com/Steller-Chen/VideoRSI-code)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-93,722-blue)](https://github.com/PaddlePaddle/PaddleOCR)
-
----
-
-
-
-
-### 2026-12-03
-
-**[Diff4Diff: Differential Activation Quantization for Diffusion Transformers](https://huggingface.co/papers/2611.36272)** NEW
-
-*Published: 2026-11-26*
-
-*Philippe Bich, Chiara Boretti, Hyun-Min Chang, Lukas Cavigelli, Lorenz K Muller*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-410-blue)](https://github.com/huawei-csl/MACaQ)
-
----
-
-
-**[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428)** NEW
-
-*Published: 2026-12-01*
-
-*Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng, Yue Su, Enjun Du, Shihong Huang, Yuzhe Chen, Jiarui Chen, Jiaxin Fang, Kexu Cheng, Hanqing Wang, Xiangnan Wu, Jingwen Wu, Haojing Chen, Ye Huang, Zhenhao Zhang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-94-blue)](https://github.com/GenRender-Hub/Awesome-Generative-Renderers)
-
----
-
-
-**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://huggingface.co/papers/2612.02084)** NEW
-
-*Published: 2026-12-01*
-
-*Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang, Yingpeng Ma, Yun Luo, Yansong Shi, Haodi Lei, Changlian Ma, Yuhan Zhu, Xuyang Hu, Yang Yang, Qi Zhang, Yafu Li, Tong Zhu, Limin Wang, Yu Cheng*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/InternLM/Sage-Interaction)
-
----
-
-
-**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)** NEW
-
-*Published: 2026-12-01*
-
-*Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-283-blue)](https://github.com/microsoft/FreeHand)
-
----
-
-
-**[Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://huggingface.co/papers/2612.00985)** NEW
-
-*Published: 2026-12-01*
-
-*Henry Yuan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-5,834-blue)](https://github.com/onehumanbeing/esp32-iphone-agent)
 
 ---
 
