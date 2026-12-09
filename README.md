@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-08]**
+### **[2026-12-09]**
 
-[**3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video**](https://huggingface.co/papers/2612.03822) （**New**）
+[**Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming**](https://huggingface.co/papers/2612.05429) （**New**）
 
-*Published: 2026-12-03*
+*Published: 2026-12-07*
 
-<font color="gray">Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yi - [arXiv]</font>
+<font color="gray">Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,658-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-[**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**](https://huggingface.co/papers/2612.07985) （**New**）
-
-*Published: 2026-12-04*
-
-<font color="gray">Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/cvg/stereovit)
+[![](https://img.shields.io/badge/GitHub%20Stars-849-blue)](https://github.com/shengshu-ai/Vidu-S3)
 
 ---
 
 
-[**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**](https://huggingface.co/papers/2611.40739) （**New**）
+[**Nanolize Code with Agents**](https://huggingface.co/papers/2612.10354) （**New**）
 
-*Published: 2026-11-30*
+*Published: 2026-12-07*
 
-<font color="gray">Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, So - [arXiv]</font>
+<font color="gray">Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,420-blue)](https://github.com/open-gigaai/giga-world-policy)
-
----
-
-
-[**Native Scalable Memory Models with Transformers**](https://huggingface.co/papers/2611.37432) （**New**）
-
-*Published: 2026-11-27*
-
-<font color="gray">Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/hustvl/MeT)
+[![](https://img.shields.io/badge/GitHub%20Stars-471-blue)](https://github.com/NVlabs/nanolize)
 
 ---
 
 
-[**AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?**](https://huggingface.co/papers/2611.38800) （**New**）
+[**LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction**](https://huggingface.co/papers/2612.11071) （**New**）
 
-*Published: 2026-11-28*
+*Published: 2026-12-07*
 
-<font color="gray">Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan - [arXiv]</font>
+<font color="gray">Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-140-blue)](https://github.com/InfRec-Cardinal/AAAWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-290-blue)](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni)
+
+---
+
+
+[**Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem**](https://huggingface.co/papers/2612.02356) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang, Yiling Zhou, Junzhi Ning, Lu Lu, Mouxiao Bian, Yun Zhong, Shaocong Wei, Min Cen, Jiawei Chen, Ye Du, Sida Song, Huihui Xu, Tianbin Li, Diping Song, J - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/uni-medical/Sage-Med-Harness)
+
+---
+
+
+[**OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights**](https://huggingface.co/papers/2612.02432) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/UCSC-VLAA/OpenEmbed)
 
 ---
 
