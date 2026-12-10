@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-10
+
+**[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)** NEW
+
+*Published: 2026-12-07*
+
+*Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-502-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
+
+---
+
+
+**[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)** NEW
+
+*Published: 2026-12-08*
+
+*Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-778-blue)](https://github.com/adventists-ai/sophon-realtime)
+
+---
+
+
+**[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** NEW
+
+*Published: 2026-12-08*
+
+*Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-247-blue)](https://github.com/aiming-lab/RSI-Exam) ![](https://img.shields.io/badge/Citations-6-9cf)
+
+---
+
+
+**[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://huggingface.co/papers/2612.11416)** NEW
+
+*Published: 2026-12-07*
+
+*Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-160-blue)](https://github.com/om-ai-lab/VLX-Decide)
+
+---
+
+
+**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)** NEW
+
+*Published: 2026-12-08*
+
+*Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-117-blue)](https://github.com/AmphionTeam/AmphionLive)
+
+---
+
+
+
+
 ### 2026-12-09
 
-**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)** NEW
+**[OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://huggingface.co/papers/2612.02432)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-01*
 
-*Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, etc.*
+*Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-849-blue)](https://github.com/shengshu-ai/Vidu-S3)
-
----
-
-
-**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)** NEW
-
-*Published: 2026-12-07*
-
-*Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-471-blue)](https://github.com/NVlabs/nanolize)
-
----
-
-
-**[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://huggingface.co/papers/2612.11071)** NEW
-
-*Published: 2026-12-07*
-
-*Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-290-blue)](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni)
+[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/UCSC-VLAA/OpenEmbed)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://huggingface.co/papers/2612.02432)** NEW
+**[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://huggingface.co/papers/2612.11071)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-12-07*
 
-*Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie*
+*Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/UCSC-VLAA/OpenEmbed)
+[![](https://img.shields.io/badge/GitHub%20Stars-294-blue)](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni)
+
+---
+
+
+**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)** NEW
+
+*Published: 2026-12-07*
+
+*Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-523-blue)](https://github.com/NVlabs/nanolize)
+
+---
+
+
+**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)** NEW
+
+*Published: 2026-12-07*
+
+*Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-925-blue)](https://github.com/shengshu-ai/Vidu-S3)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-617-blue)](https://github.com/LumineResearch/Lumine2)
-
----
-
-
-
-
-### 2026-12-04
-
-**[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)** NEW
-
-*Published: 2026-12-01*
-
-*Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, Bang Zhang, Yawen Zeng, Shaofeng Zhang, Dayiheng Liu, Fei Huang, Yu Cheng, Bo Zheng, Xiaoyong Zhu, Houwen Peng, Zhibo Yang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-69-blue)](https://github.com/PrevisWorld/PrevisWorld)
-
----
-
-
-**[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362)** NEW
-
-*Published: 2026-12-02*
-
-*Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz, Zhiyang Dou, Zhen Wu, Zihan Wang, Shuangyu Xie, Kaiyuan Chen, Yuxin Chen, Thomas Tian, Boris Ivanovic, Yi Ru Wang, Kolento Hou, Yuxuan Kuang, Xiangtong Yao, Yi Xie, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-71-blue)](https://github.com/MirroS-Lab/EmbodiVerse)
-
----
-
-
-**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)** NEW
-
-*Published: 2026-12-01*
-
-*Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-95-blue)](https://github.com/molinx-ai/Neso)
-
----
-
-
-**[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://huggingface.co/papers/2612.01413)** NEW
-
-*Published: 2026-12-02*
-
-*Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua, Zihao Wu, Yifan Dai, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Ruichuan An, Zhen Hao Wong, Mingrui Chen, Yang Shi, Hongcheng Gao, Heng Chang, jinhaozhang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,580-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-**[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)** NEW
-
-*Published: 2026-12-02*
-
-*Cheng Cui, Zhichao Liu, Yubo Zhang, Mengjie Wang, Jiyu Zhuang, Yizhan Huang, Changda Zhou, Yannian Fu, Qunyi Xie, Xiaolong Ma, Hongbin Zhang, Yi Yang, Lei Jia*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-93,722-blue)](https://github.com/PaddlePaddle/PaddleOCR)
 
 ---
 
