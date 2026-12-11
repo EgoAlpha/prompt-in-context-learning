@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-11
+
+**[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** NEW
+
+*Published: 2026-12-09*
+
+*Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,911-blue)](https://github.com/Tencent/WeMM-Embedding)
+
+---
+
+
+**[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)** NEW
+
+*Published: 2026-12-03*
+
+*Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/naver-ai/seoul-world-model-2)
+
+---
+
+
+**[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329)** NEW
+
+*Published: 2026-12-02*
+
+*Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/imbernoulli/fantastic-ml)
+
+---
+
+
+**[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://huggingface.co/papers/2612.04415)** NEW
+
+*Published: 2026-12-01*
+
+*Junwei Yu, Tsung-Han Wu, Zirui Wang, Fangzhou Zhao, Guanyou Li, Joseph E. Gonzalez, Adam Yala, David M. Chan, XuDong Wang, Trevor Darrell*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-84-blue)](https://github.com/InSync-robotics/InSync)
+
+---
+
+
+**[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)** NEW
+
+*Published: 2026-12-08*
+
+*Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)
+
+---
+
+
+
+
 ### 2026-12-10
 
-**[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)** NEW
-
-*Published: 2026-12-07*
-
-*Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-502-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
-
----
-
-
-**[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)** NEW
+**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)** NEW
 
 *Published: 2026-12-08*
 
-*Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao*
+*Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-778-blue)](https://github.com/adventists-ai/sophon-realtime)
-
----
-
-
-**[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** NEW
-
-*Published: 2026-12-08*
-
-*Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-247-blue)](https://github.com/aiming-lab/RSI-Exam) ![](https://img.shields.io/badge/Citations-6-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-139-blue)](https://github.com/AmphionTeam/AmphionLive)
 
 ---
 
@@ -52,18 +89,40 @@ Complete history news
 
 *Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-160-blue)](https://github.com/om-ai-lab/VLX-Decide)
+[![](https://img.shields.io/badge/GitHub%20Stars-174-blue)](https://github.com/om-ai-lab/VLX-Decide)
 
 ---
 
 
-**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)** NEW
+**[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** NEW
 
 *Published: 2026-12-08*
 
-*Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu*
+*Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-117-blue)](https://github.com/AmphionTeam/AmphionLive)
+[![](https://img.shields.io/badge/GitHub%20Stars-256-blue)](https://github.com/aiming-lab/RSI-Exam) ![](https://img.shields.io/badge/Citations-6-9cf)
+
+---
+
+
+**[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)** NEW
+
+*Published: 2026-12-08*
+
+*Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-784-blue)](https://github.com/adventists-ai/sophon-realtime)
+
+---
+
+
+**[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)** NEW
+
+*Published: 2026-12-07*
+
+*Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-503-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
 
 ---
 
@@ -196,7 +255,7 @@ Complete history news
 
 *Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-116-blue)](https://github.com/AetherLabsAI/GameAnything)
+[![](https://img.shields.io/badge/GitHub%20Stars-183-blue)](https://github.com/AetherLabsAI/GameAnything)
 
 ---
 
@@ -266,7 +325,7 @@ Complete history news
 
 *Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/zgcagi/Recurloop)
+[![](https://img.shields.io/badge/GitHub%20Stars-105-blue)](https://github.com/zgcagi/Recurloop)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/phai-lab/ViewNext)
+[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/phai-lab/ViewNext)
 
 ---
 
@@ -288,7 +347,7 @@ Complete history news
 
 *Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/allenai/dr-tulu2)
+[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/allenai/dr-tulu2)
 
 ---
 
@@ -299,66 +358,7 @@ Complete history news
 
 *Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/NVlabs/USDCraft)
-
----
-
-
-
-
-### 2026-12-05
-
-**[TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654)** NEW
-
-*Published: 2026-12-03*
-
-*Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-227-blue)](https://github.com/TensorLean/TensorLean)
-
----
-
-
-**[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** NEW
-
-*Published: 2026-12-03*
-
-*Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, Han Cai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-476-blue)](https://github.com/NVlabs/AnyFlow)
-
----
-
-
-**[ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://huggingface.co/papers/2612.05986)** NEW
-
-*Published: 2026-12-03*
-
-*Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Xue Zheng, Wenlin Liu, Yun Wang, Junfeng Ni, Mingju Gao, Hongyu Pan, Yilun Chen, Zhongxu Sun, Yandan Yang, Fei Yu, Zengye Ge, Mingchao Sun, Yu Liu, Yongchang Zhang, Zhicheng Liu, Zhe Gao, Tingbing Xu, Jiacheng Sui, Junnan Lai, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,636-blue)](https://github.com/amap-cvlab/ABot-World)
-
----
-
-
-**[SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://huggingface.co/papers/2612.06090)** NEW
-
-*Published: 2026-12-03*
-
-*Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-582-blue)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
-
----
-
-
-**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)** NEW
-
-*Published: 2026-12-01*
-
-*Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-617-blue)](https://github.com/LumineResearch/Lumine2)
+[![](https://img.shields.io/badge/GitHub%20Stars-310-blue)](https://github.com/NVlabs/USDCraft)
 
 ---
 
