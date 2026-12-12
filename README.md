@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-11]**
+### **[2026-12-12]**
 
-[**WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**](https://huggingface.co/papers/2612.15097) （**New**）
+[**KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning**](https://huggingface.co/papers/2612.13730) （**New**）
+
+*Published: 2026-08-11*
+
+<font color="gray">Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qia - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-19,764-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+[**Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**](https://huggingface.co/papers/2612.15631) （**New**）
 
 *Published: 2026-12-09*
 
-<font color="gray">Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu - [arXiv]</font>
+<font color="gray">Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,911-blue)](https://github.com/Tencent/WeMM-Embedding)
-
----
-
-
-[**Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky**](https://huggingface.co/papers/2612.05086) （**New**）
-
-*Published: 2026-12-03*
-
-<font color="gray">Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/naver-ai/seoul-world-model-2)
+[![](https://img.shields.io/badge/GitHub%20Stars-2,599-blue)](https://github.com/QwenLM/Qwen-SVG)
 
 ---
 
 
-[**Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research**](https://huggingface.co/papers/2612.03329) （**New**）
+[**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**](https://huggingface.co/papers/2612.17172) （**New**）
 
-*Published: 2026-12-02*
+*Published: 2026-12-10*
 
-<font color="gray">Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu X - [arXiv]</font>
+<font color="gray">Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wa - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/imbernoulli/fantastic-ml)
-
----
-
-
-[**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning**](https://huggingface.co/papers/2612.04415) （**New**）
-
-*Published: 2026-12-01*
-
-<font color="gray">Junwei Yu, Tsung-Han Wu, Zirui Wang, Fangzhou Zhao, Guanyou Li, Joseph E. Gonzalez, Adam Yala, David M. Chan, XuDong Wang, Trevor Darrell - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-84-blue)](https://github.com/InSync-robotics/InSync)
+[![](https://img.shields.io/badge/GitHub%20Stars-391-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
 
 ---
 
 
-[**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**](https://huggingface.co/papers/2612.13700) （**New**）
+[**Code as Pixels: Language Model Programs for Better Image Diffusion**](https://huggingface.co/papers/2612.17346) （**New**）
 
-*Published: 2026-12-08*
+*Published: 2026-12-10*
 
-<font color="gray">Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng - [arXiv]</font>
+<font color="gray">Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)
+[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/Hongyang-Du/code_as_pixels)
+
+---
+
+
+[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://huggingface.co/papers/2612.17181) （**New**）
+
+*Published: 2026-12-10*
+
+<font color="gray">Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, S - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-188-blue)](https://github.com/Halley-Lab/Awesome-3D-Coding)
 
 ---
 
