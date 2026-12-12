@@ -11,37 +11,74 @@ Complete history news
 
 
 
-### 2026-12-11
+### 2026-12-12
 
-**[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** NEW
+**[KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://huggingface.co/papers/2612.13730)** NEW
+
+*Published: 2026-08-11*
+
+*Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-19,764-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)** NEW
 
 *Published: 2026-12-09*
 
-*Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu*
+*Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,911-blue)](https://github.com/Tencent/WeMM-Embedding)
-
----
-
-
-**[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)** NEW
-
-*Published: 2026-12-03*
-
-*Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/naver-ai/seoul-world-model-2)
+[![](https://img.shields.io/badge/GitHub%20Stars-2,599-blue)](https://github.com/QwenLM/Qwen-SVG)
 
 ---
 
 
-**[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329)** NEW
+**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://huggingface.co/papers/2612.17172)** NEW
 
-*Published: 2026-12-02*
+*Published: 2026-12-10*
 
-*Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, etc.*
+*Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/imbernoulli/fantastic-ml)
+[![](https://img.shields.io/badge/GitHub%20Stars-391-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
+
+---
+
+
+**[Code as Pixels: Language Model Programs for Better Image Diffusion](https://huggingface.co/papers/2612.17346)** NEW
+
+*Published: 2026-12-10*
+
+*Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/Hongyang-Du/code_as_pixels)
+
+---
+
+
+**[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://huggingface.co/papers/2612.17181)** NEW
+
+*Published: 2026-12-10*
+
+*Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-188-blue)](https://github.com/Halley-Lab/Awesome-3D-Coding)
+
+---
+
+
+
+
+### 2026-12-11
+
+**[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)** NEW
+
+*Published: 2026-12-08*
+
+*Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)** NEW
+**[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329)** NEW
 
-*Published: 2026-12-08*
+*Published: 2026-12-02*
 
-*Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng*
+*Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/imbernoulli/fantastic-ml)
+
+---
+
+
+**[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)** NEW
+
+*Published: 2026-12-03*
+
+*Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/naver-ai/seoul-world-model-2)
+
+---
+
+
+**[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** NEW
+
+*Published: 2026-12-09*
+
+*Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,919-blue)](https://github.com/Tencent/WeMM-Embedding)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
-
----
-
-
-
-
-### 2026-12-06
-
-**[VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://huggingface.co/papers/2611.38151)** NEW
-
-*Published: 2026-11-27*
-
-*Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-334-blue)](https://github.com/Steller-Chen/VideoRSI-code)
-
----
-
-
-**[Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907)** NEW
-
-*Published: 2026-12-02*
-
-*Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-105-blue)](https://github.com/zgcagi/Recurloop)
-
----
-
-
-**[Diffusion-Based View Synthesis Revisited](https://huggingface.co/papers/2612.06207)** NEW
-
-*Published: 2026-12-03*
-
-*Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/phai-lab/ViewNext)
-
----
-
-
-**[DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://huggingface.co/papers/2612.02821)** NEW
-
-*Published: 2026-12-01*
-
-*Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/allenai/dr-tulu2)
-
----
-
-
-**[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** NEW
-
-*Published: 2026-12-02*
-
-*Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-310-blue)](https://github.com/NVlabs/USDCraft)
 
 ---
 
