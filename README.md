@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-12]**
+### **[2026-12-13]**
 
-[**KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning**](https://huggingface.co/papers/2612.13730) （**New**）
+[**4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution**](https://huggingface.co/papers/2612.01299) （**New**）
 
-*Published: 2026-08-11*
+*Published: 2026-12-01*
 
-<font color="gray">Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qia - [arXiv]</font>
+<font color="gray">Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-19,764-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-[**Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**](https://huggingface.co/papers/2612.15631) （**New**）
-
-*Published: 2026-12-09*
-
-<font color="gray">Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,599-blue)](https://github.com/QwenLM/Qwen-SVG)
+[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
 
 ---
 
 
-[**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**](https://huggingface.co/papers/2612.17172) （**New**）
+[**Code Any Shape: Feedforward 3D Program Generation from a Single Image**](https://huggingface.co/papers/2612.11712) （**New**）
 
-*Published: 2026-12-10*
+*Published: 2026-12-07*
 
-<font color="gray">Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wa - [arXiv]</font>
+<font color="gray">Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-391-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
-
----
-
-
-[**Code as Pixels: Language Model Programs for Better Image Diffusion**](https://huggingface.co/papers/2612.17346) （**New**）
-
-*Published: 2026-12-10*
-
-<font color="gray">Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/Hongyang-Du/code_as_pixels)
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/dyfcalid/code-any-shape)
 
 ---
 
 
-[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://huggingface.co/papers/2612.17181) （**New**）
+[**ECOS: Exploration-Calibrated On-Policy Self-Distillation**](https://huggingface.co/papers/2612.09310) （**New**）
 
-*Published: 2026-12-10*
+*Published: 2026-12-06*
 
-<font color="gray">Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, S - [arXiv]</font>
+<font color="gray">Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-188-blue)](https://github.com/Halley-Lab/Awesome-3D-Coding)
+[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/AMAP-ML/ECOS)
+
+---
+
+
+[**What and Where: Side-Decoupled Language-Image Pre-Training**](https://huggingface.co/papers/2612.02243) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Jinghua Hou, Zhe Liu, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/hku-sail/SdLIP)
+
+---
+
+
+[**LoopViM: Looped Visual Memory Transformer**](https://huggingface.co/papers/2612.11715) （**New**）
+
+*Published: 2026-12-08*
+
+<font color="gray">Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/Inception3D/LoopViM)
 
 ---
 
