@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-13
+
+**[4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://huggingface.co/papers/2612.01299)** NEW
+
+*Published: 2026-12-01*
+
+*Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
+
+---
+
+
+**[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://huggingface.co/papers/2612.11712)** NEW
+
+*Published: 2026-12-07*
+
+*Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/dyfcalid/code-any-shape)
+
+---
+
+
+**[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310)** NEW
+
+*Published: 2026-12-06*
+
+*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/AMAP-ML/ECOS)
+
+---
+
+
+**[What and Where: Side-Decoupled Language-Image Pre-Training](https://huggingface.co/papers/2612.02243)** NEW
+
+*Published: 2026-12-01*
+
+*Jinghua Hou, Zhe Liu, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/hku-sail/SdLIP)
+
+---
+
+
+**[LoopViM: Looped Visual Memory Transformer](https://huggingface.co/papers/2612.11715)** NEW
+
+*Published: 2026-12-08*
+
+*Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/Inception3D/LoopViM)
+
+---
+
+
+
+
 ### 2026-12-12
 
-**[KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://huggingface.co/papers/2612.13730)** NEW
-
-*Published: 2026-08-11*
-
-*Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-19,764-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)** NEW
-
-*Published: 2026-12-09*
-
-*Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,599-blue)](https://github.com/QwenLM/Qwen-SVG)
-
----
-
-
-**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://huggingface.co/papers/2612.17172)** NEW
+**[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://huggingface.co/papers/2612.17181)** NEW
 
 *Published: 2026-12-10*
 
-*Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou*
+*Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-391-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
+[![](https://img.shields.io/badge/GitHub%20Stars-193-blue)](https://github.com/Halley-Lab/Awesome-3D-Coding)
 
 ---
 
@@ -52,18 +89,40 @@ Complete history news
 
 *Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/Hongyang-Du/code_as_pixels)
+[![](https://img.shields.io/badge/GitHub%20Stars-229-blue)](https://github.com/Hongyang-Du/code_as_pixels)
 
 ---
 
 
-**[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://huggingface.co/papers/2612.17181)** NEW
+**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://huggingface.co/papers/2612.17172)** NEW
 
 *Published: 2026-12-10*
 
-*Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, etc.*
+*Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-188-blue)](https://github.com/Halley-Lab/Awesome-3D-Coding)
+[![](https://img.shields.io/badge/GitHub%20Stars-396-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
+
+---
+
+
+**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)** NEW
+
+*Published: 2026-12-09*
+
+*Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-2,661-blue)](https://github.com/QwenLM/Qwen-SVG)
+
+---
+
+
+**[KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://huggingface.co/papers/2612.13730)** NEW
+
+*Published: 2026-08-11*
+
+*Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-19,762-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yiyan Ji, Heng Chang, Yuanxing Zhang, Wentao Zhang*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-1,662-blue)](https://github.com/OpenDCAI/GameFactory-3A)
-
----
-
-
-
-
-### 2026-12-07
-
-**[GameAnything: From Any Inspirations to Playable Game Worlds](https://huggingface.co/papers/2611.29238)** NEW
-
-*Published: 2026-11-22*
-
-*Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, Biwei Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-183-blue)](https://github.com/AetherLabsAI/GameAnything)
-
----
-
-
-**[PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning](https://huggingface.co/papers/2611.38268)** NEW
-
-*Published: 2026-11-27*
-
-*PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu, Matt Gwilliam, Guangyi Liu, Hongyi Xu, Zhiyang Xu, Ben Caffee, Xin Gao, Yingqing Guo, Ligong Han, Guowei He, Yiyan Hu, Mingjia Huo, Jeff Lai, Xuezhi Liang, Tingting Liao, William Lin, Zihan Liu, Kartik Patwari, Phu Pham, Mohammad Areeb Qazi, Junda Su, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-133-blue)](https://github.com/ifm-ai/PAN2)
-
----
-
-
-**[PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://huggingface.co/papers/2611.37942)** NEW
-
-*Published: 2026-11-27*
-
-*Stephen Chung, Wenyu Du*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-129-blue)](https://github.com/dualverse-ai/pocketrl)
-
----
-
-
-**[StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://huggingface.co/papers/2611.34290)** NEW
-
-*Published: 2026-11-25*
-
-*Modi Jin, Xuying Zhang, Yijing Guo, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-161-blue)](https://github.com/ghost233lism/StateWeaver)
-
----
-
-
-**[DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](https://huggingface.co/papers/2611.30844)** NEW
-
-*Published: 2026-11-23*
-
-*Lernie Li, Yuanliu Liu, Pengfei Xiong, Wei Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-155-blue)](https://github.com/OneBoxCream/DyLoMo-DiT)
 
 ---
 
