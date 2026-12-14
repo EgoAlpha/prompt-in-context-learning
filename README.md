@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-13]**
+### **[2026-12-14]**
 
-[**4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution**](https://huggingface.co/papers/2612.01299) （**New**）
+[**EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation**](https://huggingface.co/papers/2612.08518) （**New**）
 
-*Published: 2026-12-01*
+*Published: 2026-12-05*
 
-<font color="gray">Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu - [arXiv]</font>
+<font color="gray">Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
+[![](https://img.shields.io/badge/GitHub%20Stars-88-blue)](https://github.com/Goya-ye/Everworld_main)
 
 ---
 
 
-[**Code Any Shape: Feedforward 3D Program Generation from a Single Image**](https://huggingface.co/papers/2612.11712) （**New**）
+[**Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents**](https://huggingface.co/papers/2612.00978) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaomi - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kairos-agi/kairos32)
+
+---
+
+
+[**Armil: Verifiable Recursive Self-Improvement of AI Infrastructure**](https://huggingface.co/papers/2612.11567) （**New**）
 
 *Published: 2026-12-07*
 
-<font color="gray">Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille - [arXiv]</font>
+<font color="gray">Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/dyfcalid/code-any-shape)
-
----
-
-
-[**ECOS: Exploration-Calibrated On-Policy Self-Distillation**](https://huggingface.co/papers/2612.09310) （**New**）
-
-*Published: 2026-12-06*
-
-<font color="gray">Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/AMAP-ML/ECOS)
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/INTOSYN/aritheia)
 
 ---
 
 
-[**What and Where: Side-Decoupled Language-Image Pre-Training**](https://huggingface.co/papers/2612.02243) （**New**）
+[**EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback**](https://huggingface.co/papers/2612.02431) （**New**）
 
 *Published: 2026-12-01*
 
-<font color="gray">Jinghua Hou, Zhe Liu, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao - [arXiv]</font>
+<font color="gray">Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/hku-sail/SdLIP)
+[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/microsoft/EvalOpt)
 
 ---
 
 
-[**LoopViM: Looped Visual Memory Transformer**](https://huggingface.co/papers/2612.11715) （**New**）
+[**BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation**](https://huggingface.co/papers/2612.04855) （**New**）
 
-*Published: 2026-12-08*
+*Published: 2026-12-03*
 
-<font color="gray">Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen - [arXiv]</font>
+<font color="gray">Weikai Huang, An Yan, Luyu Yang, Jieyu Zhang, Ziqi Ma, Sijun Li, Jared Darlington, Hongqiao Chen, Bohao Chen, Chenhao Zheng, Letian Zhang, Silvio Savarese, Georgia Gkioxari, Zhongzheng Ren, Ranjay Kri - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/Inception3D/LoopViM)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/SalesforceAIResearch/BLIP-3D)
 
 ---
 
