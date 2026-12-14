@@ -11,37 +11,74 @@ Complete history news
 
 
 
-### 2026-12-13
+### 2026-12-14
 
-**[4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://huggingface.co/papers/2612.01299)** NEW
+**[EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation](https://huggingface.co/papers/2612.08518)** NEW
+
+*Published: 2026-12-05*
+
+*Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-88-blue)](https://github.com/Goya-ye/Everworld_main)
+
+---
+
+
+**[Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://huggingface.co/papers/2612.00978)** NEW
 
 *Published: 2026-12-01*
 
-*Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu*
+*Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kairos-agi/kairos32)
 
 ---
 
 
-**[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://huggingface.co/papers/2612.11712)** NEW
+**[Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://huggingface.co/papers/2612.11567)** NEW
 
 *Published: 2026-12-07*
 
-*Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille*
+*Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/dyfcalid/code-any-shape)
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/INTOSYN/aritheia)
 
 ---
 
 
-**[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310)** NEW
+**[EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://huggingface.co/papers/2612.02431)** NEW
 
-*Published: 2026-12-06*
+*Published: 2026-12-01*
 
-*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
+*Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/AMAP-ML/ECOS)
+[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/microsoft/EvalOpt)
+
+---
+
+
+**[BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation](https://huggingface.co/papers/2612.04855)** NEW
+
+*Published: 2026-12-03*
+
+*Weikai Huang, An Yan, Luyu Yang, Jieyu Zhang, Ziqi Ma, Sijun Li, Jared Darlington, Hongqiao Chen, Bohao Chen, Chenhao Zheng, Letian Zhang, Silvio Savarese, Georgia Gkioxari, Zhongzheng Ren, Ranjay Krishna, Zeyuan Chen, Ran Xu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/SalesforceAIResearch/BLIP-3D)
+
+---
+
+
+
+
+### 2026-12-13
+
+**[LoopViM: Looped Visual Memory Transformer](https://huggingface.co/papers/2612.11715)** NEW
+
+*Published: 2026-12-08*
+
+*Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/Inception3D/LoopViM)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[LoopViM: Looped Visual Memory Transformer](https://huggingface.co/papers/2612.11715)** NEW
+**[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310)** NEW
 
-*Published: 2026-12-08*
+*Published: 2026-12-06*
 
-*Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen*
+*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/Inception3D/LoopViM)
+[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/AMAP-ML/ECOS)
+
+---
+
+
+**[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://huggingface.co/papers/2612.11712)** NEW
+
+*Published: 2026-12-07*
+
+*Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/dyfcalid/code-any-shape)
+
+---
+
+
+**[4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://huggingface.co/papers/2612.01299)** NEW
+
+*Published: 2026-12-01*
+
+*Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, etc.*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-925-blue)](https://github.com/shengshu-ai/Vidu-S3)
-
----
-
-
-
-
-### 2026-12-08
-
-**[AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800)** NEW
-
-*Published: 2026-11-28*
-
-*Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-140-blue)](https://github.com/InfRec-Cardinal/AAAWorld)
-
----
-
-
-**[Native Scalable Memory Models with Transformers](https://huggingface.co/papers/2611.37432)** NEW
-
-*Published: 2026-11-27*
-
-*Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/hustvl/MeT)
-
----
-
-
-**[GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](https://huggingface.co/papers/2611.40739)** NEW
-
-*Published: 2026-11-30*
-
-*Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, Songling Liu, Wentao Tan, Xinze Chen, Xiaojie Jin, Xiaoyu Tian, Xiaofeng Wang, Xinyu Zhou, Yifan Chang, Yanping Fu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,421-blue)](https://github.com/open-gigaai/giga-world-policy)
-
----
-
-
-**[StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://huggingface.co/papers/2612.07985)** NEW
-
-*Published: 2026-12-04*
-
-*Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-71-blue)](https://github.com/cvg/stereovit)
-
----
-
-
-**[3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822)** NEW
-
-*Published: 2026-12-03*
-
-*Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yiyan Ji, Heng Chang, Yuanxing Zhang, Wentao Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,662-blue)](https://github.com/OpenDCAI/GameFactory-3A)
 
 ---
 
