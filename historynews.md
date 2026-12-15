@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-14
+### 2026-12-15
 
-**[EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation](https://huggingface.co/papers/2612.08518)** NEW
+**[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://huggingface.co/papers/2612.18627)** NEW
 
-*Published: 2026-12-05*
+*Published: 2026-12-11*
 
-*Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue*
+*Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-88-blue)](https://github.com/Goya-ye/Everworld_main)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,914-blue)](https://github.com/RLinf/RPent)
 
 ---
 
 
-**[Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://huggingface.co/papers/2612.00978)** NEW
+**[Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://huggingface.co/papers/2612.18943)** NEW
+
+*Published: 2026-12-11*
+
+*Shengming Yin, Zhening Liu, Ningyuan Tang, Zekai Zhang, Yanran Zhang, Chenyang Zhu, Kun Yan, Xiao Xu, Jiahao Li, Kaiyuan Gao, Yuxiang Chen, Jie Zhang, Xiaoyue Chen, Zikai Zhou, Lihan Jiang, Donghao Zhou, Shuo Cao, Zihao Liu, Binxuan Zhao, Jiahao Wang, Qihang Ai, Rui Song, Yitong Wang, Zhendong Wang, Yan Shu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-2,354-blue)](https://github.com/QwenLM/Qwen-Image-2.1)
+
+---
+
+
+**[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://huggingface.co/papers/2612.12697)** NEW
+
+*Published: 2026-12-09*
+
+*Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/Soul-AILab/Loxi-Edit)
+
+---
+
+
+**[CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890)** NEW
+
+*Published: 2026-12-04*
+
+*Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/robingg1/CodeV)
+
+---
+
+
+**[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://huggingface.co/papers/2612.13193)** NEW
+
+*Published: 2026-12-08*
+
+*Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/robota-ai/robota)
+
+---
+
+
+
+
+### 2026-12-14
+
+**[BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation](https://huggingface.co/papers/2612.04855)** NEW
+
+*Published: 2026-12-03*
+
+*Weikai Huang, An Yan, Luyu Yang, Jieyu Zhang, Ziqi Ma, Sijun Li, Jared Darlington, Hongqiao Chen, Bohao Chen, Chenhao Zheng, Letian Zhang, Silvio Savarese, Georgia Gkioxari, Zhongzheng Ren, Ranjay Krishna, Zeyuan Chen, Ran Xu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-222-blue)](https://github.com/SalesforceAIResearch/BLIP-3D)
+
+---
+
+
+**[EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://huggingface.co/papers/2612.02431)** NEW
 
 *Published: 2026-12-01*
 
-*Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, etc.*
+*Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kairos-agi/kairos32)
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/microsoft/EvalOpt)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://huggingface.co/papers/2612.02431)** NEW
+**[Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://huggingface.co/papers/2612.00978)** NEW
 
 *Published: 2026-12-01*
 
-*Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo*
+*Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/microsoft/EvalOpt)
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kairos-agi/kairos32)
 
 ---
 
 
-**[BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation](https://huggingface.co/papers/2612.04855)** NEW
+**[EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation](https://huggingface.co/papers/2612.08518)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-12-05*
 
-*Weikai Huang, An Yan, Luyu Yang, Jieyu Zhang, Ziqi Ma, Sijun Li, Jared Darlington, Hongqiao Chen, Bohao Chen, Chenhao Zheng, Letian Zhang, Silvio Savarese, Georgia Gkioxari, Zhongzheng Ren, Ranjay Krishna, Zeyuan Chen, Ran Xu*
+*Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/SalesforceAIResearch/BLIP-3D)
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/Goya-ye/Everworld_main)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-503-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
-
----
-
-
-
-
-### 2026-12-09
-
-**[OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://huggingface.co/papers/2612.02432)** NEW
-
-*Published: 2026-12-01*
-
-*Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/UCSC-VLAA/OpenEmbed)
-
----
-
-
-**[Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem](https://huggingface.co/papers/2612.02356)** NEW
-
-*Published: 2026-12-01*
-
-*Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang, Yiling Zhou, Junzhi Ning, Lu Lu, Mouxiao Bian, Yun Zhong, Shaocong Wei, Min Cen, Jiawei Chen, Ye Du, Sida Song, Huihui Xu, Tianbin Li, Diping Song, Jin Ye, Weiqian Zhao, Wei Li, Cheng Tang, Qiujuan Yan, Jinru Ding, Kangkun Mao, Zheng Yuan, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/uni-medical/Sage-Med-Harness)
-
----
-
-
-**[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://huggingface.co/papers/2612.11071)** NEW
-
-*Published: 2026-12-07*
-
-*Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-294-blue)](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni)
-
----
-
-
-**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)** NEW
-
-*Published: 2026-12-07*
-
-*Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-523-blue)](https://github.com/NVlabs/nanolize)
-
----
-
-
-**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)** NEW
-
-*Published: 2026-12-07*
-
-*Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-925-blue)](https://github.com/shengshu-ai/Vidu-S3)
 
 ---
 
