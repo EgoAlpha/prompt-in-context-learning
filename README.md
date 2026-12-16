@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-15]**
+### **[2026-12-16]**
 
-[**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**](https://huggingface.co/papers/2612.18627) （**New**）
+[**WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation**](https://huggingface.co/papers/2612.01618) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
+
+---
+
+
+[**CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications**](https://huggingface.co/papers/2612.18082) （**New**）
 
 *Published: 2026-12-11*
 
-<font color="gray">Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu C - [arXiv]</font>
+<font color="gray">CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin  - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,914-blue)](https://github.com/RLinf/RPent)
-
----
-
-
-[**Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**](https://huggingface.co/papers/2612.18943) （**New**）
-
-*Published: 2026-12-11*
-
-<font color="gray">Shengming Yin, Zhening Liu, Ningyuan Tang, Zekai Zhang, Yanran Zhang, Chenyang Zhu, Kun Yan, Xiao Xu, Jiahao Li, Kaiyuan Gao, Yuxiang Chen, Jie Zhang, Xiaoyue Chen, Zikai Zhou, Lihan Jiang, Donghao Zh - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,354-blue)](https://github.com/QwenLM/Qwen-Image-2.1)
+[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
 
 ---
 
 
-[**Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams**](https://huggingface.co/papers/2612.12697) （**New**）
+[**Irodori-TTS v5 Technical Report**](https://huggingface.co/papers/2612.20156) （**New**）
 
-*Published: 2026-12-09*
+*Published: 2026-12-12*
 
-<font color="gray">Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang - [arXiv]</font>
+<font color="gray">Chihiro Arata - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/Soul-AILab/Loxi-Edit)
-
----
-
-
-[**CodeV: Taming Video Generation via Agentic Coding**](https://huggingface.co/papers/2612.07890) （**New**）
-
-*Published: 2026-12-04*
-
-<font color="gray">Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/robingg1/CodeV)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,884-blue)](https://github.com/Aratako/Irodori-TTS)
 
 ---
 
 
-[**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**](https://huggingface.co/papers/2612.13193) （**New**）
+[**Valen-Decision-1.5 Technical Report**](https://huggingface.co/papers/2612.19976) （**New**）
 
-*Published: 2026-12-08*
+*Published: 2026-12-12*
 
-<font color="gray">Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai - [arXiv]</font>
+<font color="gray">Valen-Team - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/robota-ai/robota)
+[![](https://img.shields.io/badge/GitHub%20Stars-979-blue)](https://github.com/Valen-Team/Valen)
+
+---
+
+
+[**WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**](https://huggingface.co/papers/2612.11702) （**New**）
+
+*Published: 2026-12-07*
+
+<font color="gray">Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
 
 ---
 
