@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-16
+
+**[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)** NEW
+
+*Published: 2026-12-01*
+
+*Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
+
+---
+
+
+**[CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://huggingface.co/papers/2612.18082)** NEW
+
+*Published: 2026-12-11*
+
+*CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin Feng, Hejia Geng, Hasan Abed Al Kader Hammoud, Rui Han, Hesam Sheikh Hassani, Yuan He, Bonian Hu, Xianglong Hu, Shengsong Huang, Hani Itani, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
+
+---
+
+
+**[Irodori-TTS v5 Technical Report](https://huggingface.co/papers/2612.20156)** NEW
+
+*Published: 2026-12-12*
+
+*Chihiro Arata*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,884-blue)](https://github.com/Aratako/Irodori-TTS)
+
+---
+
+
+**[Valen-Decision-1.5 Technical Report](https://huggingface.co/papers/2612.19976)** NEW
+
+*Published: 2026-12-12*
+
+*Valen-Team*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-979-blue)](https://github.com/Valen-Team/Valen)
+
+---
+
+
+**[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://huggingface.co/papers/2612.11702)** NEW
+
+*Published: 2026-12-07*
+
+*Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
+
+---
+
+
+
+
 ### 2026-12-15
 
-**[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://huggingface.co/papers/2612.18627)** NEW
+**[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://huggingface.co/papers/2612.13193)** NEW
 
-*Published: 2026-12-11*
+*Published: 2026-12-08*
 
-*Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, etc.*
+*Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,914-blue)](https://github.com/RLinf/RPent)
-
----
-
-
-**[Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://huggingface.co/papers/2612.18943)** NEW
-
-*Published: 2026-12-11*
-
-*Shengming Yin, Zhening Liu, Ningyuan Tang, Zekai Zhang, Yanran Zhang, Chenyang Zhu, Kun Yan, Xiao Xu, Jiahao Li, Kaiyuan Gao, Yuxiang Chen, Jie Zhang, Xiaoyue Chen, Zikai Zhou, Lihan Jiang, Donghao Zhou, Shuo Cao, Zihao Liu, Binxuan Zhao, Jiahao Wang, Qihang Ai, Rui Song, Yitong Wang, Zhendong Wang, Yan Shu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,354-blue)](https://github.com/QwenLM/Qwen-Image-2.1)
-
----
-
-
-**[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://huggingface.co/papers/2612.12697)** NEW
-
-*Published: 2026-12-09*
-
-*Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/Soul-AILab/Loxi-Edit)
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/robota-ai/robota)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://huggingface.co/papers/2612.13193)** NEW
+**[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://huggingface.co/papers/2612.12697)** NEW
 
-*Published: 2026-12-08*
+*Published: 2026-12-09*
 
-*Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai*
+*Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/robota-ai/robota)
+[![](https://img.shields.io/badge/GitHub%20Stars-148-blue)](https://github.com/Soul-AILab/Loxi-Edit)
+
+---
+
+
+**[Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://huggingface.co/papers/2612.18943)** NEW
+
+*Published: 2026-12-11*
+
+*Shengming Yin, Zhening Liu, Ningyuan Tang, Zekai Zhang, Yanran Zhang, Chenyang Zhu, Kun Yan, Xiao Xu, Jiahao Li, Kaiyuan Gao, Yuxiang Chen, Jie Zhang, Xiaoyue Chen, Zikai Zhou, Lihan Jiang, Donghao Zhou, Shuo Cao, Zihao Liu, Binxuan Zhao, Jiahao Wang, Qihang Ai, Rui Song, Yitong Wang, Zhendong Wang, Yan Shu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-2,355-blue)](https://github.com/QwenLM/Qwen-Image-2.1)
+
+---
+
+
+**[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://huggingface.co/papers/2612.18627)** NEW
+
+*Published: 2026-12-11*
+
+*Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,918-blue)](https://github.com/RLinf/RPent)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/imbernoulli/fantastic-ml)
+[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/imbernoulli/fantastic-ml)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-1,919-blue)](https://github.com/Tencent/WeMM-Embedding)
-
----
-
-
-
-
-### 2026-12-10
-
-**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)** NEW
-
-*Published: 2026-12-08*
-
-*Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-139-blue)](https://github.com/AmphionTeam/AmphionLive)
-
----
-
-
-**[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://huggingface.co/papers/2612.11416)** NEW
-
-*Published: 2026-12-07*
-
-*Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-174-blue)](https://github.com/om-ai-lab/VLX-Decide)
-
----
-
-
-**[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** NEW
-
-*Published: 2026-12-08*
-
-*Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-256-blue)](https://github.com/aiming-lab/RSI-Exam) ![](https://img.shields.io/badge/Citations-6-9cf)
-
----
-
-
-**[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)** NEW
-
-*Published: 2026-12-08*
-
-*Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-784-blue)](https://github.com/adventists-ai/sophon-realtime)
-
----
-
-
-**[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)** NEW
-
-*Published: 2026-12-07*
-
-*Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-503-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
 
 ---
 
