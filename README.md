@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-16]**
+### **[2026-12-17]**
 
-[**WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation**](https://huggingface.co/papers/2612.01618) （**New**）
+[**Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything**](https://huggingface.co/papers/2612.24780) （**New**）
 
-*Published: 2026-12-01*
+*Published: 2026-12-15*
 
-<font color="gray">Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang - [arXiv]</font>
+<font color="gray">Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
-
----
-
-
-[**CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications**](https://huggingface.co/papers/2612.18082) （**New**）
-
-*Published: 2026-12-11*
-
-<font color="gray">CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin  - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
+[![](https://img.shields.io/badge/GitHub%20Stars-5,499-blue)](https://github.com/baidu/Unlimited-SVG)
 
 ---
 
 
-[**Irodori-TTS v5 Technical Report**](https://huggingface.co/papers/2612.20156) （**New**）
+[**Theta: A Foundation Model of Neural Networks**](https://huggingface.co/papers/2612.25075) （**New**）
 
-*Published: 2026-12-12*
+*Published: 2026-12-15*
 
-<font color="gray">Chihiro Arata - [arXiv]</font>
+<font color="gray">Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,884-blue)](https://github.com/Aratako/Irodori-TTS)
-
----
-
-
-[**Valen-Decision-1.5 Technical Report**](https://huggingface.co/papers/2612.19976) （**New**）
-
-*Published: 2026-12-12*
-
-<font color="gray">Valen-Team - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-979-blue)](https://github.com/Valen-Team/Valen)
+[![](https://img.shields.io/badge/GitHub%20Stars-795-blue)](https://github.com/weightspacelabs/theta)
 
 ---
 
 
-[**WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**](https://huggingface.co/papers/2612.11702) （**New**）
+[**ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training**](https://huggingface.co/papers/2612.09708) （**New**）
+
+*Published: 2026-12-06*
+
+<font color="gray">ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei,  - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
+
+---
+
+
+[**LoopMax: Aggressive Speculative Decoding for Looped Transformers**](https://huggingface.co/papers/2612.11533) （**New**）
 
 *Published: 2026-12-07*
 
-<font color="gray">Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang - [arXiv]</font>
+<font color="gray">Haiquan Lu, Zigeng Chen, Xinchao Wang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/haiquanlu/LoopMax)
+
+---
+
+
+[**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**](https://huggingface.co/papers/2612.22951) （**New**）
+
+*Published: 2026-12-14*
+
+<font color="gray">Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/TencentARC/JiT-World)
 
 ---
 
