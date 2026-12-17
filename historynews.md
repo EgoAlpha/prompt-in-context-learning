@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-17
+
+**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)** NEW
+
+*Published: 2026-12-15*
+
+*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-5,499-blue)](https://github.com/baidu/Unlimited-SVG)
+
+---
+
+
+**[Theta: A Foundation Model of Neural Networks](https://huggingface.co/papers/2612.25075)** NEW
+
+*Published: 2026-12-15*
+
+*Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-795-blue)](https://github.com/weightspacelabs/theta)
+
+---
+
+
+**[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** NEW
+
+*Published: 2026-12-06*
+
+*ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei, Yantai Xie, Yanzhi Zhang, Kexin Zhou, Minghang Zhu, Kai Chen, Yitong Duan, Weiyang Jin, Tie-Yan Liu, Duyu Tang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
+
+---
+
+
+**[LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://huggingface.co/papers/2612.11533)** NEW
+
+*Published: 2026-12-07*
+
+*Haiquan Lu, Zigeng Chen, Xinchao Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/haiquanlu/LoopMax)
+
+---
+
+
+**[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** NEW
+
+*Published: 2026-12-14*
+
+*Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/TencentARC/JiT-World)
+
+---
+
+
+
+
 ### 2026-12-16
 
-**[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)** NEW
+**[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://huggingface.co/papers/2612.11702)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-12-07*
 
-*Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang*
+*Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
-
----
-
-
-**[CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://huggingface.co/papers/2612.18082)** NEW
-
-*Published: 2026-12-11*
-
-*CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin Feng, Hejia Geng, Hasan Abed Al Kader Hammoud, Rui Han, Hesam Sheikh Hassani, Yuan He, Bonian Hu, Xianglong Hu, Shengsong Huang, Hani Itani, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
-
----
-
-
-**[Irodori-TTS v5 Technical Report](https://huggingface.co/papers/2612.20156)** NEW
-
-*Published: 2026-12-12*
-
-*Chihiro Arata*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,884-blue)](https://github.com/Aratako/Irodori-TTS)
+[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://huggingface.co/papers/2612.11702)** NEW
+**[Irodori-TTS v5 Technical Report](https://huggingface.co/papers/2612.20156)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-12*
 
-*Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang*
+*Chihiro Arata*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,888-blue)](https://github.com/Aratako/Irodori-TTS)
+
+---
+
+
+**[CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://huggingface.co/papers/2612.18082)** NEW
+
+*Published: 2026-12-11*
+
+*CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin Feng, Hejia Geng, Hasan Abed Al Kader Hammoud, Rui Han, Hesam Sheikh Hassani, Yuan He, Bonian Hu, Xianglong Hu, Shengsong Huang, Hani Itani, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
+
+---
+
+
+**[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)** NEW
+
+*Published: 2026-12-01*
+
+*Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
 
 ---
 
@@ -159,7 +218,7 @@ Complete history news
 
 *Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/INTOSYN/aritheia)
+[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/INTOSYN/aritheia)
 
 ---
 
@@ -196,7 +255,7 @@ Complete history news
 
 *Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/Inception3D/LoopViM)
+[![](https://img.shields.io/badge/GitHub%20Stars-104-blue)](https://github.com/Inception3D/LoopViM)
 
 ---
 
@@ -218,7 +277,7 @@ Complete history news
 
 *Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/AMAP-ML/ECOS)
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/AMAP-ML/ECOS)
 
 ---
 
@@ -229,7 +288,7 @@ Complete history news
 
 *Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/dyfcalid/code-any-shape)
+[![](https://img.shields.io/badge/GitHub%20Stars-226-blue)](https://github.com/dyfcalid/code-any-shape)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, etc.*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-19,762-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-
-
-### 2026-12-11
-
-**[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)** NEW
-
-*Published: 2026-12-08*
-
-*Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)
-
----
-
-
-**[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://huggingface.co/papers/2612.04415)** NEW
-
-*Published: 2026-12-01*
-
-*Junwei Yu, Tsung-Han Wu, Zirui Wang, Fangzhou Zhao, Guanyou Li, Joseph E. Gonzalez, Adam Yala, David M. Chan, XuDong Wang, Trevor Darrell*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-84-blue)](https://github.com/InSync-robotics/InSync)
-
----
-
-
-**[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329)** NEW
-
-*Published: 2026-12-02*
-
-*Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/imbernoulli/fantastic-ml)
-
----
-
-
-**[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)** NEW
-
-*Published: 2026-12-03*
-
-*Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/naver-ai/seoul-world-model-2)
-
----
-
-
-**[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** NEW
-
-*Published: 2026-12-09*
-
-*Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,919-blue)](https://github.com/Tencent/WeMM-Embedding)
 
 ---
 
