@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-18
+
+**[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://huggingface.co/papers/2612.27215)** NEW
+
+*Published: 2026-12-16*
+
+*Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
+
+---
+
+
+**[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://huggingface.co/papers/2612.05410)** NEW
+
+*Published: 2026-12-03*
+
+*Bagzhan Karl*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
+
+---
+
+
+**[Nostos: Towards Place Permanence in Interactive World Generation](https://huggingface.co/papers/2612.04759)** NEW
+
+*Published: 2026-12-03*
+
+*Guoxi Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
+
+---
+
+
+**[SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://huggingface.co/papers/2612.14607)** NEW
+
+*Published: 2026-12-09*
+
+*Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/xkqin/SpatialRT)
+
+---
+
+
+**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)** NEW
+
+*Published: 2026-12-16*
+
+*Or Tal, Yossi Adi*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-120-blue)](https://github.com/facebookresearch/DeFormer)
+
+---
+
+
+
+
 ### 2026-12-17
 
-**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)** NEW
+**[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** NEW
 
-*Published: 2026-12-15*
+*Published: 2026-12-14*
 
-*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
+*Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-5,499-blue)](https://github.com/baidu/Unlimited-SVG)
-
----
-
-
-**[Theta: A Foundation Model of Neural Networks](https://huggingface.co/papers/2612.25075)** NEW
-
-*Published: 2026-12-15*
-
-*Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-795-blue)](https://github.com/weightspacelabs/theta)
-
----
-
-
-**[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** NEW
-
-*Published: 2026-12-06*
-
-*ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei, Yantai Xie, Yanzhi Zhang, Kexin Zhou, Minghang Zhu, Kai Chen, Yitong Duan, Weiyang Jin, Tie-Yan Liu, Duyu Tang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
+[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/TencentARC/JiT-World)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** NEW
+**[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** NEW
 
-*Published: 2026-12-14*
+*Published: 2026-12-06*
 
-*Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen*
+*ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei, Yantai Xie, Yanzhi Zhang, Kexin Zhou, Minghang Zhu, Kai Chen, Yitong Duan, Weiyang Jin, Tie-Yan Liu, Duyu Tang, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/TencentARC/JiT-World)
+[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
+
+---
+
+
+**[Theta: A Foundation Model of Neural Networks](https://huggingface.co/papers/2612.25075)** NEW
+
+*Published: 2026-12-15*
+
+*Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-796-blue)](https://github.com/weightspacelabs/theta)
+
+---
+
+
+**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)** NEW
+
+*Published: 2026-12-15*
+
+*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-5,509-blue)](https://github.com/baidu/Unlimited-SVG)
 
 ---
 
@@ -229,7 +288,7 @@ Complete history news
 
 *Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kairos-agi/kairos32)
+[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/kairos-agi/kairos32)
 
 ---
 
@@ -266,7 +325,7 @@ Complete history news
 
 *Jinghua Hou, Zhe Liu, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/hku-sail/SdLIP)
+[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/hku-sail/SdLIP)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
-
----
-
-
-
-
-### 2026-12-12
-
-**[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://huggingface.co/papers/2612.17181)** NEW
-
-*Published: 2026-12-10*
-
-*Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-193-blue)](https://github.com/Halley-Lab/Awesome-3D-Coding)
-
----
-
-
-**[Code as Pixels: Language Model Programs for Better Image Diffusion](https://huggingface.co/papers/2612.17346)** NEW
-
-*Published: 2026-12-10*
-
-*Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-229-blue)](https://github.com/Hongyang-Du/code_as_pixels)
-
----
-
-
-**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://huggingface.co/papers/2612.17172)** NEW
-
-*Published: 2026-12-10*
-
-*Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-396-blue)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
-
----
-
-
-**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)** NEW
-
-*Published: 2026-12-09*
-
-*Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,661-blue)](https://github.com/QwenLM/Qwen-SVG)
-
----
-
-
-**[KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://huggingface.co/papers/2612.13730)** NEW
-
-*Published: 2026-08-11*
-
-*Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-19,762-blue)](https://github.com/kvcache-ai/ktransformers) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
