@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-17]**
+### **[2026-12-18]**
 
-[**Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything**](https://huggingface.co/papers/2612.24780) （**New**）
+[**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**](https://huggingface.co/papers/2612.27215) （**New**）
 
-*Published: 2026-12-15*
+*Published: 2026-12-16*
 
-<font color="gray">Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang - [arXiv]</font>
+<font color="gray">Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-5,499-blue)](https://github.com/baidu/Unlimited-SVG)
-
----
-
-
-[**Theta: A Foundation Model of Neural Networks**](https://huggingface.co/papers/2612.25075) （**New**）
-
-*Published: 2026-12-15*
-
-<font color="gray">Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-795-blue)](https://github.com/weightspacelabs/theta)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
 
 ---
 
 
-[**ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training**](https://huggingface.co/papers/2612.09708) （**New**）
+[**Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech**](https://huggingface.co/papers/2612.05410) （**New**）
 
-*Published: 2026-12-06*
+*Published: 2026-12-03*
 
-<font color="gray">ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei,  - [arXiv]</font>
+<font color="gray">Bagzhan Karl - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
-
----
-
-
-[**LoopMax: Aggressive Speculative Decoding for Looped Transformers**](https://huggingface.co/papers/2612.11533) （**New**）
-
-*Published: 2026-12-07*
-
-<font color="gray">Haiquan Lu, Zigeng Chen, Xinchao Wang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/haiquanlu/LoopMax)
+[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
 
 ---
 
 
-[**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**](https://huggingface.co/papers/2612.22951) （**New**）
+[**Nostos: Towards Place Permanence in Interactive World Generation**](https://huggingface.co/papers/2612.04759) （**New**）
 
-*Published: 2026-12-14*
+*Published: 2026-12-03*
 
-<font color="gray">Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen - [arXiv]</font>
+<font color="gray">Guoxi Huang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/TencentARC/JiT-World)
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
+
+---
+
+
+[**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**](https://huggingface.co/papers/2612.14607) （**New**）
+
+*Published: 2026-12-09*
+
+<font color="gray">Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/xkqin/SpatialRT)
+
+---
+
+
+[**DeFormer: Latent-Based Music Source Separation Beyond Four Stems**](https://huggingface.co/papers/2612.27220) （**New**）
+
+*Published: 2026-12-16*
+
+<font color="gray">Or Tal, Yossi Adi - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-120-blue)](https://github.com/facebookresearch/DeFormer)
 
 ---
 
