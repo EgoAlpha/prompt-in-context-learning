@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-18]**
+### **[2026-12-19]**
 
-[**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**](https://huggingface.co/papers/2612.27215) （**New**）
+[**REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling**](https://huggingface.co/papers/2612.27713) （**New**）
 
-*Published: 2026-12-16*
+*Published: 2026-12-17*
 
-<font color="gray">Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat - [arXiv]</font>
+<font color="gray">Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
 
 ---
 
 
-[**Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech**](https://huggingface.co/papers/2612.05410) （**New**）
+[**WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence**](https://huggingface.co/papers/2612.29238) （**New**）
+
+*Published: 2026-12-17*
+
+<font color="gray">Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, En - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/OpenEnvision/WorldAtlas)
+
+---
+
+
+[**Casual Exo2Ego: From Third-Person Recordings to First-Person Videos**](https://huggingface.co/papers/2612.16424) （**New**）
+
+*Published: 2026-12-10*
+
+<font color="gray">Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-118-blue)](https://github.com/ShihMengLi/casual_exo2ego)
+
+---
+
+
+[**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**](https://huggingface.co/papers/2612.06318) （**New**）
 
 *Published: 2026-12-03*
 
-<font color="gray">Bagzhan Karl - [arXiv]</font>
+<font color="gray">Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
-
----
-
-
-[**Nostos: Towards Place Permanence in Interactive World Generation**](https://huggingface.co/papers/2612.04759) （**New**）
-
-*Published: 2026-12-03*
-
-<font color="gray">Guoxi Huang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/samynhn/LiteCa)
 
 ---
 
 
-[**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**](https://huggingface.co/papers/2612.14607) （**New**）
+[**Ageval: Composable and Durable Framework for Evaluating Long-Running Agents**](https://huggingface.co/papers/2612.28044) （**New**）
 
-*Published: 2026-12-09*
+*Published: 2026-12-17*
 
-<font color="gray">Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao - [arXiv]</font>
+<font color="gray">Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/xkqin/SpatialRT)
-
----
-
-
-[**DeFormer: Latent-Based Music Source Separation Beyond Four Stems**](https://huggingface.co/papers/2612.27220) （**New**）
-
-*Published: 2026-12-16*
-
-<font color="gray">Or Tal, Yossi Adi - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-120-blue)](https://github.com/facebookresearch/DeFormer)
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/ZJU-REAL/ageval)
 
 ---
 
