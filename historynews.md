@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-19
+
+**[REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](https://huggingface.co/papers/2612.27713)** NEW
+
+*Published: 2026-12-17*
+
+*Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
+
+---
+
+
+**[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238)** NEW
+
+*Published: 2026-12-17*
+
+*Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/OpenEnvision/WorldAtlas)
+
+---
+
+
+**[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://huggingface.co/papers/2612.16424)** NEW
+
+*Published: 2026-12-10*
+
+*Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-118-blue)](https://github.com/ShihMengLi/casual_exo2ego)
+
+---
+
+
+**[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://huggingface.co/papers/2612.06318)** NEW
+
+*Published: 2026-12-03*
+
+*Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/samynhn/LiteCa)
+
+---
+
+
+**[Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://huggingface.co/papers/2612.28044)** NEW
+
+*Published: 2026-12-17*
+
+*Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/ZJU-REAL/ageval)
+
+---
+
+
+
+
 ### 2026-12-18
 
-**[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://huggingface.co/papers/2612.27215)** NEW
+**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)** NEW
 
 *Published: 2026-12-16*
 
-*Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat*
+*Or Tal, Yossi Adi*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
-
----
-
-
-**[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://huggingface.co/papers/2612.05410)** NEW
-
-*Published: 2026-12-03*
-
-*Bagzhan Karl*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
-
----
-
-
-**[Nostos: Towards Place Permanence in Interactive World Generation](https://huggingface.co/papers/2612.04759)** NEW
-
-*Published: 2026-12-03*
-
-*Guoxi Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
+[![](https://img.shields.io/badge/GitHub%20Stars-149-blue)](https://github.com/facebookresearch/DeFormer)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)** NEW
+**[Nostos: Towards Place Permanence in Interactive World Generation](https://huggingface.co/papers/2612.04759)** NEW
+
+*Published: 2026-12-03*
+
+*Guoxi Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
+
+---
+
+
+**[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://huggingface.co/papers/2612.05410)** NEW
+
+*Published: 2026-12-03*
+
+*Bagzhan Karl*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
+
+---
+
+
+**[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://huggingface.co/papers/2612.27215)** NEW
 
 *Published: 2026-12-16*
 
-*Or Tal, Yossi Adi*
+*Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-120-blue)](https://github.com/facebookresearch/DeFormer)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/Goya-ye/Everworld_main)
-
----
-
-
-
-
-### 2026-12-13
-
-**[LoopViM: Looped Visual Memory Transformer](https://huggingface.co/papers/2612.11715)** NEW
-
-*Published: 2026-12-08*
-
-*Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-104-blue)](https://github.com/Inception3D/LoopViM)
-
----
-
-
-**[What and Where: Side-Decoupled Language-Image Pre-Training](https://huggingface.co/papers/2612.02243)** NEW
-
-*Published: 2026-12-01*
-
-*Jinghua Hou, Zhe Liu, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/hku-sail/SdLIP)
-
----
-
-
-**[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310)** NEW
-
-*Published: 2026-12-06*
-
-*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/AMAP-ML/ECOS)
-
----
-
-
-**[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://huggingface.co/papers/2612.11712)** NEW
-
-*Published: 2026-12-07*
-
-*Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-226-blue)](https://github.com/dyfcalid/code-any-shape)
-
----
-
-
-**[4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://huggingface.co/papers/2612.01299)** NEW
-
-*Published: 2026-12-01*
-
-*Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/weiyixue999/4K4World)
 
 ---
 
