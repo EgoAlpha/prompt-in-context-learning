@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-19]**
+### **[2026-12-20]**
 
-[**REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling**](https://huggingface.co/papers/2612.27713) （**New**）
+[**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**](https://huggingface.co/papers/2612.22924) （**New**）
 
-*Published: 2026-12-17*
+*Published: 2026-12-14*
 
-<font color="gray">Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong - [arXiv]</font>
+<font color="gray">Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
-
----
-
-
-[**WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence**](https://huggingface.co/papers/2612.29238) （**New**）
-
-*Published: 2026-12-17*
-
-<font color="gray">Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, En - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/OpenEnvision/WorldAtlas)
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
 
 ---
 
 
-[**Casual Exo2Ego: From Third-Person Recordings to First-Person Videos**](https://huggingface.co/papers/2612.16424) （**New**）
+[**H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection**](https://huggingface.co/papers/2612.14489) （**New**）
 
-*Published: 2026-12-10*
+*Published: 2026-12-09*
 
-<font color="gray">Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless - [arXiv]</font>
+<font color="gray">Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-118-blue)](https://github.com/ShihMengLi/casual_exo2ego)
-
----
-
-
-[**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**](https://huggingface.co/papers/2612.06318) （**New**）
-
-*Published: 2026-12-03*
-
-<font color="gray">Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/samynhn/LiteCa)
+[![](https://img.shields.io/badge/GitHub%20Stars-80-blue)](https://github.com/Intellindust-AI-Lab/H2-DETR)
 
 ---
 
 
-[**Ageval: Composable and Durable Framework for Evaluating Long-Running Agents**](https://huggingface.co/papers/2612.28044) （**New**）
+[**On-Policy Codec Distillation for Efficient All-in-One Video Generation**](https://huggingface.co/papers/2611.31184) （**New**）
 
-*Published: 2026-12-17*
+*Published: 2026-11-23*
 
-<font color="gray">Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen - [arXiv]</font>
+<font color="gray">Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/ZJU-REAL/ageval)
+[![](https://img.shields.io/badge/GitHub%20Stars-224-blue)](https://github.com/Kiteretsu77/CodecOPSD)
+
+---
+
+
+[**ArcheOne-3D: Grounding Any 3D Object in the Wild**](https://huggingface.co/papers/2612.19038) （**New**）
+
+*Published: 2026-12-11*
+
+<font color="gray">Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/ArcheOne-AI/ArcheOne-3D)
+
+---
+
+
+[**Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction**](https://huggingface.co/papers/2612.10899) （**New**）
+
+*Published: 2026-12-07*
+
+<font color="gray">Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang, Guanghui Ma, Minhua Xu, Yuanzhi Gan, Yuan Liu, Wenping Wang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/adamcwan/mathes)
 
 ---
 
