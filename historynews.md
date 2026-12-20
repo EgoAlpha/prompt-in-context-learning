@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-20
+
+**[Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://huggingface.co/papers/2612.22924)** NEW
+
+*Published: 2026-12-14*
+
+*Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
+
+---
+
+
+**[H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](https://huggingface.co/papers/2612.14489)** NEW
+
+*Published: 2026-12-09*
+
+*Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-80-blue)](https://github.com/Intellindust-AI-Lab/H2-DETR)
+
+---
+
+
+**[On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://huggingface.co/papers/2611.31184)** NEW
+
+*Published: 2026-11-23*
+
+*Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-224-blue)](https://github.com/Kiteretsu77/CodecOPSD)
+
+---
+
+
+**[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://huggingface.co/papers/2612.19038)** NEW
+
+*Published: 2026-12-11*
+
+*Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/ArcheOne-AI/ArcheOne-3D)
+
+---
+
+
+**[Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://huggingface.co/papers/2612.10899)** NEW
+
+*Published: 2026-12-07*
+
+*Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang, Guanghui Ma, Minhua Xu, Yuanzhi Gan, Yuan Liu, Wenping Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/adamcwan/mathes)
+
+---
+
+
+
+
 ### 2026-12-19
 
-**[REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](https://huggingface.co/papers/2612.27713)** NEW
+**[Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://huggingface.co/papers/2612.28044)** NEW
 
 *Published: 2026-12-17*
 
-*Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong*
+*Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
-
----
-
-
-**[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238)** NEW
-
-*Published: 2026-12-17*
-
-*Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/OpenEnvision/WorldAtlas)
-
----
-
-
-**[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://huggingface.co/papers/2612.16424)** NEW
-
-*Published: 2026-12-10*
-
-*Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-118-blue)](https://github.com/ShihMengLi/casual_exo2ego)
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/ZJU-REAL/ageval)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://huggingface.co/papers/2612.28044)** NEW
+**[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://huggingface.co/papers/2612.16424)** NEW
+
+*Published: 2026-12-10*
+
+*Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-118-blue)](https://github.com/ShihMengLi/casual_exo2ego)
+
+---
+
+
+**[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238)** NEW
 
 *Published: 2026-12-17*
 
-*Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen*
+*Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/ZJU-REAL/ageval)
+[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/OpenEnvision/WorldAtlas)
+
+---
+
+
+**[REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](https://huggingface.co/papers/2612.27713)** NEW
+
+*Published: 2026-12-17*
+
+*Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, etc.*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-1,918-blue)](https://github.com/RLinf/RPent)
-
----
-
-
-
-
-### 2026-12-14
-
-**[BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation](https://huggingface.co/papers/2612.04855)** NEW
-
-*Published: 2026-12-03*
-
-*Weikai Huang, An Yan, Luyu Yang, Jieyu Zhang, Ziqi Ma, Sijun Li, Jared Darlington, Hongqiao Chen, Bohao Chen, Chenhao Zheng, Letian Zhang, Silvio Savarese, Georgia Gkioxari, Zhongzheng Ren, Ranjay Krishna, Zeyuan Chen, Ran Xu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-222-blue)](https://github.com/SalesforceAIResearch/BLIP-3D)
-
----
-
-
-**[EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://huggingface.co/papers/2612.02431)** NEW
-
-*Published: 2026-12-01*
-
-*Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/microsoft/EvalOpt)
-
----
-
-
-**[Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://huggingface.co/papers/2612.11567)** NEW
-
-*Published: 2026-12-07*
-
-*Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/INTOSYN/aritheia)
-
----
-
-
-**[Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://huggingface.co/papers/2612.00978)** NEW
-
-*Published: 2026-12-01*
-
-*Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/kairos-agi/kairos32)
-
----
-
-
-**[EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation](https://huggingface.co/papers/2612.08518)** NEW
-
-*Published: 2026-12-05*
-
-*Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/Goya-ye/Everworld_main)
 
 ---
 
