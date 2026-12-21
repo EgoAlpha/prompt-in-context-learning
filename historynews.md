@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-21
+
+**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://huggingface.co/papers/2612.06252)** NEW
+
+*Published: 2026-12-03*
+
+*Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
+
+---
+
+
+**[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** NEW
+
+*Published: 2026-12-04*
+
+*Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/AresCheah/UniGaussianGPT)
+
+---
+
+
+**[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709)** NEW
+
+*Published: 2026-12-16*
+
+*Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
+
+---
+
+
+**[DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://huggingface.co/papers/2612.09718)** NEW
+
+*Published: 2026-12-06*
+
+*Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, Chendong Xiang, Kai Ma, Hengkai Tan, Jun Zhu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/zhaorw02/DexWAM)
+
+---
+
+
+**[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://huggingface.co/papers/2612.11222)** NEW
+
+*Published: 2026-12-07*
+
+*Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
+
+---
+
+
+
+
 ### 2026-12-20
 
-**[Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://huggingface.co/papers/2612.22924)** NEW
+**[Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://huggingface.co/papers/2612.10899)** NEW
 
-*Published: 2026-12-14*
+*Published: 2026-12-07*
 
-*Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman*
+*Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang, Guanghui Ma, Minhua Xu, Yuanzhi Gan, Yuan Liu, Wenping Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
-
----
-
-
-**[H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](https://huggingface.co/papers/2612.14489)** NEW
-
-*Published: 2026-12-09*
-
-*Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-80-blue)](https://github.com/Intellindust-AI-Lab/H2-DETR)
-
----
-
-
-**[On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://huggingface.co/papers/2611.31184)** NEW
-
-*Published: 2026-11-23*
-
-*Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-224-blue)](https://github.com/Kiteretsu77/CodecOPSD)
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/adamcwan/mathes)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://huggingface.co/papers/2612.10899)** NEW
+**[On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://huggingface.co/papers/2611.31184)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-11-23*
 
-*Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang, Guanghui Ma, Minhua Xu, Yuanzhi Gan, Yuan Liu, Wenping Wang*
+*Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/adamcwan/mathes)
+[![](https://img.shields.io/badge/GitHub%20Stars-224-blue)](https://github.com/Kiteretsu77/CodecOPSD)
+
+---
+
+
+**[H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](https://huggingface.co/papers/2612.14489)** NEW
+
+*Published: 2026-12-09*
+
+*Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-80-blue)](https://github.com/Intellindust-AI-Lab/H2-DETR)
+
+---
+
+
+**[Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://huggingface.co/papers/2612.22924)** NEW
+
+*Published: 2026-12-14*
+
+*Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
-
----
-
-
-
-
-### 2026-12-15
-
-**[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://huggingface.co/papers/2612.13193)** NEW
-
-*Published: 2026-12-08*
-
-*Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi "Jim" Fan, Song Han, Han Cai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/robota-ai/robota)
-
----
-
-
-**[CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890)** NEW
-
-*Published: 2026-12-04*
-
-*Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/robingg1/CodeV)
-
----
-
-
-**[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://huggingface.co/papers/2612.12697)** NEW
-
-*Published: 2026-12-09*
-
-*Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-148-blue)](https://github.com/Soul-AILab/Loxi-Edit)
-
----
-
-
-**[Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://huggingface.co/papers/2612.18943)** NEW
-
-*Published: 2026-12-11*
-
-*Shengming Yin, Zhening Liu, Ningyuan Tang, Zekai Zhang, Yanran Zhang, Chenyang Zhu, Kun Yan, Xiao Xu, Jiahao Li, Kaiyuan Gao, Yuxiang Chen, Jie Zhang, Xiaoyue Chen, Zikai Zhou, Lihan Jiang, Donghao Zhou, Shuo Cao, Zihao Liu, Binxuan Zhao, Jiahao Wang, Qihang Ai, Rui Song, Yitong Wang, Zhendong Wang, Yan Shu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-2,355-blue)](https://github.com/QwenLM/Qwen-Image-2.1)
-
----
-
-
-**[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://huggingface.co/papers/2612.18627)** NEW
-
-*Published: 2026-12-11*
-
-*Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,918-blue)](https://github.com/RLinf/RPent)
 
 ---
 
