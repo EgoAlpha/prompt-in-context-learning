@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-21]**
+### **[2026-12-22]**
 
-[**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**](https://huggingface.co/papers/2612.06252) （**New**）
+[**vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture**](https://huggingface.co/papers/2612.20556) （**New**）
 
-*Published: 2026-12-03*
+*Published: 2026-12-13*
 
-<font color="gray">Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg - [arXiv]</font>
+<font color="gray">Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
-
----
-
-
-[**UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes**](https://huggingface.co/papers/2612.07585) （**New**）
-
-*Published: 2026-12-04*
-
-<font color="gray">Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/AresCheah/UniGaussianGPT)
+[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/vharness/veriDSH)
 
 ---
 
 
-[**AuraWorld: An Agent Harness for Self-Evolving Code to World**](https://huggingface.co/papers/2612.26709) （**New**）
+[**RoMA: VLM as Universal Robot Policy via Environment Scaling**](https://huggingface.co/papers/2611.41797) （**New**）
 
-*Published: 2026-12-16*
+*Published: 2026-11-30*
 
-<font color="gray">Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu - [arXiv]</font>
+<font color="gray">Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
-
----
-
-
-[**DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data**](https://huggingface.co/papers/2612.09718) （**New**）
-
-*Published: 2026-12-06*
-
-<font color="gray">Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, Chendong Xiang, Kai Ma, Hengkai Tan, Jun Zhu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/zhaorw02/DexWAM)
+[![](https://img.shields.io/badge/GitHub%20Stars-287-blue)](https://github.com/vlm-as-policy/RoMA)
 
 ---
 
 
-[**Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**](https://huggingface.co/papers/2612.11222) （**New**）
+[**ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation**](https://huggingface.co/papers/2612.29558) （**New**）
 
-*Published: 2026-12-07*
+*Published: 2026-12-17*
 
-<font color="gray">Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun - [arXiv]</font>
+<font color="gray">Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
+[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/facebookresearch/ActionMeshV2)
+
+---
+
+
+[**Delta3R: Delta Memory for Streaming 3D Reconstruction**](https://huggingface.co/papers/2612.31363) （**New**）
+
+*Published: 2026-12-18*
+
+<font color="gray">Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
+
+---
+
+
+[**InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research**](https://huggingface.co/papers/2611.40962) （**New**）
+
+*Published: 2026-11-30*
+
+<font color="gray">Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, H - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
 
 ---
 
