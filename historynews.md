@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-22
+
+**[vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://huggingface.co/papers/2612.20556)** NEW
+
+*Published: 2026-12-13*
+
+*Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/vharness/veriDSH)
+
+---
+
+
+**[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://huggingface.co/papers/2611.41797)** NEW
+
+*Published: 2026-11-30*
+
+*Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-287-blue)](https://github.com/vlm-as-policy/RoMA)
+
+---
+
+
+**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)** NEW
+
+*Published: 2026-12-17*
+
+*Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/facebookresearch/ActionMeshV2)
+
+---
+
+
+**[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://huggingface.co/papers/2612.31363)** NEW
+
+*Published: 2026-12-18*
+
+*Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
+
+---
+
+
+**[InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://huggingface.co/papers/2611.40962)** NEW
+
+*Published: 2026-11-30*
+
+*Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, Huan-ang Gao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
+
+---
+
+
+
+
 ### 2026-12-21
 
-**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://huggingface.co/papers/2612.06252)** NEW
+**[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://huggingface.co/papers/2612.11222)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-12-07*
 
-*Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
+*Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
-
----
-
-
-**[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** NEW
-
-*Published: 2026-12-04*
-
-*Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/AresCheah/UniGaussianGPT)
-
----
-
-
-**[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709)** NEW
-
-*Published: 2026-12-16*
-
-*Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://huggingface.co/papers/2612.11222)** NEW
+**[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-16*
 
-*Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
+*Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
+
+---
+
+
+**[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** NEW
+
+*Published: 2026-12-04*
+
+*Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/AresCheah/UniGaussianGPT)
+
+---
+
+
+**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://huggingface.co/papers/2612.06252)** NEW
+
+*Published: 2026-12-03*
+
+*Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-5,509-blue)](https://github.com/baidu/Unlimited-SVG)
-
----
-
-
-
-
-### 2026-12-16
-
-**[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://huggingface.co/papers/2612.11702)** NEW
-
-*Published: 2026-12-07*
-
-*Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
-
----
-
-
-**[Valen-Decision-1.5 Technical Report](https://huggingface.co/papers/2612.19976)** NEW
-
-*Published: 2026-12-12*
-
-*Valen-Team*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-979-blue)](https://github.com/Valen-Team/Valen)
-
----
-
-
-**[Irodori-TTS v5 Technical Report](https://huggingface.co/papers/2612.20156)** NEW
-
-*Published: 2026-12-12*
-
-*Chihiro Arata*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,888-blue)](https://github.com/Aratako/Irodori-TTS)
-
----
-
-
-**[CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://huggingface.co/papers/2612.18082)** NEW
-
-*Published: 2026-12-11*
-
-*CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin Feng, Hejia Geng, Hasan Abed Al Kader Hammoud, Rui Han, Hesam Sheikh Hassani, Yuan He, Bonian Hu, Xianglong Hu, Shengsong Huang, Hani Itani, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
-
----
-
-
-**[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)** NEW
-
-*Published: 2026-12-01*
-
-*Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
 
 ---
 
