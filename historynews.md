@@ -11,15 +11,96 @@ Complete history news
 
 
 
+### 2026-12-23
+
+**[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://huggingface.co/papers/2612.22396)** NEW
+
+*Published: 2026-12-14*
+
+*Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
+
+---
+
+
+**[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://huggingface.co/papers/2612.21970)** NEW
+
+*Published: 2026-12-14*
+
+*Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/facebookresearch/ArtRL)
+
+---
+
+
+**[RobotDLSS: Sim-to-Real Rendering from Reference Images](https://huggingface.co/papers/2612.14021)** NEW
+
+*Published: 2026-12-08*
+
+*Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-62-blue)](https://github.com/allenai/RobotDLSS)
+
+---
+
+
+**[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://huggingface.co/papers/2612.18102)** NEW
+
+*Published: 2026-12-11*
+
+*Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/cyberplayground-bench/cyberplayground)
+
+---
+
+
+**[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://huggingface.co/papers/2612.14377)** NEW
+
+*Published: 2026-12-09*
+
+*Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kaname-madoka18/MobileRUA)
+
+---
+
+
+
+
 ### 2026-12-22
 
-**[vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://huggingface.co/papers/2612.20556)** NEW
+**[InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://huggingface.co/papers/2611.40962)** NEW
 
-*Published: 2026-12-13*
+*Published: 2026-11-30*
 
-*Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen*
+*Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, Huan-ang Gao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/vharness/veriDSH)
+[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
+
+---
+
+
+**[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://huggingface.co/papers/2612.31363)** NEW
+
+*Published: 2026-12-18*
+
+*Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-111-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
+
+---
+
+
+**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)** NEW
+
+*Published: 2026-12-17*
+
+*Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-153-blue)](https://github.com/facebookresearch/ActionMeshV2)
 
 ---
 
@@ -35,35 +116,13 @@ Complete history news
 ---
 
 
-**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)** NEW
+**[vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://huggingface.co/papers/2612.20556)** NEW
 
-*Published: 2026-12-17*
+*Published: 2026-12-13*
 
-*Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier*
+*Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/facebookresearch/ActionMeshV2)
-
----
-
-
-**[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://huggingface.co/papers/2612.31363)** NEW
-
-*Published: 2026-12-18*
-
-*Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
-
----
-
-
-**[InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://huggingface.co/papers/2611.40962)** NEW
-
-*Published: 2026-11-30*
-
-*Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, Huan-ang Gao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
+[![](https://img.shields.io/badge/GitHub%20Stars-174-blue)](https://github.com/vharness/veriDSH)
 
 ---
 
@@ -78,7 +137,7 @@ Complete history news
 
 *Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
+[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/naver-ai/seoul-drive-model)
 
 ---
 
@@ -148,7 +207,7 @@ Complete history news
 
 *Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/ArcheOne-AI/ArcheOne-3D)
+[![](https://img.shields.io/badge/GitHub%20Stars-217-blue)](https://github.com/ArcheOne-AI/ArcheOne-3D)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
-
----
-
-
-
-
-### 2026-12-17
-
-**[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** NEW
-
-*Published: 2026-12-14*
-
-*Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/TencentARC/JiT-World)
-
----
-
-
-**[LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://huggingface.co/papers/2612.11533)** NEW
-
-*Published: 2026-12-07*
-
-*Haiquan Lu, Zigeng Chen, Xinchao Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/haiquanlu/LoopMax)
-
----
-
-
-**[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** NEW
-
-*Published: 2026-12-06*
-
-*ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei, Yantai Xie, Yanzhi Zhang, Kexin Zhou, Minghang Zhu, Kai Chen, Yitong Duan, Weiyang Jin, Tie-Yan Liu, Duyu Tang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
-
----
-
-
-**[Theta: A Foundation Model of Neural Networks](https://huggingface.co/papers/2612.25075)** NEW
-
-*Published: 2026-12-15*
-
-*Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-796-blue)](https://github.com/weightspacelabs/theta)
-
----
-
-
-**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)** NEW
-
-*Published: 2026-12-15*
-
-*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-5,509-blue)](https://github.com/baidu/Unlimited-SVG)
 
 ---
 
