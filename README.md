@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-22]**
+### **[2026-12-23]**
 
-[**vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture**](https://huggingface.co/papers/2612.20556) （**New**）
+[**HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds**](https://huggingface.co/papers/2612.22396) （**New**）
 
-*Published: 2026-12-13*
+*Published: 2026-12-14*
 
-<font color="gray">Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen - [arXiv]</font>
+<font color="gray">Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Y - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/vharness/veriDSH)
-
----
-
-
-[**RoMA: VLM as Universal Robot Policy via Environment Scaling**](https://huggingface.co/papers/2611.41797) （**New**）
-
-*Published: 2026-11-30*
-
-<font color="gray">Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-287-blue)](https://github.com/vlm-as-policy/RoMA)
+[![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
 
 ---
 
 
-[**ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation**](https://huggingface.co/papers/2612.29558) （**New**）
+[**ArtRL: Adaptively Rewriting Tasks Online for Agentic RL**](https://huggingface.co/papers/2612.21970) （**New**）
 
-*Published: 2026-12-17*
+*Published: 2026-12-14*
 
-<font color="gray">Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier - [arXiv]</font>
+<font color="gray">Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/facebookresearch/ActionMeshV2)
-
----
-
-
-[**Delta3R: Delta Memory for Streaming 3D Reconstruction**](https://huggingface.co/papers/2612.31363) （**New**）
-
-*Published: 2026-12-18*
-
-<font color="gray">Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/facebookresearch/ArtRL)
 
 ---
 
 
-[**InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research**](https://huggingface.co/papers/2611.40962) （**New**）
+[**RobotDLSS: Sim-to-Real Rendering from Reference Images**](https://huggingface.co/papers/2612.14021) （**New**）
 
-*Published: 2026-11-30*
+*Published: 2026-12-08*
 
-<font color="gray">Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, H - [arXiv]</font>
+<font color="gray">Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
+[![](https://img.shields.io/badge/GitHub%20Stars-62-blue)](https://github.com/allenai/RobotDLSS)
+
+---
+
+
+[**CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery**](https://huggingface.co/papers/2612.18102) （**New**）
+
+*Published: 2026-12-11*
+
+<font color="gray">Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/cyberplayground-bench/cyberplayground)
+
+---
+
+
+[**MobileRUA: An Agent Framework for Household Mobile Manipulation**](https://huggingface.co/papers/2612.14377) （**New**）
+
+*Published: 2026-12-09*
+
+<font color="gray">Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kaname-madoka18/MobileRUA)
 
 ---
 
