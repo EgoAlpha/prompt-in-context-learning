@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-23
+### 2026-12-24
 
-**[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://huggingface.co/papers/2612.22396)** NEW
+**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)** NEW
 
-*Published: 2026-12-14*
+*Published: 2026-12-21*
 
-*Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
+*Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
+[![](https://img.shields.io/badge/GitHub%20Stars-886-blue)](https://github.com/MiG-NJU/MiniSkydive)
 
 ---
 
 
-**[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://huggingface.co/papers/2612.21970)** NEW
+**[AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://huggingface.co/papers/2612.10395)** NEW
 
-*Published: 2026-12-14*
+*Published: 2026-12-07*
 
-*Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez*
+*Jianbiao He, Dawei Wang, Ruofeng Yang, Haoyuan Hu, Mengru Wang, Haifeng Bai, Lei Yang, Linyi Yang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/facebookresearch/ArtRL)
+[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/agentos-openlab/researchclaweval-arena)
+
+---
+
+
+**[Poisson-Kernel Attention Initialization for Sparse MoE Pretraining](https://huggingface.co/papers/2612.12933)** NEW
+
+*Published: 2026-12-13*
+
+*Jiang Wu, Yutong Song, Hongbo Wang, Guanghe Cao, Jeff Lei Liang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/jiangLLM/Poisson-Init)
+
+---
+
+
+**[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899)** NEW
+
+*Published: 2026-12-22*
+
+*DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/AMAP-ML/WorkX)
+
+---
+
+
+**[Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://huggingface.co/papers/2612.13532)** NEW
+
+*Published: 2026-12-08*
+
+*Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/bl9cksheep/touch-in-the-loop-code)
+
+---
+
+
+
+
+### 2026-12-23
+
+**[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://huggingface.co/papers/2612.14377)** NEW
+
+*Published: 2026-12-09*
+
+*Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kaname-madoka18/MobileRUA)
+
+---
+
+
+**[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://huggingface.co/papers/2612.18102)** NEW
+
+*Published: 2026-12-11*
+
+*Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-69-blue)](https://github.com/cyberplayground-bench/cyberplayground)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://huggingface.co/papers/2612.18102)** NEW
+**[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://huggingface.co/papers/2612.21970)** NEW
 
-*Published: 2026-12-11*
+*Published: 2026-12-14*
 
-*Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang*
+*Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/cyberplayground-bench/cyberplayground)
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/facebookresearch/ArtRL)
 
 ---
 
 
-**[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://huggingface.co/papers/2612.14377)** NEW
+**[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://huggingface.co/papers/2612.22396)** NEW
 
-*Published: 2026-12-09*
+*Published: 2026-12-14*
 
-*Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao*
+*Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kaname-madoka18/MobileRUA)
+[![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
 
 ---
 
@@ -148,7 +207,7 @@ Complete history news
 
 *Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, Chendong Xiang, Kai Ma, Hengkai Tan, Jun Zhu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/zhaorw02/DexWAM)
+[![](https://img.shields.io/badge/GitHub%20Stars-122-blue)](https://github.com/zhaorw02/DexWAM)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
-
----
-
-
-
-
-### 2026-12-18
-
-**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)** NEW
-
-*Published: 2026-12-16*
-
-*Or Tal, Yossi Adi*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-149-blue)](https://github.com/facebookresearch/DeFormer)
-
----
-
-
-**[SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://huggingface.co/papers/2612.14607)** NEW
-
-*Published: 2026-12-09*
-
-*Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/xkqin/SpatialRT)
-
----
-
-
-**[Nostos: Towards Place Permanence in Interactive World Generation](https://huggingface.co/papers/2612.04759)** NEW
-
-*Published: 2026-12-03*
-
-*Guoxi Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
-
----
-
-
-**[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://huggingface.co/papers/2612.05410)** NEW
-
-*Published: 2026-12-03*
-
-*Bagzhan Karl*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
-
----
-
-
-**[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://huggingface.co/papers/2612.27215)** NEW
-
-*Published: 2026-12-16*
-
-*Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
 
 ---
 
