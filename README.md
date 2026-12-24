@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-23]**
+### **[2026-12-24]**
 
-[**HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds**](https://huggingface.co/papers/2612.22396) （**New**）
+[**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**](https://huggingface.co/papers/2612.35593) （**New**）
 
-*Published: 2026-12-14*
+*Published: 2026-12-21*
 
-<font color="gray">Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Y - [arXiv]</font>
+<font color="gray">Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
-
----
-
-
-[**ArtRL: Adaptively Rewriting Tasks Online for Agentic RL**](https://huggingface.co/papers/2612.21970) （**New**）
-
-*Published: 2026-12-14*
-
-<font color="gray">Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/facebookresearch/ArtRL)
+[![](https://img.shields.io/badge/GitHub%20Stars-886-blue)](https://github.com/MiG-NJU/MiniSkydive)
 
 ---
 
 
-[**RobotDLSS: Sim-to-Real Rendering from Reference Images**](https://huggingface.co/papers/2612.14021) （**New**）
+[**AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents**](https://huggingface.co/papers/2612.10395) （**New**）
+
+*Published: 2026-12-07*
+
+<font color="gray">Jianbiao He, Dawei Wang, Ruofeng Yang, Haoyuan Hu, Mengru Wang, Haifeng Bai, Lei Yang, Linyi Yang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/agentos-openlab/researchclaweval-arena)
+
+---
+
+
+[**Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**](https://huggingface.co/papers/2612.12933) （**New**）
+
+*Published: 2026-12-13*
+
+<font color="gray">Jiang Wu, Yutong Song, Hongbo Wang, Guanghe Cao, Jeff Lei Liang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/jiangLLM/Poisson-Init)
+
+---
+
+
+[**WorkX: A Privacy-first and Cost-efficient AI Assistant**](https://huggingface.co/papers/2612.36899) （**New**）
+
+*Published: 2026-12-22*
+
+<font color="gray">DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/AMAP-ML/WorkX)
+
+---
+
+
+[**Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation**](https://huggingface.co/papers/2612.13532) （**New**）
 
 *Published: 2026-12-08*
 
-<font color="gray">Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox - [arXiv]</font>
+<font color="gray">Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-62-blue)](https://github.com/allenai/RobotDLSS)
-
----
-
-
-[**CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery**](https://huggingface.co/papers/2612.18102) （**New**）
-
-*Published: 2026-12-11*
-
-<font color="gray">Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/cyberplayground-bench/cyberplayground)
-
----
-
-
-[**MobileRUA: An Agent Framework for Household Mobile Manipulation**](https://huggingface.co/papers/2612.14377) （**New**）
-
-*Published: 2026-12-09*
-
-<font color="gray">Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kaname-madoka18/MobileRUA)
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/bl9cksheep/touch-in-the-loop-code)
 
 ---
 
