@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-24
+### 2026-12-25
 
-**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)** NEW
+**[Roll-JEPA: Compressing the World Without Losing Control](https://huggingface.co/papers/2612.37438)** NEW
 
-*Published: 2026-12-21*
+*Published: 2026-12-23*
 
-*Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu*
+*Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-886-blue)](https://github.com/MiG-NJU/MiniSkydive)
+[![](https://img.shields.io/badge/GitHub%20Stars-629-blue)](https://github.com/teee000/Roll-JEPA)
 
 ---
 
 
-**[AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://huggingface.co/papers/2612.10395)** NEW
+**[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://huggingface.co/papers/2612.39766)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-23*
 
-*Jianbiao He, Dawei Wang, Ruofeng Yang, Haoyuan Hu, Mengru Wang, Haifeng Bai, Lei Yang, Linyi Yang*
+*Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/agentos-openlab/researchclaweval-arena)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,205-blue)](https://github.com/TIGER-AI-Lab/WebsiteBench)
+
+---
+
+
+**[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://huggingface.co/papers/2612.38455)** NEW
+
+*Published: 2026-12-23*
+
+*Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu, Jianfei Cai, Bohan Zhuang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-186-blue)](https://github.com/ziplab/ZPressor)
+
+---
+
+
+**[Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization](https://huggingface.co/papers/2612.36232)** NEW
+
+*Published: 2026-12-22*
+
+*Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-135-blue)](https://github.com/netease-youdao/Confucius4-T3PO)
+
+---
+
+
+**[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://huggingface.co/papers/2612.35478)** NEW
+
+*Published: 2026-12-21*
+
+*Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, Sunghwan Hong, Marc Pollefeys*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-104-blue)](https://github.com/cvg/dmap) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+
+
+### 2026-12-24
+
+**[Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://huggingface.co/papers/2612.13532)** NEW
+
+*Published: 2026-12-08*
+
+*Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/bl9cksheep/touch-in-the-loop-code)
+
+---
+
+
+**[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899)** NEW
+
+*Published: 2026-12-22*
+
+*DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-92-blue)](https://github.com/AMAP-ML/WorkX)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899)** NEW
+**[AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://huggingface.co/papers/2612.10395)** NEW
 
-*Published: 2026-12-22*
+*Published: 2026-12-07*
 
-*DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang*
+*Jianbiao He, Dawei Wang, Ruofeng Yang, Haoyuan Hu, Mengru Wang, Haifeng Bai, Lei Yang, Linyi Yang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/AMAP-ML/WorkX)
+[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/agentos-openlab/researchclaweval-arena)
 
 ---
 
 
-**[Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://huggingface.co/papers/2612.13532)** NEW
+**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)** NEW
 
-*Published: 2026-12-08*
+*Published: 2026-12-21*
 
-*Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding*
+*Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/bl9cksheep/touch-in-the-loop-code)
+[![](https://img.shields.io/badge/GitHub%20Stars-972-blue)](https://github.com/MiG-NJU/MiniSkydive)
 
 ---
 
@@ -100,7 +159,7 @@ Complete history news
 
 *Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-62-blue)](https://github.com/allenai/RobotDLSS)
+[![](https://img.shields.io/badge/GitHub%20Stars-77-blue)](https://github.com/allenai/RobotDLSS)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
-
----
-
-
-
-
-### 2026-12-19
-
-**[Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://huggingface.co/papers/2612.28044)** NEW
-
-*Published: 2026-12-17*
-
-*Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/ZJU-REAL/ageval)
-
----
-
-
-**[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://huggingface.co/papers/2612.06318)** NEW
-
-*Published: 2026-12-03*
-
-*Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/samynhn/LiteCa)
-
----
-
-
-**[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://huggingface.co/papers/2612.16424)** NEW
-
-*Published: 2026-12-10*
-
-*Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-118-blue)](https://github.com/ShihMengLi/casual_exo2ego)
-
----
-
-
-**[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238)** NEW
-
-*Published: 2026-12-17*
-
-*Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-175-blue)](https://github.com/OpenEnvision/WorldAtlas)
-
----
-
-
-**[REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](https://huggingface.co/papers/2612.27713)** NEW
-
-*Published: 2026-12-17*
-
-*Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,435-blue)](https://github.com/NVIDIA-NeMo/labs-molt)
 
 ---
 
