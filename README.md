@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-24]**
+### **[2026-12-25]**
 
-[**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**](https://huggingface.co/papers/2612.35593) （**New**）
+[**Roll-JEPA: Compressing the World Without Losing Control**](https://huggingface.co/papers/2612.37438) （**New**）
 
-*Published: 2026-12-21*
+*Published: 2026-12-23*
 
-<font color="gray">Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu - [arXiv]</font>
+<font color="gray">Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-886-blue)](https://github.com/MiG-NJU/MiniSkydive)
-
----
-
-
-[**AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents**](https://huggingface.co/papers/2612.10395) （**New**）
-
-*Published: 2026-12-07*
-
-<font color="gray">Jianbiao He, Dawei Wang, Ruofeng Yang, Haoyuan Hu, Mengru Wang, Haifeng Bai, Lei Yang, Linyi Yang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/agentos-openlab/researchclaweval-arena)
+[![](https://img.shields.io/badge/GitHub%20Stars-629-blue)](https://github.com/teee000/Roll-JEPA)
 
 ---
 
 
-[**Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**](https://huggingface.co/papers/2612.12933) （**New**）
+[**WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?**](https://huggingface.co/papers/2612.39766) （**New**）
 
-*Published: 2026-12-13*
+*Published: 2026-12-23*
 
-<font color="gray">Jiang Wu, Yutong Song, Hongbo Wang, Guanghe Cao, Jeff Lei Liang - [arXiv]</font>
+<font color="gray">Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong We - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/jiangLLM/Poisson-Init)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,205-blue)](https://github.com/TIGER-AI-Lab/WebsiteBench)
 
 ---
 
 
-[**WorkX: A Privacy-first and Cost-efficient AI Assistant**](https://huggingface.co/papers/2612.36899) （**New**）
+[**ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS**](https://huggingface.co/papers/2612.38455) （**New**）
+
+*Published: 2026-12-23*
+
+<font color="gray">Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu, Jianfei Cai, Bohan Zhuang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-186-blue)](https://github.com/ziplab/ZPressor)
+
+---
+
+
+[**Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization**](https://huggingface.co/papers/2612.36232) （**New**）
 
 *Published: 2026-12-22*
 
-<font color="gray">DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang - [arXiv]</font>
+<font color="gray">Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/AMAP-ML/WorkX)
+[![](https://img.shields.io/badge/GitHub%20Stars-135-blue)](https://github.com/netease-youdao/Confucius4-T3PO)
 
 ---
 
 
-[**Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation**](https://huggingface.co/papers/2612.13532) （**New**）
+[**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**](https://huggingface.co/papers/2612.35478) （**New**）
 
-*Published: 2026-12-08*
+*Published: 2026-12-21*
 
-<font color="gray">Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding - [arXiv]</font>
+<font color="gray">Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, Sunghwan Hong, Marc Pollefeys - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/bl9cksheep/touch-in-the-loop-code)
+[![](https://img.shields.io/badge/GitHub%20Stars-104-blue)](https://github.com/cvg/dmap) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
