@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-25
+### 2026-12-26
 
-**[Roll-JEPA: Compressing the World Without Losing Control](https://huggingface.co/papers/2612.37438)** NEW
+**[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://huggingface.co/papers/2612.40097)** NEW
 
-*Published: 2026-12-23*
+*Published: 2026-12-24*
 
-*Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing*
+*Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-629-blue)](https://github.com/teee000/Roll-JEPA)
+[![](https://img.shields.io/badge/GitHub%20Stars-160,451-blue)](https://github.com/anthropics/claude-code/issues/81955)
 
 ---
 
 
-**[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://huggingface.co/papers/2612.39766)** NEW
+**[LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897)** NEW
 
 *Published: 2026-12-23*
 
-*Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, etc.*
+*Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan Zhang, Liangchen Liu, Ruqi Huang, Zheyu Yang, Zhangquan Chen, Yuwei Niu, Bin Qin, Zimin Ran, Sihan Xu, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,205-blue)](https://github.com/TIGER-AI-Lab/WebsiteBench)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,320-blue)](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)
+
+---
+
+
+**[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://huggingface.co/papers/2612.41432)** NEW
+
+*Published: 2026-12-24*
+
+*Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-164-blue)](https://github.com/mbzuai-oryx/LoopedWSP) ![](https://img.shields.io/badge/Citations-2-9cf)
+
+---
+
+
+**[Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://huggingface.co/papers/2612.38632)** NEW
+
+*Published: 2026-12-23*
+
+*Nikhil Keetha, Yuchen Zhang, Johannes Schönberger, Duncan Zauss, Manuel Lopez-Antequera, Mehar Khurana, Darshil Jariwala, Minsik Jeon, Saksham Sharma, Jay Karhade, Omar Alama, Lorenzo Bertoni, Linfei Pan, Kevin Sheridan, Khiem Vuong, Jensen Zhou, Christian Richardt, Peter Hedman, Samuel Rota Bulò, Shubham Tulsiani, Sebastian Scherer, Wenshan Wang, Deva Ramanan, Peter Kontschieder*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/facebookresearch/memor)
+
+---
+
+
+**[Parallelizing Flows for One-Pass Action Generation](https://huggingface.co/papers/2612.37079)** NEW
+
+*Published: 2026-12-22*
+
+*Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-74-blue)](https://github.com/ky-ji/OneFlow)
+
+---
+
+
+
+
+### 2026-12-25
+
+**[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://huggingface.co/papers/2612.35478)** NEW
+
+*Published: 2026-12-21*
+
+*Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, Sunghwan Hong, Marc Pollefeys*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/cvg/dmap) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+**[Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization](https://huggingface.co/papers/2612.36232)** NEW
+
+*Published: 2026-12-22*
+
+*Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-136-blue)](https://github.com/netease-youdao/Confucius4-T3PO)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization](https://huggingface.co/papers/2612.36232)** NEW
+**[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://huggingface.co/papers/2612.39766)** NEW
 
-*Published: 2026-12-22*
+*Published: 2026-12-23*
 
-*Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan*
+*Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-135-blue)](https://github.com/netease-youdao/Confucius4-T3PO)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,210-blue)](https://github.com/TIGER-AI-Lab/WebsiteBench)
 
 ---
 
 
-**[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://huggingface.co/papers/2612.35478)** NEW
+**[Roll-JEPA: Compressing the World Without Losing Control](https://huggingface.co/papers/2612.37438)** NEW
 
-*Published: 2026-12-21*
+*Published: 2026-12-23*
 
-*Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, Sunghwan Hong, Marc Pollefeys*
+*Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-104-blue)](https://github.com/cvg/dmap) ![](https://img.shields.io/badge/Citations-1-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-636-blue)](https://github.com/teee000/Roll-JEPA)
 
 ---
 
@@ -137,7 +196,7 @@ Complete history news
 
 *Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/kaname-madoka18/MobileRUA)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/kaname-madoka18/MobileRUA)
 
 ---
 
@@ -277,7 +336,7 @@ Complete history news
 
 *Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
+[![](https://img.shields.io/badge/GitHub%20Stars-354-blue)](https://github.com/NoizAI/AuraWorld)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
-
----
-
-
-
-
-### 2026-12-20
-
-**[Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://huggingface.co/papers/2612.10899)** NEW
-
-*Published: 2026-12-07*
-
-*Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang, Guanghui Ma, Minhua Xu, Yuanzhi Gan, Yuan Liu, Wenping Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/adamcwan/mathes)
-
----
-
-
-**[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://huggingface.co/papers/2612.19038)** NEW
-
-*Published: 2026-12-11*
-
-*Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-217-blue)](https://github.com/ArcheOne-AI/ArcheOne-3D)
-
----
-
-
-**[On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://huggingface.co/papers/2611.31184)** NEW
-
-*Published: 2026-11-23*
-
-*Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-224-blue)](https://github.com/Kiteretsu77/CodecOPSD)
-
----
-
-
-**[H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](https://huggingface.co/papers/2612.14489)** NEW
-
-*Published: 2026-12-09*
-
-*Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-80-blue)](https://github.com/Intellindust-AI-Lab/H2-DETR)
-
----
-
-
-**[Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://huggingface.co/papers/2612.22924)** NEW
-
-*Published: 2026-12-14*
-
-*Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
 
 ---
 
