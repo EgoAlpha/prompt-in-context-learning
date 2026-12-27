@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-27
+
+**[Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://huggingface.co/papers/2612.28290)** NEW
+
+*Published: 2026-12-17*
+
+*Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
+
+---
+
+
+**[DMTP: A Better First Token for Block Drafting via MTP](https://huggingface.co/papers/2611.37561)** NEW
+
+*Published: 2026-11-27*
+
+*Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-238-blue)](https://github.com/Sylvan820/sglang-dmtp) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+**[PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072)** NEW
+
+*Published: 2026-12-17*
+
+*Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/czg1225/PEAR-Go)
+
+---
+
+
+**[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443)** NEW
+
+*Published: 2026-12-24*
+
+*Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang, Lutao Jiang, Yuchao Gu, Xin Wang, Mike Zheng Shou*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/Enderfga/PixRenderer)
+
+---
+
+
+**[Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning](https://huggingface.co/papers/2612.32044)** NEW
+
+*Published: 2026-12-19*
+
+*Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/AMAP-ML/DiGPro) ![](https://img.shields.io/badge/Citations-2-9cf)
+
+---
+
+
+
+
 ### 2026-12-26
 
-**[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://huggingface.co/papers/2612.40097)** NEW
+**[Parallelizing Flows for One-Pass Action Generation](https://huggingface.co/papers/2612.37079)** NEW
 
-*Published: 2026-12-24*
+*Published: 2026-12-22*
 
-*Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan*
+*Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-160,451-blue)](https://github.com/anthropics/claude-code/issues/81955)
-
----
-
-
-**[LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897)** NEW
-
-*Published: 2026-12-23*
-
-*Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan Zhang, Liangchen Liu, Ruqi Huang, Zheyu Yang, Zhangquan Chen, Yuwei Niu, Bin Qin, Zimin Ran, Sihan Xu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,320-blue)](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)
-
----
-
-
-**[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://huggingface.co/papers/2612.41432)** NEW
-
-*Published: 2026-12-24*
-
-*Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-164-blue)](https://github.com/mbzuai-oryx/LoopedWSP) ![](https://img.shields.io/badge/Citations-2-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-74-blue)](https://github.com/ky-ji/OneFlow)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Parallelizing Flows for One-Pass Action Generation](https://huggingface.co/papers/2612.37079)** NEW
+**[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://huggingface.co/papers/2612.41432)** NEW
 
-*Published: 2026-12-22*
+*Published: 2026-12-24*
 
-*Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang*
+*Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-74-blue)](https://github.com/ky-ji/OneFlow)
+[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/mbzuai-oryx/LoopedWSP) ![](https://img.shields.io/badge/Citations-2-9cf)
+
+---
+
+
+**[LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897)** NEW
+
+*Published: 2026-12-23*
+
+*Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan Zhang, Liangchen Liu, Ruqi Huang, Zheyu Yang, Zhangquan Chen, Yuwei Niu, Bin Qin, Zimin Ran, Sihan Xu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-1,321-blue)](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)
+
+---
+
+
+**[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://huggingface.co/papers/2612.40097)** NEW
+
+*Published: 2026-12-24*
+
+*Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-160,475-blue)](https://github.com/anthropics/claude-code/issues/81955)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-174-blue)](https://github.com/vharness/veriDSH)
-
----
-
-
-
-
-### 2026-12-21
-
-**[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://huggingface.co/papers/2612.11222)** NEW
-
-*Published: 2026-12-07*
-
-*Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-64-blue)](https://github.com/naver-ai/seoul-drive-model)
-
----
-
-
-**[DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://huggingface.co/papers/2612.09718)** NEW
-
-*Published: 2026-12-06*
-
-*Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, Chendong Xiang, Kai Ma, Hengkai Tan, Jun Zhu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-122-blue)](https://github.com/zhaorw02/DexWAM)
-
----
-
-
-**[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709)** NEW
-
-*Published: 2026-12-16*
-
-*Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-354-blue)](https://github.com/NoizAI/AuraWorld)
-
----
-
-
-**[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** NEW
-
-*Published: 2026-12-04*
-
-*Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/AresCheah/UniGaussianGPT)
-
----
-
-
-**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://huggingface.co/papers/2612.06252)** NEW
-
-*Published: 2026-12-03*
-
-*Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
 
 ---
 
