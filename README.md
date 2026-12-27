@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-26]**
+### **[2026-12-27]**
 
-[**State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs**](https://huggingface.co/papers/2612.40097) （**New**）
+[**Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis**](https://huggingface.co/papers/2612.28290) （**New**）
+
+*Published: 2026-12-17*
+
+<font color="gray">Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
+
+---
+
+
+[**DMTP: A Better First Token for Block Drafting via MTP**](https://huggingface.co/papers/2611.37561) （**New**）
+
+*Published: 2026-11-27*
+
+<font color="gray">Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-238-blue)](https://github.com/Sylvan820/sglang-dmtp) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+[**PEAR-Go: Learning to Use Robots Efficiently**](https://huggingface.co/papers/2612.29072) （**New**）
+
+*Published: 2026-12-17*
+
+<font color="gray">Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/czg1225/PEAR-Go)
+
+---
+
+
+[**PixRenderer: VAE-Free Streaming Generative Reference Rendering**](https://huggingface.co/papers/2612.41443) （**New**）
 
 *Published: 2026-12-24*
 
-<font color="gray">Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan - [arXiv]</font>
+<font color="gray">Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang, Lutao Jiang, Yuchao Gu, Xin Wang, Mike Zheng Shou - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-160,451-blue)](https://github.com/anthropics/claude-code/issues/81955)
-
----
-
-
-[**LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence**](https://huggingface.co/papers/2612.38897) （**New**）
-
-*Published: 2026-12-23*
-
-<font color="gray">Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,320-blue)](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/Enderfga/PixRenderer)
 
 ---
 
 
-[**Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**](https://huggingface.co/papers/2612.41432) （**New**）
+[**Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning**](https://huggingface.co/papers/2612.32044) （**New**）
 
-*Published: 2026-12-24*
+*Published: 2026-12-19*
 
-<font color="gray">Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan - [arXiv]</font>
+<font color="gray">Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-164-blue)](https://github.com/mbzuai-oryx/LoopedWSP) ![](https://img.shields.io/badge/Citations-2-9cf)
-
----
-
-
-[**Memor: Scaling Flexible Memory Decoding for Spatial Intelligence**](https://huggingface.co/papers/2612.38632) （**New**）
-
-*Published: 2026-12-23*
-
-<font color="gray">Nikhil Keetha, Yuchen Zhang, Johannes Schönberger, Duncan Zauss, Manuel Lopez-Antequera, Mehar Khurana, Darshil Jariwala, Minsik Jeon, Saksham Sharma, Jay Karhade, Omar Alama, Lorenzo Bertoni, Linfei  - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/facebookresearch/memor)
-
----
-
-
-[**Parallelizing Flows for One-Pass Action Generation**](https://huggingface.co/papers/2612.37079) （**New**）
-
-*Published: 2026-12-22*
-
-<font color="gray">Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-74-blue)](https://github.com/ky-ji/OneFlow)
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/AMAP-ML/DiGPro) ![](https://img.shields.io/badge/Citations-2-9cf)
 
 ---
 
