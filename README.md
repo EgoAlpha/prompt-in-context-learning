@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2026-12-27]**
+### **[2026-12-28]**
 
-[**Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis**](https://huggingface.co/papers/2612.28290) （**New**）
+[**ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments**](https://huggingface.co/papers/2612.02599) （**New**）
+
+*Published: 2026-12-01*
+
+<font color="gray">Nicolás Ugrinovic, Xiaoxuan Ma, Takaaki Shiratori, Kris Kitani - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/nicolasugrinovic/ARC3D)
+
+---
+
+
+[**Recurva: Explicit Recursive Self-Improvement via Nested Loops**](https://huggingface.co/papers/2612.29132) （**New**）
 
 *Published: 2026-12-17*
 
-<font color="gray">Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu - [arXiv]</font>
+<font color="gray">Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu, Minrui Xu, Jiaqi Yuan, Haochen Tan, Zhong-Zhi Li, Chang Shu, Zihao Zhou, Xiao Liang, Shiyu Ni, Jingzhe Zhu, Shijie Zhang, Qingqing Sun, Yin - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
-
----
-
-
-[**DMTP: A Better First Token for Block Drafting via MTP**](https://huggingface.co/papers/2611.37561) （**New**）
-
-*Published: 2026-11-27*
-
-<font color="gray">Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-238-blue)](https://github.com/Sylvan820/sglang-dmtp) ![](https://img.shields.io/badge/Citations-1-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/LARK-AI-Lab/Recurva)
 
 ---
 
 
-[**PEAR-Go: Learning to Use Robots Efficiently**](https://huggingface.co/papers/2612.29072) （**New**）
+[**Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction**](https://huggingface.co/papers/2612.29005) （**New**）
 
 *Published: 2026-12-17*
 
-<font color="gray">Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang - [arXiv]</font>
+<font color="gray">Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/czg1225/PEAR-Go)
-
----
-
-
-[**PixRenderer: VAE-Free Streaming Generative Reference Rendering**](https://huggingface.co/papers/2612.41443) （**New**）
-
-*Published: 2026-12-24*
-
-<font color="gray">Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang, Lutao Jiang, Yuchao Gu, Xin Wang, Mike Zheng Shou - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/Enderfga/PixRenderer)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/CoderChen01/agentic-behavioral-perception)
 
 ---
 
 
-[**Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning**](https://huggingface.co/papers/2612.32044) （**New**）
+[**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**](https://huggingface.co/papers/2612.39625) （**New**）
 
-*Published: 2026-12-19*
+*Published: 2026-12-23*
 
-<font color="gray">Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz - [arXiv]</font>
+<font color="gray">Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng, Jigang Ding, Changlong Gao, Xuanang Gao, Zhangxuan Gu, Yuan Guo, Weitong Huang, Jianrong Jiang, Runze Li, Changle Qu, Shuheng Shen, Xinyan Shi, Minghao  - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/AMAP-ML/DiGPro) ![](https://img.shields.io/badge/Citations-2-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/inclusionAI/Agent-Venus)
+
+---
+
+
+[**What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction**](https://huggingface.co/papers/2612.11568) （**New**）
+
+*Published: 2026-12-07*
+
+<font color="gray">Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-59-blue)](https://github.com/Linxi000/attention-misalignment)
 
 ---
 
