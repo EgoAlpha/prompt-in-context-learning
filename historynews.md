@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-28
+
+**[ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://huggingface.co/papers/2612.02599)** NEW
+
+*Published: 2026-12-01*
+
+*Nicolás Ugrinovic, Xiaoxuan Ma, Takaaki Shiratori, Kris Kitani*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/nicolasugrinovic/ARC3D)
+
+---
+
+
+**[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://huggingface.co/papers/2612.29132)** NEW
+
+*Published: 2026-12-17*
+
+*Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu, Minrui Xu, Jiaqi Yuan, Haochen Tan, Zhong-Zhi Li, Chang Shu, Zihao Zhou, Xiao Liang, Shiyu Ni, Jingzhe Zhu, Shijie Zhang, Qingqing Sun, Yinhong Liu, Zhijiang Guo*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/LARK-AI-Lab/Recurva)
+
+---
+
+
+**[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://huggingface.co/papers/2612.29005)** NEW
+
+*Published: 2026-12-17*
+
+*Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/CoderChen01/agentic-behavioral-perception)
+
+---
+
+
+**[Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://huggingface.co/papers/2612.39625)** NEW
+
+*Published: 2026-12-23*
+
+*Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng, Jigang Ding, Changlong Gao, Xuanang Gao, Zhangxuan Gu, Yuan Guo, Weitong Huang, Jianrong Jiang, Runze Li, Changle Qu, Shuheng Shen, Xinyan Shi, Minghao Tang, Qiao Tong, Guoqing Wang, Wei Wang, Xiaofeng Wu, Hexiong Yang, Changshuo Zhang, Yunzhu Zhang, Beitong Zhou, Jing Zhou, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/inclusionAI/Agent-Venus)
+
+---
+
+
+**[What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://huggingface.co/papers/2612.11568)** NEW
+
+*Published: 2026-12-07*
+
+*Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-59-blue)](https://github.com/Linxi000/attention-misalignment)
+
+---
+
+
+
+
 ### 2026-12-27
 
-**[Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://huggingface.co/papers/2612.28290)** NEW
+**[Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning](https://huggingface.co/papers/2612.32044)** NEW
 
-*Published: 2026-12-17*
+*Published: 2026-12-19*
 
-*Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu*
+*Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
-
----
-
-
-**[DMTP: A Better First Token for Block Drafting via MTP](https://huggingface.co/papers/2611.37561)** NEW
-
-*Published: 2026-11-27*
-
-*Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-238-blue)](https://github.com/Sylvan820/sglang-dmtp) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-**[PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072)** NEW
-
-*Published: 2026-12-17*
-
-*Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/czg1225/PEAR-Go)
+[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/AMAP-ML/DiGPro) ![](https://img.shields.io/badge/Citations-2-9cf)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning](https://huggingface.co/papers/2612.32044)** NEW
+**[PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072)** NEW
 
-*Published: 2026-12-19*
+*Published: 2026-12-17*
 
-*Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
+*Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/AMAP-ML/DiGPro) ![](https://img.shields.io/badge/Citations-2-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/czg1225/PEAR-Go)
+
+---
+
+
+**[DMTP: A Better First Token for Block Drafting via MTP](https://huggingface.co/papers/2611.37561)** NEW
+
+*Published: 2026-11-27*
+
+*Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-238-blue)](https://github.com/Sylvan820/sglang-dmtp) ![](https://img.shields.io/badge/Citations-1-9cf)
+
+---
+
+
+**[Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://huggingface.co/papers/2612.28290)** NEW
+
+*Published: 2026-12-17*
+
+*Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
-
----
-
-
-
-
-### 2026-12-22
-
-**[InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://huggingface.co/papers/2611.40962)** NEW
-
-*Published: 2026-11-30*
-
-*Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, Huan-ang Gao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
-
----
-
-
-**[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://huggingface.co/papers/2612.31363)** NEW
-
-*Published: 2026-12-18*
-
-*Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-111-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
-
----
-
-
-**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)** NEW
-
-*Published: 2026-12-17*
-
-*Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-153-blue)](https://github.com/facebookresearch/ActionMeshV2)
-
----
-
-
-**[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://huggingface.co/papers/2611.41797)** NEW
-
-*Published: 2026-11-30*
-
-*Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-287-blue)](https://github.com/vlm-as-policy/RoMA)
-
----
-
-
-**[vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://huggingface.co/papers/2612.20556)** NEW
-
-*Published: 2026-12-13*
-
-*Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-174-blue)](https://github.com/vharness/veriDSH)
 
 ---
 
