@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-29
+
+**[EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://huggingface.co/papers/2611.40699)** NEW
+
+*Published: 2026-11-30*
+
+*Guanzhou Lan, Xukun Qin, Pingrui Zhang, Yuqi Yang, Zhigang Wang, Bin Zhao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/SHAILAB-IPEC/EZCAM)
+
+---
+
+
+**[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456)** NEW
+
+*Published: 2026-12-24*
+
+*Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-77-blue)](https://github.com/H-EmbodVis/Uspace)
+
+---
+
+
+**[Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://huggingface.co/papers/2612.34357)** NEW
+
+*Published: 2026-12-21*
+
+*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/AMAP-ML/ASM)
+
+---
+
+
+**[MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment](https://huggingface.co/papers/2612.09934)** NEW
+
+*Published: 2026-12-06*
+
+*Yunfeng Wu, Liwei Xu, Zihao He, Songhua Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/WillWu111/MiniMax-H3-on-Ascend-NPUs)
+
+---
+
+
+**[Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://huggingface.co/papers/2612.36522)** NEW
+
+*Published: 2026-12-22*
+
+*Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, Haokai Zhang, Jiuhe Shu, Xiaoman Li, Hao Chen, Jingdong Chen, Chunhua Shen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/aim-uofa/MOPD-Bench)
+
+---
+
+
+
+
 ### 2026-12-28
 
-**[ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://huggingface.co/papers/2612.02599)** NEW
+**[What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://huggingface.co/papers/2612.11568)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-12-07*
 
-*Nicolás Ugrinovic, Xiaoxuan Ma, Takaaki Shiratori, Kris Kitani*
+*Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/nicolasugrinovic/ARC3D)
-
----
-
-
-**[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://huggingface.co/papers/2612.29132)** NEW
-
-*Published: 2026-12-17*
-
-*Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu, Minrui Xu, Jiaqi Yuan, Haochen Tan, Zhong-Zhi Li, Chang Shu, Zihao Zhou, Xiao Liang, Shiyu Ni, Jingzhe Zhu, Shijie Zhang, Qingqing Sun, Yinhong Liu, Zhijiang Guo*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/LARK-AI-Lab/Recurva)
-
----
-
-
-**[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://huggingface.co/papers/2612.29005)** NEW
-
-*Published: 2026-12-17*
-
-*Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/CoderChen01/agentic-behavioral-perception)
+[![](https://img.shields.io/badge/GitHub%20Stars-59-blue)](https://github.com/Linxi000/attention-misalignment)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://huggingface.co/papers/2612.11568)** NEW
+**[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://huggingface.co/papers/2612.29005)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-17*
 
-*Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu*
+*Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-59-blue)](https://github.com/Linxi000/attention-misalignment)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/CoderChen01/agentic-behavioral-perception)
+
+---
+
+
+**[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://huggingface.co/papers/2612.29132)** NEW
+
+*Published: 2026-12-17*
+
+*Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu, Minrui Xu, Jiaqi Yuan, Haochen Tan, Zhong-Zhi Li, Chang Shu, Zihao Zhou, Xiao Liang, Shiyu Ni, Jingzhe Zhu, Shijie Zhang, Qingqing Sun, Yinhong Liu, Zhijiang Guo*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/LARK-AI-Lab/Recurva)
+
+---
+
+
+**[ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://huggingface.co/papers/2612.02599)** NEW
+
+*Published: 2026-12-01*
+
+*Nicolás Ugrinovic, Xiaoxuan Ma, Takaaki Shiratori, Kris Kitani*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/nicolasugrinovic/ARC3D)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-972-blue)](https://github.com/MiG-NJU/MiniSkydive)
-
----
-
-
-
-
-### 2026-12-23
-
-**[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://huggingface.co/papers/2612.14377)** NEW
-
-*Published: 2026-12-09*
-
-*Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/kaname-madoka18/MobileRUA)
-
----
-
-
-**[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://huggingface.co/papers/2612.18102)** NEW
-
-*Published: 2026-12-11*
-
-*Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-69-blue)](https://github.com/cyberplayground-bench/cyberplayground)
-
----
-
-
-**[RobotDLSS: Sim-to-Real Rendering from Reference Images](https://huggingface.co/papers/2612.14021)** NEW
-
-*Published: 2026-12-08*
-
-*Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-77-blue)](https://github.com/allenai/RobotDLSS)
-
----
-
-
-**[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://huggingface.co/papers/2612.21970)** NEW
-
-*Published: 2026-12-14*
-
-*Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/facebookresearch/ArtRL)
-
----
-
-
-**[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://huggingface.co/papers/2612.22396)** NEW
-
-*Published: 2026-12-14*
-
-*Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao, Zijian Gong, Dong Li, Yehao Li, Chang Liu, Tao Mei, Yingwei Pan, Yi Peng, Zhaofan Qiu, Zhen Shen, Leilei Shi, Liwu Xu, Jing Wang, Shipeng Wang, Yimeng Wang, Ting Yao, Kai Yu, Yiheng Zhang, Rui Zheng*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-259-blue)](https://github.com/HiDream-ai/API-World)
 
 ---
 
