@@ -11,37 +11,74 @@ Complete history news
 
 
 
+### 2026-12-30
+
+**[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://huggingface.co/papers/2612.30448)** NEW
+
+*Published: 2026-12-18*
+
+*Yi Zhang, Run Luo, Xiaohao Liu, Jiaheng Wei, Lu Wang, Xiaobo Xia*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/yizhangagi/PITA)
+
+---
+
+
+**[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721)** NEW
+
+*Published: 2026-12-28*
+
+*Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui, Jinjie Gu, Zhangxuan Gu, Yuge Huang, Yilei Jiang, Zhenzhong Lan, Hao Li, Jianguo Li, Yuke Li, Huabin Liu, Haoxuan Liu, Kaiyang Liu, Jian Liu, Lin Liu, Zihang Liu, Yuxuan Lou, Yuxin Ma, Guobin Ma, Xiusong Sun, Renhe Sun, Ye Tao, Qi Wang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/inclusionAI/LLaDA3.0-Live)
+
+---
+
+
+**[Coding2Anything](https://huggingface.co/papers/2612.11844)** NEW
+
+*Published: 2026-12-06*
+
+*Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, Wentao Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/OpenDCAI/Coding2Anything)
+
+---
+
+
+**[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216)** NEW
+
+*Published: 2026-12-02*
+
+*Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/ernie-research/Beers)
+
+---
+
+
+**[A Simple World Action Model](https://huggingface.co/papers/2612.07966)** NEW
+
+*Published: 2026-12-04*
+
+*Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang, Chenzhi Liu, Zanyi Wang, Xi Chen, Xiaojuan Qi, Yukang Chen, Zhe Lin, Manmohan Chandraker*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/adobe-research/ASimpleWAM)
+
+---
+
+
+
+
 ### 2026-12-29
 
-**[EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://huggingface.co/papers/2611.40699)** NEW
+**[Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://huggingface.co/papers/2612.36522)** NEW
 
-*Published: 2026-11-30*
+*Published: 2026-12-22*
 
-*Guanzhou Lan, Xukun Qin, Pingrui Zhang, Yuqi Yang, Zhigang Wang, Bin Zhao*
+*Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, Haokai Zhang, Jiuhe Shu, Xiaoman Li, Hao Chen, Jingdong Chen, Chunhua Shen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/SHAILAB-IPEC/EZCAM)
-
----
-
-
-**[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456)** NEW
-
-*Published: 2026-12-24*
-
-*Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-77-blue)](https://github.com/H-EmbodVis/Uspace)
-
----
-
-
-**[Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://huggingface.co/papers/2612.34357)** NEW
-
-*Published: 2026-12-21*
-
-*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/AMAP-ML/ASM)
+[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/aim-uofa/MOPD-Bench)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://huggingface.co/papers/2612.36522)** NEW
+**[Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://huggingface.co/papers/2612.34357)** NEW
 
-*Published: 2026-12-22*
+*Published: 2026-12-21*
 
-*Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, Haokai Zhang, Jiuhe Shu, Xiaoman Li, Hao Chen, Jingdong Chen, Chunhua Shen*
+*Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/aim-uofa/MOPD-Bench)
+[![](https://img.shields.io/badge/GitHub%20Stars-62-blue)](https://github.com/AMAP-ML/ASM)
+
+---
+
+
+**[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456)** NEW
+
+*Published: 2026-12-24*
+
+*Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-88-blue)](https://github.com/H-EmbodVis/Uspace)
+
+---
+
+
+**[EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://huggingface.co/papers/2611.40699)** NEW
+
+*Published: 2026-11-30*
+
+*Guanzhou Lan, Xukun Qin, Pingrui Zhang, Yuqi Yang, Zhigang Wang, Bin Zhao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/SHAILAB-IPEC/EZCAM)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-636-blue)](https://github.com/teee000/Roll-JEPA)
-
----
-
-
-
-
-### 2026-12-24
-
-**[Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://huggingface.co/papers/2612.13532)** NEW
-
-*Published: 2026-12-08*
-
-*Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/bl9cksheep/touch-in-the-loop-code)
-
----
-
-
-**[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899)** NEW
-
-*Published: 2026-12-22*
-
-*DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-92-blue)](https://github.com/AMAP-ML/WorkX)
-
----
-
-
-**[Poisson-Kernel Attention Initialization for Sparse MoE Pretraining](https://huggingface.co/papers/2612.12933)** NEW
-
-*Published: 2026-12-13*
-
-*Jiang Wu, Yutong Song, Hongbo Wang, Guanghe Cao, Jeff Lei Liang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-90-blue)](https://github.com/jiangLLM/Poisson-Init)
-
----
-
-
-**[AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://huggingface.co/papers/2612.10395)** NEW
-
-*Published: 2026-12-07*
-
-*Jianbiao He, Dawei Wang, Ruofeng Yang, Haoyuan Hu, Mengru Wang, Haifeng Bai, Lei Yang, Linyi Yang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-123-blue)](https://github.com/agentos-openlab/researchclaweval-arena)
-
----
-
-
-**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)** NEW
-
-*Published: 2026-12-21*
-
-*Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, Chaoyou Fu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-972-blue)](https://github.com/MiG-NJU/MiniSkydive)
 
 ---
 
