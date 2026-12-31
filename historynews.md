@@ -11,26 +11,85 @@ Complete history news
 
 
 
-### 2026-12-30
+### 2026-12-31
 
-**[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://huggingface.co/papers/2612.30448)** NEW
+**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)** NEW
 
-*Published: 2026-12-18*
+*Published: 2026-12-26*
 
-*Yi Zhang, Run Luo, Xiaohao Liu, Jiaheng Wei, Lu Wang, Xiaobo Xia*
+*Konstantinos Sarantinos, Gregory Sarantinos*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/yizhangagi/PITA)
+[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/simeronAI/marlin)
 
 ---
 
 
-**[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721)** NEW
+**[Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://huggingface.co/papers/2612.32252)** NEW
+
+*Published: 2026-12-19*
+
+*Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-282-blue)](https://github.com/waltonfuture/Riemann-8K/)
+
+---
+
+
+**[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)** NEW
 
 *Published: 2026-12-28*
 
-*Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui, Jinjie Gu, Zhangxuan Gu, Yuge Huang, Yilei Jiang, Zhenzhong Lan, Hao Li, Jianguo Li, Yuke Li, Huabin Liu, Haoxuan Liu, Kaiyang Liu, Jian Liu, Lin Liu, Zihang Liu, Yuxuan Lou, Yuxin Ma, Guobin Ma, Xiusong Sun, Renhe Sun, Ye Tao, Qi Wang, etc.*
+*Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/inclusionAI/LLaDA3.0-Live)
+[![](https://img.shields.io/badge/GitHub%20Stars-110-blue)](https://github.com/YiMu-VidGen/YiMu)
+
+---
+
+
+**[Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://huggingface.co/papers/2612.30011)** NEW
+
+*Published: 2026-12-18*
+
+*Guoxi Huang, Ge Gao, Zipeng Qi, Haoran Wang, Zeke Xie, Nantheera Anantrasirichai*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-93-blue)](https://github.com/BinCVER/Flash4DGS)
+
+---
+
+
+**[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)** NEW
+
+*Published: 2026-12-28*
+
+*Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao, Junshu Pan, Qian Yu, Xianghao Yu, Xuehai Bai, Yan Hu, Yuanyang Yin, Yuhan Zhang, Ziyang Chu, Zongyang Qiu, Huipeng Deng, Bin Fu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/OpenGWM/GWM-Elysium)
+
+---
+
+
+
+
+### 2026-12-30
+
+**[A Simple World Action Model](https://huggingface.co/papers/2612.07966)** NEW
+
+*Published: 2026-12-04*
+
+*Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang, Chenzhi Liu, Zanyi Wang, Xi Chen, Xiaojuan Qi, Yukang Chen, Zhe Lin, Manmohan Chandraker*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/adobe-research/ASimpleWAM)
+
+---
+
+
+**[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216)** NEW
+
+*Published: 2026-12-02*
+
+*Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/ernie-research/Beers)
 
 ---
 
@@ -46,24 +105,24 @@ Complete history news
 ---
 
 
-**[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216)** NEW
+**[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721)** NEW
 
-*Published: 2026-12-02*
+*Published: 2026-12-28*
 
-*Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan*
+*Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui, Jinjie Gu, Zhangxuan Gu, Yuge Huang, Yilei Jiang, Zhenzhong Lan, Hao Li, Jianguo Li, Yuke Li, Huabin Liu, Haoxuan Liu, Kaiyang Liu, Jian Liu, Lin Liu, Zihang Liu, Yuxuan Lou, Yuxin Ma, Guobin Ma, Xiusong Sun, Renhe Sun, Ye Tao, Qi Wang, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/ernie-research/Beers)
+[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/inclusionAI/LLaDA3.0-Live)
 
 ---
 
 
-**[A Simple World Action Model](https://huggingface.co/papers/2612.07966)** NEW
+**[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://huggingface.co/papers/2612.30448)** NEW
 
-*Published: 2026-12-04*
+*Published: 2026-12-18*
 
-*Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang, Chenzhi Liu, Zanyi Wang, Xi Chen, Xiaojuan Qi, Yukang Chen, Zhe Lin, Manmohan Chandraker*
+*Yi Zhang, Run Luo, Xiaohao Liu, Jiaheng Wei, Lu Wang, Xiaobo Xia*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/adobe-research/ASimpleWAM)
+[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/yizhangagi/PITA)
 
 ---
 
@@ -89,7 +148,7 @@ Complete history news
 
 *Yunfeng Wu, Liwei Xu, Zihao He, Songhua Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-58-blue)](https://github.com/WillWu111/MiniMax-H3-on-Ascend-NPUs)
+[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/WillWu111/MiniMax-H3-on-Ascend-NPUs)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-160,475-blue)](https://github.com/anthropics/claude-code/issues/81955)
-
----
-
-
-
-
-### 2026-12-25
-
-**[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://huggingface.co/papers/2612.35478)** NEW
-
-*Published: 2026-12-21*
-
-*Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, Sunghwan Hong, Marc Pollefeys*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-113-blue)](https://github.com/cvg/dmap) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-**[Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization](https://huggingface.co/papers/2612.36232)** NEW
-
-*Published: 2026-12-22*
-
-*Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-136-blue)](https://github.com/netease-youdao/Confucius4-T3PO)
-
----
-
-
-**[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://huggingface.co/papers/2612.38455)** NEW
-
-*Published: 2026-12-23*
-
-*Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu, Jianfei Cai, Bohan Zhuang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-186-blue)](https://github.com/ziplab/ZPressor)
-
----
-
-
-**[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://huggingface.co/papers/2612.39766)** NEW
-
-*Published: 2026-12-23*
-
-*Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,210-blue)](https://github.com/TIGER-AI-Lab/WebsiteBench)
-
----
-
-
-**[Roll-JEPA: Compressing the World Without Losing Control](https://huggingface.co/papers/2612.37438)** NEW
-
-*Published: 2026-12-23*
-
-*Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-636-blue)](https://github.com/teee000/Roll-JEPA)
 
 ---
 
