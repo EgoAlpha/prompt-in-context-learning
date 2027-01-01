@@ -11,37 +11,74 @@ Complete history news
 
 
 
-### 2026-12-31
+### 2027-01-01
 
-**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)** NEW
+**[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://huggingface.co/papers/2612.41457)** NEW
 
-*Published: 2026-12-26*
+*Published: 2026-12-24*
 
-*Konstantinos Sarantinos, Gregory Sarantinos*
+*Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/simeronAI/marlin)
-
----
-
-
-**[Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://huggingface.co/papers/2612.32252)** NEW
-
-*Published: 2026-12-19*
-
-*Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-282-blue)](https://github.com/waltonfuture/Riemann-8K/)
+[![](https://img.shields.io/badge/GitHub%20Stars-735-blue)](https://github.com/scene-graph/Awesome-Scene-Graph-Generation)
 
 ---
 
 
-**[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)** NEW
+**[SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821)** NEW
+
+*Published: 2026-12-30*
+
+*Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-153-blue)](https://github.com/Accio-org/SkyCUA)
+
+---
+
+
+**[Paidex: Dense Interaction Caption is All You Need](https://huggingface.co/papers/2612.44304)** NEW
 
 *Published: 2026-12-28*
 
-*Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen*
+*Primotion Team, Shiyi Liang, Xinpan Meng, Tong Lin, Haisen He, Yifan Bai, Zihao Liu, Siyi Lang, Yiming Mao, Zhijie Kang, Chi Zhang, Chunsen Huang, Hanqi Zhang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-110-blue)](https://github.com/YiMu-VidGen/YiMu)
+[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/primotion-ai/Paidex)
+
+---
+
+
+**[States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://huggingface.co/papers/2612.35523)** NEW
+
+*Published: 2026-12-21*
+
+*Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-100-blue)](https://github.com/KlingAIResearch/WorldFlow)
+
+---
+
+
+**[VOVR: Effective Vision-Only Video Restoration](https://huggingface.co/papers/2612.37737)** NEW
+
+*Published: 2026-12-22*
+
+*Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-79-blue)](https://github.com/PolyU-VCLab/VOVR)
+
+---
+
+
+
+
+### 2026-12-31
+
+**[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)** NEW
+
+*Published: 2026-12-28*
+
+*Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao, Junshu Pan, Qian Yu, Xianghao Yu, Xuehai Bai, Yan Hu, Yuanyang Yin, Yuhan Zhang, Ziyang Chu, Zongyang Qiu, Huipeng Deng, Bin Fu, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/OpenGWM/GWM-Elysium)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)** NEW
+**[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)** NEW
 
 *Published: 2026-12-28*
 
-*Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao, Junshu Pan, Qian Yu, Xianghao Yu, Xuehai Bai, Yan Hu, Yuanyang Yin, Yuhan Zhang, Ziyang Chu, Zongyang Qiu, Huipeng Deng, Bin Fu, etc.*
+*Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/OpenGWM/GWM-Elysium)
+[![](https://img.shields.io/badge/GitHub%20Stars-112-blue)](https://github.com/YiMu-VidGen/YiMu)
+
+---
+
+
+**[Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://huggingface.co/papers/2612.32252)** NEW
+
+*Published: 2026-12-19*
+
+*Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-282-blue)](https://github.com/waltonfuture/Riemann-8K/)
+
+---
+
+
+**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)** NEW
+
+*Published: 2026-12-26*
+
+*Konstantinos Sarantinos, Gregory Sarantinos*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-415-blue)](https://github.com/simeronAI/marlin)
 
 ---
 
@@ -100,7 +159,7 @@ Complete history news
 
 *Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, Wentao Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/OpenDCAI/Coding2Anything)
+[![](https://img.shields.io/badge/GitHub%20Stars-93-blue)](https://github.com/OpenDCAI/Coding2Anything)
 
 ---
 
@@ -137,7 +196,7 @@ Complete history news
 
 *Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, Haokai Zhang, Jiuhe Shu, Xiaoman Li, Hao Chen, Jingdong Chen, Chunhua Shen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-57-blue)](https://github.com/aim-uofa/MOPD-Bench)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/aim-uofa/MOPD-Bench)
 
 ---
 
@@ -240,7 +299,7 @@ Complete history news
 
 *Nicolás Ugrinovic, Xiaoxuan Ma, Takaaki Shiratori, Kris Kitani*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/nicolasugrinovic/ARC3D)
+[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/nicolasugrinovic/ARC3D)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
-
----
-
-
-
-
-### 2026-12-26
-
-**[Parallelizing Flows for One-Pass Action Generation](https://huggingface.co/papers/2612.37079)** NEW
-
-*Published: 2026-12-22*
-
-*Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-74-blue)](https://github.com/ky-ji/OneFlow)
-
----
-
-
-**[Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://huggingface.co/papers/2612.38632)** NEW
-
-*Published: 2026-12-23*
-
-*Nikhil Keetha, Yuchen Zhang, Johannes Schönberger, Duncan Zauss, Manuel Lopez-Antequera, Mehar Khurana, Darshil Jariwala, Minsik Jeon, Saksham Sharma, Jay Karhade, Omar Alama, Lorenzo Bertoni, Linfei Pan, Kevin Sheridan, Khiem Vuong, Jensen Zhou, Christian Richardt, Peter Hedman, Samuel Rota Bulò, Shubham Tulsiani, Sebastian Scherer, Wenshan Wang, Deva Ramanan, Peter Kontschieder*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/facebookresearch/memor)
-
----
-
-
-**[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://huggingface.co/papers/2612.41432)** NEW
-
-*Published: 2026-12-24*
-
-*Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/mbzuai-oryx/LoopedWSP) ![](https://img.shields.io/badge/Citations-2-9cf)
-
----
-
-
-**[LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897)** NEW
-
-*Published: 2026-12-23*
-
-*Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan Zhang, Liangchen Liu, Ruqi Huang, Zheyu Yang, Zhangquan Chen, Yuwei Niu, Bin Qin, Zimin Ran, Sihan Xu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,321-blue)](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)
-
----
-
-
-**[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://huggingface.co/papers/2612.40097)** NEW
-
-*Published: 2026-12-24*
-
-*Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-160,475-blue)](https://github.com/anthropics/claude-code/issues/81955)
 
 ---
 
