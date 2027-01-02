@@ -11,37 +11,74 @@ Complete history news
 
 
 
-### 2027-01-01
+### 2027-01-02
 
-**[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://huggingface.co/papers/2612.41457)** NEW
+**[Skill2Env: Reinforcing Agents with Collective Skills](https://arxiv.org/abs/2612.31936)** NEW
 
-*Published: 2026-12-24*
+*Published: 2026-12-19*
 
-*Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei*
+*Binfeng Xu, Jian Hu, Hao Zhang, Shaokun Zhang, Yifan Zhang, Michael Demoret, Jan Kautz, Yi Dong*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-735-blue)](https://github.com/scene-graph/Awesome-Scene-Graph-Generation)
+[![](https://img.shields.io/badge/GitHub%20Stars-605-blue)](https://github.com/NVlabs/Skill2Env) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
 
-**[SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821)** NEW
+**[MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://huggingface.co/papers/2612.49288)** NEW
 
 *Published: 2026-12-30*
 
-*Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng*
+*Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-153-blue)](https://github.com/Accio-org/SkyCUA)
+[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/iamNCJ/MatDuet)
 
 ---
 
 
-**[Paidex: Dense Interaction Caption is All You Need](https://huggingface.co/papers/2612.44304)** NEW
+**[Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://huggingface.co/papers/2612.31362)** NEW
 
-*Published: 2026-12-28*
+*Published: 2026-12-18*
 
-*Primotion Team, Shiyi Liang, Xinpan Meng, Tong Lin, Haisen He, Yifan Bai, Zihao Liu, Siyi Lang, Yiming Mao, Zhijie Kang, Chi Zhang, Chunsen Huang, Hanqi Zhang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma*
+*Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu Bryan Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/primotion-ai/Paidex)
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/spatial-agi/awesome-spatial-intelligence)
+
+---
+
+
+**[Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](https://huggingface.co/papers/2612.26079)** NEW
+
+*Published: 2026-12-16*
+
+*Tongxu Luo, Jiaxi Bi, Zilong Huang, Yuxuan Cheng, Chenglong Shi, Yuxin Chen, Yi Zhang, Minghao Wu, Ziang Ye, Tianjie Ju, Aiden Lin, Guo Zhu, Chenming Xu, Hejia Zhang, Shengnan Chen, Yibo Zhang, Shuyi Zhang, Hao Qin, Fan Bu, Longtai Xie, Xiaotong Zhang, Fei Xiong, Benyou Wang, Zhengyang Tang, Xierui Song*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/bijiaxihh/Toy-Challenge)
+
+---
+
+
+**[Imagining: Text-Only Training for Streaming Omni-Modal Interaction](https://huggingface.co/papers/2612.38500)** NEW
+
+*Published: 2026-12-23*
+
+*Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, Qi Chen, Dongchao Yang, Ziyue Jiang, Qize Yang, Hangrui Hu, Yunfei Chu, Qiuqiang Kong*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/HarlandZZC/Imagining)
+
+---
+
+
+
+
+### 2027-01-01
+
+**[VOVR: Effective Vision-Only Video Restoration](https://huggingface.co/papers/2612.37737)** NEW
+
+*Published: 2026-12-22*
+
+*Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-79-blue)](https://github.com/PolyU-VCLab/VOVR)
 
 ---
 
@@ -57,13 +94,35 @@ Complete history news
 ---
 
 
-**[VOVR: Effective Vision-Only Video Restoration](https://huggingface.co/papers/2612.37737)** NEW
+**[Paidex: Dense Interaction Caption is All You Need](https://huggingface.co/papers/2612.44304)** NEW
 
-*Published: 2026-12-22*
+*Published: 2026-12-28*
 
-*Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang*
+*Primotion Team, Shiyi Liang, Xinpan Meng, Tong Lin, Haisen He, Yifan Bai, Zihao Liu, Siyi Lang, Yiming Mao, Zhijie Kang, Chi Zhang, Chunsen Huang, Hanqi Zhang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-79-blue)](https://github.com/PolyU-VCLab/VOVR)
+[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/primotion-ai/Paidex)
+
+---
+
+
+**[SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821)** NEW
+
+*Published: 2026-12-30*
+
+*Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-262-blue)](https://github.com/Accio-org/SkyCUA)
+
+---
+
+
+**[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://huggingface.co/papers/2612.41457)** NEW
+
+*Published: 2026-12-24*
+
+*Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-735-blue)](https://github.com/scene-graph/Awesome-Scene-Graph-Generation)
 
 ---
 
@@ -266,7 +325,7 @@ Complete history news
 
 *Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng, Jigang Ding, Changlong Gao, Xuanang Gao, Zhangxuan Gu, Yuan Guo, Weitong Huang, Jianrong Jiang, Runze Li, Changle Qu, Shuheng Shen, Xinyan Shi, Minghao Tang, Qiao Tong, Guoqing Wang, Wei Wang, Xiaofeng Wu, Hexiong Yang, Changshuo Zhang, Yunzhu Zhang, Beitong Zhou, Jing Zhou, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/inclusionAI/Agent-Venus)
+[![](https://img.shields.io/badge/GitHub%20Stars-142-blue)](https://github.com/inclusionAI/Agent-Venus)
 
 ---
 
@@ -300,65 +359,6 @@ Complete history news
 *Nicolás Ugrinovic, Xiaoxuan Ma, Takaaki Shiratori, Kris Kitani*
 
 [![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/nicolasugrinovic/ARC3D)
-
----
-
-
-
-
-### 2026-12-27
-
-**[Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning](https://huggingface.co/papers/2612.32044)** NEW
-
-*Published: 2026-12-19*
-
-*Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/AMAP-ML/DiGPro) ![](https://img.shields.io/badge/Citations-2-9cf)
-
----
-
-
-**[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443)** NEW
-
-*Published: 2026-12-24*
-
-*Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang, Lutao Jiang, Yuchao Gu, Xin Wang, Mike Zheng Shou*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/Enderfga/PixRenderer)
-
----
-
-
-**[PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072)** NEW
-
-*Published: 2026-12-17*
-
-*Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/czg1225/PEAR-Go)
-
----
-
-
-**[DMTP: A Better First Token for Block Drafting via MTP](https://huggingface.co/papers/2611.37561)** NEW
-
-*Published: 2026-11-27*
-
-*Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-238-blue)](https://github.com/Sylvan820/sglang-dmtp) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-**[Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://huggingface.co/papers/2612.28290)** NEW
-
-*Published: 2026-12-17*
-
-*Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-298-blue)](https://github.com/cirrus-agents/cirrus-search)
 
 ---
 
