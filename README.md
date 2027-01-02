@@ -101,59 +101,59 @@ In the future, there will likely be two types of people on Earth (perhaps even o
 
 
 
-### **[2027-01-01]**
+### **[2027-01-02]**
 
-[**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**](https://huggingface.co/papers/2612.41457) （**New**）
+[**Skill2Env: Reinforcing Agents with Collective Skills**](https://arxiv.org/abs/2612.31936) （**New**）
 
-*Published: 2026-12-24*
+*Published: 2026-12-19*
 
-<font color="gray">Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei - [arXiv]</font>
+<font color="gray">Binfeng Xu, Jian Hu, Hao Zhang, Shaokun Zhang, Yifan Zhang, Michael Demoret, Jan Kautz, Yi Dong - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-735-blue)](https://github.com/scene-graph/Awesome-Scene-Graph-Generation)
+[![](https://img.shields.io/badge/GitHub%20Stars-605-blue)](https://github.com/NVlabs/Skill2Env) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
 
-[**SkyCUA: Towards Real-Time Computer-Use Agents**](https://huggingface.co/papers/2612.48821) （**New**）
+[**MatDuet: Agentic Procedural Material Extraction from Generative Video Models**](https://huggingface.co/papers/2612.49288) （**New**）
 
 *Published: 2026-12-30*
 
-<font color="gray">Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng - [arXiv]</font>
+<font color="gray">Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-153-blue)](https://github.com/Accio-org/SkyCUA)
-
----
-
-
-[**Paidex: Dense Interaction Caption is All You Need**](https://huggingface.co/papers/2612.44304) （**New**）
-
-*Published: 2026-12-28*
-
-<font color="gray">Primotion Team, Shiyi Liang, Xinpan Meng, Tong Lin, Haisen He, Yifan Bai, Zihao Liu, Siyi Lang, Yiming Mao, Zhijie Kang, Chi Zhang, Chunsen Huang, Hanqi Zhang, Gangcheng Zhang, Xinyuan Chang, Zhiheng  - [arXiv]</font>
-
-[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/primotion-ai/Paidex)
+[![](https://img.shields.io/badge/GitHub%20Stars-87-blue)](https://github.com/iamNCJ/MatDuet)
 
 ---
 
 
-[**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**](https://huggingface.co/papers/2612.35523) （**New**）
+[**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**](https://huggingface.co/papers/2612.31362) （**New**）
 
-*Published: 2026-12-21*
+*Published: 2026-12-18*
 
-<font color="gray">Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu - [arXiv]</font>
+<font color="gray">Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruinin - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-100-blue)](https://github.com/KlingAIResearch/WorldFlow)
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/spatial-agi/awesome-spatial-intelligence)
 
 ---
 
 
-[**VOVR: Effective Vision-Only Video Restoration**](https://huggingface.co/papers/2612.37737) （**New**）
+[**Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?**](https://huggingface.co/papers/2612.26079) （**New**）
 
-*Published: 2026-12-22*
+*Published: 2026-12-16*
 
-<font color="gray">Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang - [arXiv]</font>
+<font color="gray">Tongxu Luo, Jiaxi Bi, Zilong Huang, Yuxuan Cheng, Chenglong Shi, Yuxin Chen, Yi Zhang, Minghao Wu, Ziang Ye, Tianjie Ju, Aiden Lin, Guo Zhu, Chenming Xu, Hejia Zhang, Shengnan Chen, Yibo Zhang, Shuyi  - [arXiv]</font>
 
-[![](https://img.shields.io/badge/GitHub%20Stars-79-blue)](https://github.com/PolyU-VCLab/VOVR)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/bijiaxihh/Toy-Challenge)
+
+---
+
+
+[**Imagining: Text-Only Training for Streaming Omni-Modal Interaction**](https://huggingface.co/papers/2612.38500) （**New**）
+
+*Published: 2026-12-23*
+
+<font color="gray">Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, Qi Chen, Dongchao Yang, Ziyue Jiang, Qize Yang, Hangrui Hu, Yunfei Chu, Qiuqiang Kong - [arXiv]</font>
+
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/HarlandZZC/Imagining)
 
 ---
 
